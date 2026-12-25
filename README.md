@@ -87,7 +87,7 @@ Sürümler [uygulama projesi](Stayholm/Stayholm.csproj), [test projesi](Stayholm
 | Microsoft.NET.Test.Sdk | 17.8.0 |
 | xUnit / xunit.runner.visualstudio | 2.5.3 |
 
-[Yerel geliştirme ortamında](docs/PHASE1_REPORT.md) MongoDB Server 9.0.9 Standalone kullanıldı. Bu değer sunucunun sürümüdür. Proje dosyaları MongoDB sunucusunun sürümünü sabitlemez.
+Yerel geliştirme ortamında MongoDB Server 9.0.9 Standalone kullanıldı. Bu değer sunucunun sürümüdür. Proje dosyaları MongoDB sunucusunun sürümünü sabitlemez.
 
 ## Özellikler
 
@@ -805,7 +805,7 @@ Komut, [galeri listesini](Stayholm/kyoto-gallery.txt) kontrol eder, veriyi yükl
 | Pasif kullanıcı / yorum | 50 / 150 |
 | Rezervasyon / iptal / simüle iade | 180 / 15 / 15 |
 
-Bu sayılar [demo kümesine](docs/PHASE3_REPORT.md) aittir. Mevcut kayıtlar ve sonradan eklediğiniz veriler paneldeki toplamları değiştirebilir. Demo kullanıcıları pasiftir ve ortak giriş parolaları yoktur.
+Bu sayılar demo kümesine aittir. Mevcut kayıtlar ve sonradan eklediğiniz veriler paneldeki toplamları değiştirebilir. Demo kullanıcıları pasiftir ve ortak giriş parolaları yoktur.
 
 ### 4. İlk yönetici hesabını oluşturun
 
@@ -884,7 +884,7 @@ MailKit, 465 numaralı portta bağlantı başlangıcından itibaren TLS, diğer 
 - Development ortamında Data Protection anahtarları `Stayholm/.data/keys` altında saklanır. Windows’ta DPAPI koruması kullanılır. Bu anahtarlar silinirse mevcut korumalı kuyruk verileri okunamayabilir.
 - `.vs/`, `bin/`, `obj/`, `artifacts/`, test çıktıları, günlükler, veritabanı yedekleri, sertifikalar ve yerel hesap dosyaları paylaşım kapsamı dışındadır. Gerçek hesap bilgilerini ve doğrulama bağlantılarını ekran görüntülerine eklemeyin.
 
-> **Üretim öncesi not:** Bu sürüm eğitim ve yerel portföy kullanımı içindir. Üretimden önce desteklenen bir .NET sürümüne geçilmeli, bağımlılıklar güncellenmeli ve güvenlik yapılandırması yeniden değerlendirilmelidir. [Teknik denetim](docs/PHASE7_REPORT.md) ve [güvenlik notları](docs/SECURITY.md) ayrı tutulmuştur.
+> **Üretim öncesi not:** Bu sürüm eğitim ve yerel portföy kullanımı içindir. Üretimden önce desteklenen bir .NET sürümüne geçilmeli, bağımlılıklar güncellenmeli ve güvenlik yapılandırması yeniden değerlendirilmelidir. Ayrıntılar için [güvenlik notlarına](docs/SECURITY.md) bakın.
 
 ## Doğrulama
 
@@ -905,7 +905,7 @@ dotnet test Stayholm.Tests --no-build --no-restore
 | HANA | Kontrollü HTTP yanıtlarıyla model hataları, kota, zaman aşımı, üç dil, test veritabanındaki fiyat ve müsaitlik eşleşmeleri |
 | Belgeler ve e-posta | Chrome ile çok dilli PDF üretimi, ClosedXML ile hücre ve formül kontrolü, taklit e-posta taşıyıcısıyla kuyruk durumları |
 
-[Canlı Gemini kontrolünde](docs/HANA_LIVE_CHECK_TR.md) Türkçe ve İngilizce konaklama önerileri ile Japonca üç günlük seyahat planı ayrıca sınandı. Bu sonuçlar önceki canlı kontrolü belgelemektedir. Otomatik testler canlı API erişimi gerektirmez.
+Canlı Gemini kontrolünde Türkçe ve İngilizce konaklama önerileri ile Japonca üç günlük seyahat planı ayrıca sınandı. Bu sonuçlar önceki canlı kontrolü belgelemektedir. Otomatik testler canlı API erişimi gerektirmez.
 
 Chrome üzerinde farklı ekran ölçüleri, temalar ve kullanıcı akışları incelendi. Gerçek SMTP teslimatı, tüm fiziksel cihazlar ve bütün tarayıcılar için doğrulama yapılmadı. Ekran görüntüleri bir yük testi veya kapsamlı güvenlik testi sonucu değildir.
 

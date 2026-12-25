@@ -24,5 +24,5 @@ EmailOutbox gövdesi Data Protection ile şifrelenir; Admin yalnız metadata gö
 
 Güvenlik audit'i best-effort'tur; işlem başarılı olduktan sonra log yazılamaması ayrı uyarı olarak kaydedilir. Farklı MongoDB belgelerinde transaction veya tam olay teslimatı garantisi yoktur. Hesap/kuyruk ayrımında resend, ileti yanıtında hazırlık durumu ve idempotency anahtarı kullanılır.
 
-87 test geçti; bu bir güvenlik sertifikasyonu veya üretime hazır olma garantisi değildir. .NET 9 ve AutoMapper riskleri kapanmamıştır. Manuel kullanıcı kontrolleri Faz 7'ye bırakılmıştır. Ayrıntılar PHASE2_MEMBERSHIP_SECURITY.md ve PHASE2_REPORT.md'dedir.
+87 test geçti; bu bir güvenlik sertifikasyonu veya üretime hazır olma garantisi değildir. .NET 9 ve AutoMapper riskleri kapanmamıştır. Manuel kullanıcı kontrolleri Faz 7'ye bırakılmıştır. Ayrıntılar için [üyelik güvenliği belgesine](PHASE2_MEMBERSHIP_SECURITY.md) bakın.
 

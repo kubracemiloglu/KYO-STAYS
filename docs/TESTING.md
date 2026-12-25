@@ -9,7 +9,7 @@ Kapsam: yarı açık tarih aralıkları; fiyat/kapasite; durum geçişleri; para
 
 Başlangıç build: 139 uyarı, 0 hata. İlk yeni paket çakışması CS0433 ile doğrulandı; onaylı eski Core referansı kaldırıldı. İlk 38 test geçti. HTTP testindeki Windows EventLog ve form validasyonu hataları düzeltildi. Kaynak XML güncellemesinde oluşan resx namespace hatası düzeltildi. Bu ara başarısızlıklar gizlenmedi.
 
-Güncel sonuçlar PHASE1_REPORT.md ve artifacts/test-results TRX dosyasında tutulur. Build, otomatik fonksiyonel test ve manuel tarayıcı doğrulaması ayrı raporlanır. Faz 3 demo verisi veya mevcut AirbnbDb test fixture olarak kullanılmaz.
+Yerel test sonuçları artifacts/test-results klasöründe TRX biçiminde tutulur. Build, otomatik fonksiyonel test ve manuel tarayıcı doğrulaması ayrı raporlanır. Faz 3 demo verisi veya mevcut AirbnbDb test fixture olarak kullanılmaz.
 
 
 ## Faz 2 son sonuç
