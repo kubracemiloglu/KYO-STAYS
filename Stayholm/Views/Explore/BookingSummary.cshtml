@@ -1,0 +1,5 @@
+@model MYAcademy_AirbnbProject.Entities.ReservationHold
+@{ViewData["Title"]=T["BookingSummary"];}
+<section class="phase-panel narrow"><h1>@T["BookingSummary"]</h1><p>@Model.CheckIn.ToString("d") → @Model.CheckOut.ToString("d")</p><p>@Model.Guests @T["Guests"]</p><p>@T["PricePerNight"]: @LocalizedText.Yen(Model.PricePerNight)</p><p>@T["TotalPrice"]: @LocalizedText.Yen(Model.TotalPrice)</p><p>@T["HoldUntil"]: @TimeZoneInfo.ConvertTimeFromUtc(Model.ExpiresAtUtc,TimeZoneInfo.FindSystemTimeZoneById("Asia/Tokyo")).ToString("g") JST</p><p>@T["SimulationNotice"]</p>
+<form asp-action="Confirm" method="post"><input name="id" value="@Model.HouseId" type="hidden" /><input name="holdId" value="@Model.HoldId" type="hidden" /><button class="btn btn--primary">@T["ConfirmSimulation"]</button></form></section>
+

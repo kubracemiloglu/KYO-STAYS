@@ -1,0 +1,3 @@
+@model int
+@{ViewData["Title"]=Model.ToString();}
+<section class="phase-panel"><h1>@Model</h1><p>@T[Model==404?"NotFound":"OperationFailed"]</p><a asp-controller="Home" asp-action="Index">@T["Home"]</a></section>

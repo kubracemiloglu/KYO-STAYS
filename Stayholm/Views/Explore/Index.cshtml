@@ -1,0 +1,26 @@
+@model HouseListModel
+@{ViewData["Title"]=T["Explore"];}
+<partial name="_Travel"/><section class="phase-panel"><div class="eyebrow">KYOTO　/　宿</div><h1>@T["Explore"]</h1>
+<button class="filters" type="button">@T["Filter"] ＋</button><form method="get" class="filter-row"><button class="filters" type="button" aria-label="@T["Close"]">×</button><div asp-validation-summary="All"></div>
+<label>@T["Search"]<input name="Query" value="@Model.Search.Query" maxlength="120" /></label>
+<label>@T["Category"]<select name="CategoryId"><option value="">@T["All"]</option>@foreach(var c in Model.Categories){<option value="@c.CategoryId" selected="@(Model.Search.CategoryId==c.CategoryId)">@LocalizedText.Get(c.CategoryName,c.LocalizedNames)</option>}</select></label>
+<label>@T["MinPrice"]<input name="MinPrice" type="number" min="0" step="1" value="@Model.Search.MinPrice" /></label><label>@T["MaxPrice"]<input name="MaxPrice" type="number" min="0" step="1" value="@Model.Search.MaxPrice" /></label>
+<label>@T["Guests"]<input name="Guests" type="number" min="1" max="50" value="@Model.Search.Guests" /></label>
+<label>@T["District"]<input name="District" value="@Model.Search.District" /></label>
+<label>@T["CheckInDate"]<input name="CheckIn" type="date" value="@Model.Search.CheckIn?.ToString("yyyy-MM-dd")" /></label><label>@T["CheckOutDate"]<input name="CheckOut" type="date" value="@Model.Search.CheckOut?.ToString("yyyy-MM-dd")" /></label>
+<button class="btn btn--primary">@T["Filter"]</button></form>
+<partial name="_WardMap" /><p>@T["Results"]: @Model.Total</p>
+<div class="house-grid">@{var kinds=Model.Categories.ToDictionary(c=>c.CategoryId,c=>LocalizedText.Get(c.CategoryName,c.LocalizedNames));}
+@foreach(var h in Model.Houses){
+    var data=new ViewDataDictionary(ViewData){["Kind"]=kinds.GetValueOrDefault(h.CategoryId)};
+    <partial name="_Residence" model="h" view-data="data" />
+}</div>
+@if(Model.Total==0){<p class="vacant">@T["NoResults"] <a href="/Explore">@T["All"] ↗</a></p>}
+<nav aria-label="@T["Pagination"]">
+@if(Model.Search.Page>1){<a asp-action="Index" asp-route-Page="@(Model.Search.Page-1)" asp-all-route-data="@(new Dictionary<string,string>{{"Query",Model.Search.Query??""},{"CategoryId",Model.Search.CategoryId??""},{"MinPrice",Model.Search.MinPrice?.ToString()??""},{"MaxPrice",Model.Search.MaxPrice?.ToString()??""},{"Guests",Model.Search.Guests?.ToString()??""},{"District",Model.Search.District??""},{"CheckIn",Model.Search.CheckIn?.ToString("yyyy-MM-dd")??""},{"CheckOut",Model.Search.CheckOut?.ToString("yyyy-MM-dd")??""}})">@T["Previous"]</a>}
+<span>@Model.Search.Page</span>
+@if(Model.Search.Page*Model.PageSize<Model.Total){<a asp-action="Index" asp-route-Page="@(Model.Search.Page+1)" asp-all-route-data="@(new Dictionary<string,string>{{"Query",Model.Search.Query??""},{"CategoryId",Model.Search.CategoryId??""},{"MinPrice",Model.Search.MinPrice?.ToString()??""},{"MaxPrice",Model.Search.MaxPrice?.ToString()??""},{"Guests",Model.Search.Guests?.ToString()??""},{"District",Model.Search.District??""},{"CheckIn",Model.Search.CheckIn?.ToString("yyyy-MM-dd")??""},{"CheckOut",Model.Search.CheckOut?.ToString("yyyy-MM-dd")??""}})">@T["Next"]</a>}
+</nav></section>
+
+
+

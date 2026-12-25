@@ -1,0 +1,16 @@
+@model List<MYAcademy_AirbnbProject.Entities.Cancellation>
+@{Layout="~/Views/AdminLayout/Index.cshtml";ViewData["Title"]=T["CancellationRefund"];var reservations=(List<Stayholm.Dtos.ReservationDtos.ResultReservationDto>)ViewBag.Reservations;var names=reservations.ToDictionary(x=>x.ReservationId);}
+<main class="admin__main"><section class="phase-panel"><h1>@T["CancellationRefund"]</h1><p role="note">@T["SimulationNotice"]</p><p>@T["RefundPolicy"]</p>
+<form asp-action="Request" method="post"><label for="reservation">@T["Reservation"]</label><select name="id" id="reservation">
+@foreach(var r in reservations.Where(x=>x.Status is "Pending" or "Confirmed")){<option value="@r.ReservationId">@r.UserName — @r.HouseTitle — @r.ReservationCode</option>}</select>
+<label for="reason">@T["Reason"]</label><textarea name="reason" id="reason" required maxlength="1000"></textarea><button class="btn btn--primary">@T["RequestCancellation"]</button></form>
+<div class="table-wrap"><table class="table"><thead><tr><th>@T["Reservation"]</th><th>@T["Reason"]</th><th>@T["RefundAmount"]</th><th>@T["Status"]</th><th>@T["Actions"]</th></tr></thead><tbody>
+@foreach(var c in Model){<tr><td>@(names.GetValueOrDefault(c.ReservationId)?.ReservationCode??"—")</td><td>@c.Reason</td><td>@LocalizedText.Yen(c.RefundAmount) · @T["Simulation"]</td><td>@T[c.Status]</td><td>
+@if(c.Status is "Pending" or "Approving"){<form asp-action="Decide" method="post"><input name="id" type="hidden" value="@c.CancellationId" /><button name="approve" value="true">@T["Approve"]</button>@if(c.Status=="Pending"){<button name="approve" value="false">@T["Reject"]</button>}</form>}
+<details><summary>@T["StatusHistory"]</summary>@foreach(var h in c.History){<p>@T[h.Status] — @h.AtUtc.ToString("g")</p>}</details></td></tr>}
+</tbody></table></div>
+<h2>@T["CancelledReservations"]</h2>@foreach(var r in reservations.Where(x=>x.Status=="Cancelled")){<p>@r.ReservationCode — @r.UserName — @r.HouseTitle</p>}
+<h2>@T["Refunds"]</h2><div class="table-wrap"><table class="table"><thead><tr><th>@T["Reservation"]</th><th>@T["RefundAmount"]</th><th>@T["Status"]</th><th>@T["Actions"]</th></tr></thead><tbody>
+@foreach(var refund in (List<MYAcademy_AirbnbProject.Entities.Refund>)ViewBag.Refunds){<tr><td>@(names.GetValueOrDefault(refund.ReservationId)?.ReservationCode??"—")</td><td>@LocalizedText.Yen(refund.Amount)</td><td>@T[refund.Status]</td><td>@if(refund.Status=="Pending"){<form asp-action="UpdateRefund" method="post"><input name="id" value="@refund.RefundId" type="hidden" /><button name="simulate" value="true">@T["SimulateRefund"]</button><button name="simulate" value="false">@T["Reject"]</button></form>}</td></tr>}
+</tbody></table></div></section></main>
+

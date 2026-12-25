@@ -1,0 +1,24 @@
+@model HouseListModel
+@{ViewData["Title"]="KYO STAYS";}
+<section class="scene">
+<img class="back" src="/brand/0.webp" fetchpriority="high" alt="Kyoto">
+<div class="intro"><div class="eyebrow">Kyoto <span aria-hidden="true"> / </span> Japan</div><h1>Where Every<br><span class="verse">Stay <em>Blooms.</em></span></h1></div>
+<div class="kanji" lang="ja">京都<span>桜</span></div>
+<form class="finder" action="/Explore">
+<label><svg viewBox="0 0 24 24"><path d="M12 22S4 14 4 9a8 8 0 1116 0q0 5-8 13Z"/><circle cx="12" cy="9" r="3"/></svg>@T["Category"]<select name="CategoryId"><option value="">@T["All"]</option>@foreach(var c in Model.Categories.Where(x=>x.IsActive)){<option value="@c.CategoryId">@LocalizedText.Get(c.CategoryName,c.LocalizedNames)</option>}</select></label>
+@foreach(var key in new[]{"CheckIn","CheckOut"}){<label><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M7 2v6M17 2v6"/></svg>@T[key+"Date"]<input type="date" name="@key" min="@BookingRules.TokyoToday.ToString("yyyy-MM-dd")"></label>}
+<label><svg viewBox="0 0 24 24"><circle cx="10" cy="7" r="4"/><path d="M2 21a8 8 0 0116 0M17 4q6 3 0 7M19 14q4 2 3 7"/></svg>@T["Guests"]<input type="number" name="Guests" value="2" min="1" max="50"></label>
+<button><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l7 7"/></svg>@T["Search"]</button></form>
+<div class="rail"><a href="#stays">↓ &nbsp; @T["Explore"]</a><div><button data-step="-1" aria-label="@T["Previous"]">←</button><span id="number">01</span><b></b>03<button data-step="1" aria-label="@T["Next"]">→</button></div></div>
+</section>
+<partial name="_Travel"/><section class="collection" id="stays"><div class="eyebrow">01　/　宿</div><h2>@T["Houses"]</h2><div class="house-grid">
+@{var kinds=Model.Categories.ToDictionary(c=>c.CategoryId,c=>LocalizedText.Get(c.CategoryName,c.LocalizedNames));}
+@foreach(var h in Model.Houses.Take(5)){
+    var data=new ViewDataDictionary(ViewData){["Kind"]=kinds.GetValueOrDefault(h.CategoryId)};
+    <partial name="_Residence" model="h" view-data="data" />
+}
+</div>@if(Model.Total==0){<p>@T["NoResults"]</p>}<a class="linkline" href="/Explore">@T["Explore"] →</a></section>
+<a class="feature" href="/Pages?module=guides"><span>02　/　京都</span><h2>@T["DiscoverKyoto"] ↗</h2></a>
+
+
+<a class="hanalink" href="/Hana"><img src="/brand/mon.svg" width="62" alt="">HANA AI <em>@Stayholm.Services.Integrations.Words.L("Kyoto yolculuğunu planla","Plan your Kyoto journey","京都の旅を計画する") ↗</em></a>

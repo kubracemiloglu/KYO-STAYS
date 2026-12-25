@@ -1,0 +1,7 @@
+@model Stayholm.Dtos.MemberDtos.MemberCancellationDto
+@{Layout="_MemberLayout";ViewData["Title"]=T["CancellationRequests"];}
+<section class="phase-panel"><h1>@T["CancellationRequests"]</h1><p>@T["RefundPolicy"]</p><p>@T["SimulationNotice"]</p>
+@foreach(var c in Model.Requests){<article><h2>@Model.Reservations.GetValueOrDefault(c.ReservationId)?.HouseTitle</h2><p>@c.Reason · @T[c.Status] · @LocalizedText.Yen(c.RefundAmount)</p><details><summary>@T["StatusHistory"]</summary>@foreach(var h in c.History){<p>@T[h.Status] · @h.AtUtc.ToString("g")</p>}</details></article>}
+<h2>@T["RefundStatus"]</h2>@foreach(var refund in Model.Refunds){<p>@Model.Reservations.GetValueOrDefault(refund.ReservationId)?.ReservationCode · @LocalizedText.Yen(refund.Amount) · @T[refund.Status]</p>}
+@if(Model.Requests.Count==0){<p>@T["NoResults"]</p>}</section>
+

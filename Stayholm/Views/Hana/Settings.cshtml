@@ -1,0 +1,6 @@
+@model bool
+@using static Stayholm.Services.Integrations.Words
+@{Layout="~/Views/AdminLayout/Index.cshtml";ViewData["Title"]="HANA AI";}
+<main class="admin__main"><section class="phase-panel"><h1>HANA AI</h1><p>Gemini · @ViewBag.ModelName</p>
+<p>@(Model?L("Yapılandırıldı, canlı erişim garanti edilmez.","Configured, access not guaranteed.","設定済み。接続は未確認です。"):L("Kapalı","Disabled","無効"))</p>
+<p>10 / min · 1024 tokens · 22 s</p><a href="/Hana">HANA ↗</a></section></main>

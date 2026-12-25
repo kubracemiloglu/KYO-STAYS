@@ -1,0 +1,49 @@
+@using static Stayholm.Services.Integrations.Words
+@{
+    var controller=ViewContext.RouteData.Values["controller"]?.ToString();
+    var action=ViewContext.RouteData.Values["action"]?.ToString();
+    var module=Context.Request.Query["module"].ToString();
+    var groups=new[]{
+        (L("Operasyon","Operations","運営"),new[]{
+            ("Dashboard","Index","","Dashboard","M3 3h7v9H3zM14 3h7v5h-7zM3 16h7v5H3zM14 12h7v9h-7z"),
+            ("Reservation","ReservationList","","Reservations","M4 5h16v16H4zM8 3v4m8-4v4M4 10h16m-12 5 3 3 5-5"),
+            ("Hana","Calendar","","Calendar","M3 5h18v16H3zM7 3v4m10-4v4M3 10h18M9 10v11m6-11v11M3 15h18"),
+            ("Cancellation","Index","","CancellationRefund","M8 4 3 9l5 5M3 9h12a5 5 0 0 1 0 10H8"),
+            ("AppUser","AppUserList","","Users","M13 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM2 21a7 7 0 0 1 14 0M16 5a4 4 0 0 1 0 7m2 3q4 1 4 6")}),
+        (L("Konaklama","Stays","宿泊"),new[]{
+            ("House","HouseList","","Houses","M2 10 12 3l10 7M5 9v12h14V9M10 21v-7h4v7"),
+            ("Category","CategoryList","","Categories","M3 4h9l10 10-8 8L3 11zM8 8h.1"),
+            ("Catalog","Index","amenities","Amenities","M12 2v20M2 12h20M5 5l14 14M5 19 19 5"),
+            ("Review","ReviewList","","Reviews","m12 3 3 6 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1z")}),
+        (L("Kyoto rehberi","Kyoto guide","京都案内"),new[]{
+            ("Catalog","Index","districts","KyotoDistricts","M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16m6-14v16"),
+            ("Catalog","Index","attractions","Attractions","M12 22S4 14 4 10a8 8 0 1 1 16 0q0 5-8 12ZM15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z"),
+            ("Catalog","Index","guides","TravelGuides","M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"),
+            ("Catalog","Index","content","SiteContent","M5 3h10l4 4v14H5zM9 10h6m-6 4h6m-6 4h4"),
+            ("Catalog","Index","faq","FAQ","M3 4h18v14H8l-5 4zM9 9a3 3 0 1 1 4 3l-1 1m0 2v.1")}),
+        (L("İletişim","Communication","コミュニケーション"),new[]{
+            ("Engagement","Index","contact","ContactMessages","M2 5h20v14H2zM2 6l10 8L22 6"),
+            ("Engagement","Index","newsletter","NewsletterManagement","M6 4h15v16H5q-3 0-3-3V8h4v12M10 9h7m-7 5h7"),
+            ("Engagement","Index","notifications","Notifications","M4 18h16l-2-4V9a6 6 0 0 0-12 0v5zM10 21h4"),
+            ("Engagement","Index","outbox","EmailOutbox","M2 11 22 2l-8 20-3-8zM11 14 22 2")}),
+        (L("Sistem","System","システム"),new[]{
+            ("Engagement","Index","activity","ActivityLogs","M2 12h5l3-9 4 18 3-9h5"),
+            ("Catalog","Index","settings","SiteSettings","M3 7h5m4 0h9M3 17h10m4 0h4M8 4h4v6H8zM13 14h4v6h-4z"),
+            ("Hana","Settings","","HANA AI","M12 2Q11 11 2 12q9 1 10 10 1-9 10-10Q13 11 12 2Z"),
+            ("Explore","Index","","ViewSite","M12 4H4v16h16v-8M10 14 21 3m-7 0h7v7")})
+    };
+}
+<aside class="sidebar admin__sidebar" id="sidebar" aria-label="@T["Administration"]"><nav class="sidebar__nav">
+@foreach(var (name,links) in groups){
+    <div class="nav-heading">@name</div>
+    <ul class="nav-list">
+    @foreach(var (area,target,slug,label,path) in links){
+        var active=controller==area && (slug=="" || module==slug) && (area!="Hana" || action==target);
+        var caption=label=="HANA AI"?label:T[label].Value;
+        <li><a asp-controller="@area" asp-action="@target" asp-route-module="@(slug==""?null:slug)" aria-label="@caption" aria-current="@(active?"page":null)" class="nav-link @(active?"is-active":"")">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="@path"/></svg><span>@caption</span>
+        </a></li>
+    }
+    </ul>
+}
+</nav></aside><div class="admin__backdrop" id="sidebarBackdrop"></div><div class="nav-tooltip" id="navTooltip" role="tooltip" hidden></div>

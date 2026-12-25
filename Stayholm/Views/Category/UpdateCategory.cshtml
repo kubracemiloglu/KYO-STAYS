@@ -1,0 +1,6 @@
+@model Stayholm.Dtos.CategoryDtos.UpdateCategoryDto
+@{Layout="~/Views/AdminLayout/Index.cshtml";ViewData["Title"]=T["EditCategory"];}
+<main class="admin__main"><section class="phase-panel"><h1>@T["EditCategory"]</h1>
+<form asp-action="UpdateCategory" method="post"><input asp-for="CategoryId" type="hidden" />
+<partial name="_CategoryFields" /><button type="submit" class="btn btn--primary">@T["Save"]</button><a asp-action="CategoryList">@T["Cancel"]</a></form></section></main>
+

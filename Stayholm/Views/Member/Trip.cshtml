@@ -1,0 +1,8 @@
+@model Stayholm.Dtos.ReservationDtos.ResultReservationDto
+@{Layout="_MemberLayout";ViewData["Title"]=T["ReservationDetails"];}
+<section class="phase-panel"><h1>@Model.HouseTitle</h1><a asp-controller="Hana" asp-action="BookingPdf" asp-route-id="@Model.ReservationId">PDF ↓</a><p>@Model.ReservationCode</p><p>@Model.CheckInDate.ToString("d") → @Model.CheckOutDate.ToString("d") · @Model.GuestCount @T["Guests"]</p><p>@T[Model.Status] · @LocalizedText.Yen(Model.TotalPrice)</p><p>@T["SimulationNotice"]</p>
+@if(Model.Status is "Pending" or "Confirmed"){<form asp-action="RequestCancellation" method="post"><input name="id" value="@Model.ReservationId" type="hidden" /><label for="reason">@T["Reason"]</label><textarea name="reason" id="reason" maxlength="1000" required></textarea><button>@T["RequestCancellation"]</button></form>}
+@if(Model.ExistingReviewId != null){<a asp-action="Review" asp-route-id="@Model.ExistingReviewId">@T["Edit"] · @T["MyReviews"]</a>}
+else if(Model.Status=="Completed"){<a asp-action="Review" asp-route-reservationId="@Model.ReservationId">@T["WriteReview"]</a>}
+<h2>@T["StatusHistory"]</h2>@foreach(var h in Model.StatusHistory){<p>@T[h.Status] · @TimeZoneInfo.ConvertTimeFromUtc(h.AtUtc,TimeZoneInfo.FindSystemTimeZoneById("Asia/Tokyo")).ToString("g") JST</p>}</section>
+

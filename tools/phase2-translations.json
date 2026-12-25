@@ -1,0 +1,1076 @@
+[
+  [
+    "Account",
+    "Hesap",
+    "Account",
+    "アカウント"
+  ],
+  [
+    "Register",
+    "Kayıt ol",
+    "Register",
+    "会員登録"
+  ],
+  [
+    "ConfirmPassword",
+    "Parola tekrarı",
+    "Confirm password",
+    "パスワードの確認"
+  ],
+  [
+    "ForgotPassword",
+    "Parolamı unuttum",
+    "Forgot password",
+    "パスワードを忘れた方"
+  ],
+  [
+    "ResendVerification",
+    "Doğrulama bağlantısı iste",
+    "Request verification link",
+    "確認リンクを再送"
+  ],
+  [
+    "ConfirmEmail",
+    "E-posta doğrulama",
+    "Verify email",
+    "メールアドレスの確認"
+  ],
+  [
+    "ConfirmTokenNotice",
+    "İşlemi tamamlamak için onaylayın. Bağlantı yalnızca bir kez kullanılabilir.",
+    "Confirm to complete this action. This link can be used once.",
+    "操作を完了するには確認してください。このリンクは一度だけ使用できます。"
+  ],
+  [
+    "RequestLink",
+    "Bağlantı iste",
+    "Request link",
+    "リンクをリクエスト"
+  ],
+  [
+    "ResetPassword",
+    "Parolayı sıfırla",
+    "Reset password",
+    "パスワードをリセット"
+  ],
+  [
+    "NewPassword",
+    "Yeni parola",
+    "New password",
+    "新しいパスワード"
+  ],
+  [
+    "CurrentPassword",
+    "Mevcut parola",
+    "Current password",
+    "現在のパスワード"
+  ],
+  [
+    "ChangePassword",
+    "Parolayı değiştir",
+    "Change password",
+    "パスワードを変更"
+  ],
+  [
+    "Confirm",
+    "Onayla",
+    "Confirm",
+    "確認"
+  ],
+  [
+    "RegistrationEmailNotice",
+    "Kayıt sonrası e-posta doğrulaması gereklidir. Bu fazda iletiler şifreli kuyrukta bekler; gerçek e-posta gönderilmez.",
+    "Email verification is required after registration. Messages wait in an encrypted queue in this phase; no email is sent.",
+    "登録後にメール確認が必要です。この段階ではメールは暗号化されたキューで待機し、実際には送信されません。"
+  ],
+  [
+    "EmailTransportPending",
+    "SMTP henüz bağlı değil. İletiler gönderilmedi; güvenli kuyrukta taşıma altyapısını bekliyor.",
+    "SMTP is not connected. Messages have not been sent and await transport in a secure queue.",
+    "SMTPは未接続です。メールは送信されず、安全なキューで送信機能を待っています。"
+  ],
+  [
+    "RegistrationReceived",
+    "Kayıt isteği işlendi. Uygun yeni hesap doğrulama bekler. E-posta gönderilmedi; SMTP Faz 5'te bağlanacaktır.",
+    "Registration request processed. Eligible new accounts await verification. No email was sent; SMTP is planned for Phase 5.",
+    "登録リクエストを処理しました。新規アカウントは確認待ちです。メールは未送信で、SMTPはフェーズ5で接続予定です。"
+  ],
+  [
+    "EmailRequestRecorded",
+    "Adres uygunsa süreli bağlantı güvenli kuyruğa alınır. E-posta henüz gönderilmedi.",
+    "If the address is eligible, a time-limited link is queued securely. No email has been sent.",
+    "対象のアドレスには有効期限付きリンクが安全にキュー登録されます。メールはまだ送信されていません。"
+  ],
+  [
+    "EmailVerified",
+    "E-posta doğrulandı. Giriş yapabilirsiniz.",
+    "Email verified. You may sign in.",
+    "メールを確認しました。ログインできます。"
+  ],
+  [
+    "EmailChanged",
+    "E-posta değiştirildi ve eski oturumlar kapatıldı. Yeniden giriş yapın.",
+    "Email updated and old sessions revoked. Sign in again.",
+    "メールアドレスを変更し、既存のセッションを無効にしました。再度ログインしてください。"
+  ],
+  [
+    "PasswordResetDone",
+    "Parola güncellendi; önceki oturumlar geçersiz. Yeniden giriş yapın.",
+    "Password updated; previous sessions are invalid. Sign in again.",
+    "パスワードを更新し、以前のセッションを無効にしました。再度ログインしてください。"
+  ],
+  [
+    "MyAccount",
+    "Hesabım",
+    "My account",
+    "マイアカウント"
+  ],
+  [
+    "AccountOverview",
+    "Hesap özeti",
+    "Account overview",
+    "アカウント概要"
+  ],
+  [
+    "MyTrips",
+    "Seyahatlerim",
+    "My trips",
+    "予約一覧"
+  ],
+  [
+    "UpcomingTrips",
+    "Yaklaşan seyahatler",
+    "Upcoming trips",
+    "今後の宿泊"
+  ],
+  [
+    "Wishlist",
+    "Favorilerim",
+    "Wishlist",
+    "お気に入り"
+  ],
+  [
+    "StayComparison",
+    "Konaklama karşılaştırma",
+    "Stay comparison",
+    "宿泊施設の比較"
+  ],
+  [
+    "MyReviews",
+    "Yorumlarım",
+    "My reviews",
+    "自分のレビュー"
+  ],
+  [
+    "CancellationRequests",
+    "İptal taleplerim",
+    "Cancellation requests",
+    "キャンセル申請"
+  ],
+  [
+    "Notifications",
+    "Bildirimler",
+    "Notifications",
+    "通知"
+  ],
+  [
+    "Profile",
+    "Profil",
+    "Profile",
+    "プロフィール"
+  ],
+  [
+    "Security",
+    "Hesap güvenliği",
+    "Account security",
+    "アカウントの安全管理"
+  ],
+  [
+    "Preferences",
+    "Tercihler",
+    "Preferences",
+    "設定"
+  ],
+  [
+    "Welcome",
+    "Hoş geldiniz",
+    "Welcome",
+    "ようこそ"
+  ],
+  [
+    "UnreadNotifications",
+    "Okunmamış bildirimler",
+    "Unread notifications",
+    "未読の通知"
+  ],
+  [
+    "all",
+    "Tümü",
+    "All",
+    "すべて"
+  ],
+  [
+    "upcoming",
+    "Yaklaşan",
+    "Upcoming",
+    "今後"
+  ],
+  [
+    "past",
+    "Geçmiş",
+    "Past",
+    "過去"
+  ],
+  [
+    "cancelled",
+    "İptal edilen",
+    "Cancelled",
+    "キャンセル済み"
+  ],
+  [
+    "PhoneNumber",
+    "Telefon",
+    "Phone number",
+    "電話番号"
+  ],
+  [
+    "Country",
+    "Ülke",
+    "Country",
+    "国"
+  ],
+  [
+    "ProfileImageUrl",
+    "Profil görseli adresi",
+    "Profile image URL",
+    "プロフィール画像URL"
+  ],
+  [
+    "ChangeEmail",
+    "E-postayı değiştir",
+    "Change email",
+    "メールアドレスを変更"
+  ],
+  [
+    "NewEmail",
+    "Yeni e-posta",
+    "New email",
+    "新しいメールアドレス"
+  ],
+  [
+    "DisplayCurrency",
+    "Görünüm para birimi tercihi",
+    "Display currency preference",
+    "表示通貨の希望"
+  ],
+  [
+    "CurrencyPreferenceNotice",
+    "Tercih kaydedilir. Kur entegrasyonu Faz 5'tedir; rezervasyon tutarları bu aşamada JPY gösterilir.",
+    "Preference is saved. Currency conversion is planned for Phase 5; bookings currently display JPY.",
+    "設定は保存されます。為替換算はフェーズ5の予定で、予約金額は現在日本円で表示されます。"
+  ],
+  [
+    "EmailNotifications",
+    "E-posta bildirim tercihi",
+    "Email notification preference",
+    "メール通知の希望"
+  ],
+  [
+    "MarketingConsent",
+    "Tanıtım iletileri için tercih",
+    "Marketing message preference",
+    "案内メールの希望"
+  ],
+  [
+    "SessionRevocationNotice",
+    "Parola değişimi tüm eski oturumları ve önceki güvenlik token'larını geçersiz kılar.",
+    "Changing your password invalidates all old sessions and previous security tokens.",
+    "パスワードの変更により、既存セッションと以前のセキュリティトークンが無効になります。"
+  ],
+  [
+    "SignOutAll",
+    "Tüm oturumlardan çık",
+    "Sign out all sessions",
+    "すべてのセッションをログアウト"
+  ],
+  [
+    "RemoveFavorite",
+    "Favoriden çıkar",
+    "Remove favorite",
+    "お気に入りから削除"
+  ],
+  [
+    "AddFavorite",
+    "Favorilere ekle",
+    "Add favorite",
+    "お気に入りに追加"
+  ],
+  [
+    "AddComparison",
+    "Karşılaştırmaya ekle",
+    "Add to comparison",
+    "比較に追加"
+  ],
+  [
+    "RemoveComparison",
+    "Karşılaştırmadan çıkar",
+    "Remove from comparison",
+    "比較から削除"
+  ],
+  [
+    "ComparisonHelp",
+    "En fazla dört yayındaki konaklamayı karşılaştırabilirsiniz.",
+    "Compare up to four published stays.",
+    "公開中の宿泊施設を最大4件まで比較できます。"
+  ],
+  [
+    "WriteReview",
+    "Yorum yaz",
+    "Write review",
+    "レビューを書く"
+  ],
+  [
+    "RefundStatus",
+    "İade durumu",
+    "Refund status",
+    "返金状況"
+  ],
+  [
+    "MarkRead",
+    "Okundu işaretle",
+    "Mark as read",
+    "既読にする"
+  ],
+  [
+    "BookingNotification",
+    "Rezervasyon durumu:",
+    "Reservation status:",
+    "予約の状態："
+  ],
+  [
+    "CancellationNotification",
+    "İptal talebi durumu:",
+    "Cancellation request status:",
+    "キャンセル申請の状態："
+  ],
+  [
+    "RefundNotification",
+    "İade simülasyonu durumu:",
+    "Refund simulation status:",
+    "返金シミュレーションの状態："
+  ],
+  [
+    "ProfileSaved",
+    "Profil kaydedildi.",
+    "Profile saved.",
+    "プロフィールを保存しました。"
+  ],
+  [
+    "PreferencesSaved",
+    "Tercihler kaydedildi.",
+    "Preferences saved.",
+    "設定を保存しました。"
+  ],
+  [
+    "InvalidToken",
+    "Bağlantı geçersiz, süresi dolmuş veya daha önce kullanılmış.",
+    "The link is invalid, expired, or already used.",
+    "リンクが無効、有効期限切れ、または使用済みです。"
+  ],
+  [
+    "ConcurrentChange",
+    "Kayıt başka bir işlemle değişti. Sayfayı yenileyip yeniden deneyin.",
+    "The record changed in another operation. Refresh and retry.",
+    "別の操作でデータが変更されました。更新して再試行してください。"
+  ],
+  [
+    "TokenCooldown",
+    "Yeni bağlantı istemeden önce biraz bekleyin.",
+    "Wait before requesting another link.",
+    "新しいリンクを要求する前に、しばらくお待ちください。"
+  ],
+  [
+    "InvalidPublicUrl",
+    "E-posta bağlantı adresi güvenli biçimde yapılandırılmamış.",
+    "The email link base URL is not securely configured.",
+    "メールリンクの基準URLが安全に設定されていません。"
+  ],
+  [
+    "ComparisonLimit",
+    "En fazla dört konaklama karşılaştırılabilir.",
+    "You may compare up to four stays.",
+    "比較できる宿泊施設は最大4件です。"
+  ],
+  [
+    "KyotoDistricts",
+    "Kyoto bölgeleri",
+    "Kyoto districts",
+    "京都のエリア"
+  ],
+  [
+    "Attractions",
+    "Gezilecek yerler",
+    "Attractions",
+    "観光スポット"
+  ],
+  [
+    "TravelGuides",
+    "Kyoto seyahat rehberi",
+    "Kyoto travel guide",
+    "京都旅行ガイド"
+  ],
+  [
+    "FAQ",
+    "Sık sorulan sorular",
+    "FAQ",
+    "よくある質問"
+  ],
+  [
+    "SiteSettings",
+    "Site ayarları",
+    "Site settings",
+    "サイト設定"
+  ],
+  [
+    "SiteContent",
+    "Site içerikleri",
+    "Site content",
+    "サイトコンテンツ"
+  ],
+  [
+    "Add",
+    "Ekle",
+    "Add",
+    "追加"
+  ],
+  [
+    "Kind",
+    "Tür",
+    "Type",
+    "種類"
+  ],
+  [
+    "DistrictType",
+    "Bölge türü",
+    "District type",
+    "エリアの種類"
+  ],
+  [
+    "OfficialWard",
+    "Resmî idari bölge",
+    "Official administrative ward",
+    "行政区"
+  ],
+  [
+    "TouristArea",
+    "Turistik semt veya alan",
+    "Tourist area",
+    "観光エリア"
+  ],
+  [
+    "ParentWard",
+    "Bağlı resmî idari bölge",
+    "Parent administrative ward",
+    "所属する行政区"
+  ],
+  [
+    "DistrictTypeNotice",
+    "Turistik semtler ile resmî idari bölgeler ayrı kayıtlardır. Turistik alan için uygun idari bölgeyi seçin.",
+    "Tourist areas and administrative wards are distinct records. Select the appropriate ward for a tourist area.",
+    "観光エリアと行政区は別のデータです。観光エリアには適切な行政区を選択してください。"
+  ],
+  [
+    "None",
+    "Yok",
+    "None",
+    "なし"
+  ],
+  [
+    "Latitude",
+    "Enlem",
+    "Latitude",
+    "緯度"
+  ],
+  [
+    "Longitude",
+    "Boylam",
+    "Longitude",
+    "経度"
+  ],
+  [
+    "CoordinatesCultureHint",
+    "Ondalık ayırıcı: {0}. Enlem ve boylamı birlikte girin.",
+    "Decimal separator: {0}. Enter latitude and longitude together.",
+    "小数点の区切りは「{0}」です。緯度と経度を一緒に入力してください。"
+  ],
+  [
+    "SettingKey",
+    "Ayar veya içerik anahtarı",
+    "Setting or content key",
+    "設定またはコンテンツのキー"
+  ],
+  [
+    "Value",
+    "Değer",
+    "Value",
+    "値"
+  ],
+  [
+    "NoSecretsInSettings",
+    "Bu alanlarda parola veya API anahtarı saklamayın. Güvenlik ayarları User Secrets/ortam değişkenlerindedir.",
+    "Do not store passwords or API keys here. Security settings belong in User Secrets or environment variables.",
+    "ここにパスワードやAPIキーを保存しないでください。安全な設定はUser Secretsまたは環境変数で管理します。"
+  ],
+  [
+    "SiteTitle",
+    "Site başlığı",
+    "Site title",
+    "サイト名"
+  ],
+  [
+    "ContactEmail",
+    "İletişim e-postası",
+    "Contact email",
+    "お問い合わせメール"
+  ],
+  [
+    "SupportPhone",
+    "Destek telefonu",
+    "Support phone",
+    "問い合わせ電話番号"
+  ],
+  [
+    "DefaultCheckIn",
+    "Varsayılan giriş saati",
+    "Default check-in time",
+    "標準チェックイン時刻"
+  ],
+  [
+    "DefaultCheckOut",
+    "Varsayılan çıkış saati",
+    "Default check-out time",
+    "標準チェックアウト時刻"
+  ],
+  [
+    "NewsletterNotice",
+    "Abonelik bilgilendirmesi",
+    "Newsletter notice",
+    "ニュースレターのお知らせ"
+  ],
+  [
+    "ReservationNotice",
+    "Rezervasyon bilgilendirmesi",
+    "Reservation notice",
+    "予約のお知らせ"
+  ],
+  [
+    "Question",
+    "Soru",
+    "Question",
+    "質問"
+  ],
+  [
+    "Answer",
+    "Yanıt",
+    "Answer",
+    "回答"
+  ],
+  [
+    "ContactMessages",
+    "İletişim mesajları",
+    "Contact messages",
+    "問い合わせメッセージ"
+  ],
+  [
+    "NewsletterManagement",
+    "Abonelik yönetimi",
+    "Newsletter management",
+    "ニュースレター管理"
+  ],
+  [
+    "ActivityLogs",
+    "Sistem aktivite kayıtları",
+    "Activity logs",
+    "操作履歴"
+  ],
+  [
+    "EmailOutbox",
+    "E-posta bekleme kuyruğu",
+    "Email outbox",
+    "メール送信待ちキュー"
+  ],
+  [
+    "Reply",
+    "Yanıt",
+    "Reply",
+    "返信"
+  ],
+  [
+    "QueueReply",
+    "Yanıtı kuyruğa al",
+    "Queue reply",
+    "返信をキューに登録"
+  ],
+  [
+    "Unread",
+    "Okunmadı",
+    "Unread",
+    "未読"
+  ],
+  [
+    "Reviewed",
+    "İncelendi",
+    "Reviewed",
+    "確認済み"
+  ],
+  [
+    "Archived",
+    "Arşivlendi",
+    "Archived",
+    "アーカイブ済み"
+  ],
+  [
+    "ReplyPreparing",
+    "Yanıt kuyruğa hazırlanıyor",
+    "Preparing reply",
+    "返信の準備中"
+  ],
+  [
+    "ReplyQueued",
+    "Yanıt kuyrukta; gönderilmedi",
+    "Reply queued; not sent",
+    "返信はキュー待機中・未送信"
+  ],
+  [
+    "Activity",
+    "Aktivite",
+    "Activity",
+    "操作"
+  ],
+  [
+    "Date",
+    "Tarih",
+    "Date",
+    "日時"
+  ],
+  [
+    "Purpose",
+    "Amaç",
+    "Purpose",
+    "用途"
+  ],
+  [
+    "AwaitingTransport",
+    "Taşıma altyapısı bekleniyor; gönderilmedi",
+    "Awaiting transport; not sent",
+    "送信機能待ち・未送信"
+  ],
+  [
+    "Expired",
+    "Süresi doldu",
+    "Expired",
+    "有効期限切れ"
+  ],
+  [
+    "verify",
+    "E-posta doğrulama",
+    "Email verification",
+    "メールの確認"
+  ],
+  [
+    "reset",
+    "Parola sıfırlama",
+    "Password reset",
+    "パスワードのリセット"
+  ],
+  [
+    "emailchange",
+    "E-posta değişikliği",
+    "Email change",
+    "メールアドレスの変更"
+  ],
+  [
+    "contact-reply",
+    "İletişim yanıtı",
+    "Contact reply",
+    "問い合わせへの返信"
+  ],
+  [
+    "newsletter-confirm",
+    "Abonelik doğrulaması",
+    "Newsletter confirmation",
+    "ニュースレターの確認"
+  ],
+  [
+    "newsletter-unsubscribe",
+    "Abonelikten ayrılma bağlantısı",
+    "Unsubscribe link",
+    "配信停止リンク"
+  ],
+  [
+    "DiscoverKyoto",
+    "Kyoto'yu keşfet",
+    "Discover Kyoto",
+    "京都を巡る"
+  ],
+  [
+    "Contact",
+    "İletişim",
+    "Contact",
+    "お問い合わせ"
+  ],
+  [
+    "Subject",
+    "Konu",
+    "Subject",
+    "件名"
+  ],
+  [
+    "Message",
+    "Mesaj",
+    "Message",
+    "メッセージ"
+  ],
+  [
+    "Submit",
+    "Gönder",
+    "Submit",
+    "送信"
+  ],
+  [
+    "ContactRecorded",
+    "Mesajınız veritabanına kaydedildi. E-posta gönderimi yapılmadı.",
+    "Your message was saved. No email was sent.",
+    "メッセージを保存しました。メールは送信されていません。"
+  ],
+  [
+    "Newsletter",
+    "E-posta aboneliği",
+    "Newsletter",
+    "ニュースレター"
+  ],
+  [
+    "NewsletterConsent",
+    "Bu adrese tanıtım aboneliği için doğrulama isteğini kabul ediyorum.",
+    "I consent to a newsletter confirmation request for this address.",
+    "このアドレスへのニュースレター確認リクエストに同意します。"
+  ],
+  [
+    "Subscribe",
+    "Abone ol",
+    "Subscribe",
+    "登録"
+  ],
+  [
+    "Unsubscribe",
+    "Abonelikten ayrıl",
+    "Unsubscribe",
+    "配信停止"
+  ],
+  [
+    "NewsletterRequestRecorded",
+    "Uygun adres için abonelik doğrulaması kuyruğa alındı; e-posta gönderilmedi.",
+    "A confirmation request for an eligible address was queued; no email was sent.",
+    "対象のアドレスへの確認リクエストをキューに登録しました。メールは未送信です。"
+  ],
+  [
+    "NewsletterConfirmed",
+    "Abonelik doğrulandı.",
+    "Subscription confirmed.",
+    "登録を確認しました。"
+  ],
+  [
+    "NewsletterUnsubscribed",
+    "Abonelikten ayrıldınız.",
+    "You are unsubscribed.",
+    "配信を停止しました。"
+  ],
+  [
+    "Unsubscribed",
+    "Abonelikten ayrıldı",
+    "Unsubscribed",
+    "配信停止済み"
+  ],
+  [
+    "ConsentRequired",
+    "Abonelik için açık onay gereklidir.",
+    "Explicit consent is required to subscribe.",
+    "登録には明示的な同意が必要です。"
+  ],
+  [
+    "ManagedDistrict",
+    "Yönetilen bölge",
+    "Managed district",
+    "管理されたエリア"
+  ],
+  [
+    "ManagedAmenities",
+    "Yönetilen olanaklar",
+    "Managed amenities",
+    "管理された設備"
+  ],
+  [
+    "LegacyManualValue",
+    "Mevcut manuel alanı kullan",
+    "Use existing manual value",
+    "既存の手動入力を使用"
+  ],
+  [
+    "InvalidDistrictKind",
+    "Resmî bölge veya turistik alan türünü seçin.",
+    "Select administrative ward or tourist area.",
+    "行政区または観光エリアを選択してください。"
+  ],
+  [
+    "InvalidCoordinates",
+    "Enlem ve boylamı geçerli sınırlar içinde birlikte girin.",
+    "Enter valid latitude and longitude together.",
+    "有効な緯度と経度を一緒に入力してください。"
+  ],
+  [
+    "InvalidSetting",
+    "Bu ayar anahtarına izin verilmiyor.",
+    "This setting key is not allowed.",
+    "この設定キーは使用できません。"
+  ],
+  [
+    "DistrictInUse",
+    "Bölge ilişkili kayıtlarda kullanılıyor; silinemez.",
+    "This district is referenced and cannot be deleted.",
+    "参照されているエリアは削除できません。"
+  ],
+  [
+    "AmenityInUse",
+    "Olanak konaklamalarda kullanılıyor; silinemez.",
+    "This amenity is used by stays and cannot be deleted.",
+    "宿泊施設で使用中の設備は削除できません。"
+  ],
+  [
+    "'{0}' and '{1}' do not match.",
+    "{0} ve {1} eşleşmiyor.",
+    "'{0}' and '{1}' do not match.",
+    "{0}と{1}が一致しません。"
+  ],
+  [
+    "Member.Profile",
+    "Profil güncellendi",
+    "Profile updated",
+    "プロフィールを更新"
+  ],
+  [
+    "Member.Preferences",
+    "Tercihler güncellendi",
+    "Preferences updated",
+    "設定を更新"
+  ],
+  [
+    "Member.Security",
+    "Parola değiştirildi",
+    "Password changed",
+    "パスワードを変更"
+  ],
+  [
+    "Member.RevokeSessions",
+    "Oturumlar geçersiz kılındı",
+    "Sessions revoked",
+    "セッションを無効化"
+  ],
+  [
+    "Member.ChangeEmail",
+    "E-posta değişikliği istendi",
+    "Email change requested",
+    "メール変更を申請"
+  ],
+  [
+    "Member.Favorite",
+    "Favoriler güncellendi",
+    "Favorites updated",
+    "お気に入りを更新"
+  ],
+  [
+    "Member.Compare",
+    "Karşılaştırma güncellendi",
+    "Comparison updated",
+    "比較を更新"
+  ],
+  [
+    "Member.Review",
+    "Kullanıcı yorumu kaydedildi",
+    "Member review saved",
+    "レビューを保存"
+  ],
+  [
+    "Member.DeleteReview",
+    "Kullanıcı yorumu silindi",
+    "Member review deleted",
+    "レビューを削除"
+  ],
+  [
+    "Member.RequestCancellation",
+    "Kullanıcı iptal istedi",
+    "Member requested cancellation",
+    "キャンセルを申請"
+  ],
+  [
+    "Member.ReadNotification",
+    "Bildirim okundu",
+    "Notification read",
+    "通知を既読"
+  ],
+  [
+    "Catalog.Edit",
+    "İçerik kaydedildi",
+    "Content saved",
+    "コンテンツを保存"
+  ],
+  [
+    "Catalog.Delete",
+    "İçerik silindi",
+    "Content deleted",
+    "コンテンツを削除"
+  ],
+  [
+    "Engagement.Reply",
+    "Yanıt kuyruğa alındı",
+    "Reply queued",
+    "返信をキュー登録"
+  ],
+  [
+    "Engagement.ContactStatus",
+    "Mesaj durumu değişti",
+    "Message status changed",
+    "メッセージの状態を更新"
+  ],
+  [
+    "Engagement.Unsubscribe",
+    "Abonelik durduruldu",
+    "Subscription stopped",
+    "配信を停止"
+  ],
+  [
+    "Account.ConfirmEmail",
+    "E-posta doğrulandı",
+    "Email verified",
+    "メールを確認"
+  ],
+  [
+    "Account.ConfirmEmailChange",
+    "E-posta değiştirildi",
+    "Email changed",
+    "メールを変更"
+  ],
+  [
+    "Account.ResetPassword",
+    "Parola sıfırlandı",
+    "Password reset",
+    "パスワードをリセット"
+  ],
+  [
+    "SecurityActivity",
+    "Hesap güvenlik geçmişi",
+    "Account security history",
+    "アカウントのセキュリティ履歴"
+  ],
+  [
+    "Security.Registered",
+    "Hesap oluşturuldu",
+    "Account created",
+    "アカウントを作成"
+  ],
+  [
+    "Security.EmailVerified",
+    "E-posta doğrulandı",
+    "Email verified",
+    "メールを確認"
+  ],
+  [
+    "Security.EmailChanged",
+    "E-posta değiştirildi",
+    "Email changed",
+    "メールを変更"
+  ],
+  [
+    "Security.PasswordReset",
+    "Parola sıfırlandı",
+    "Password reset",
+    "パスワードをリセット"
+  ],
+  [
+    "Security.PasswordChanged",
+    "Parola değiştirildi",
+    "Password changed",
+    "パスワードを変更"
+  ],
+  [
+    "Security.SessionsRevoked",
+    "Tüm oturumlar geçersiz kılındı",
+    "All sessions revoked",
+    "すべてのセッションを無効化"
+  ],
+  [
+    "AdministrativeWards",
+    "İlgili resmî idari bölgeler (çoklu seçim)",
+    "Related administrative wards (multiple)",
+    "関連する行政区（複数選択）"
+  ],
+  [
+    "InvalidField",
+    "{0} alanının değeri geçersiz.",
+    "The value for {0} is invalid.",
+    "{0}の値が無効です。"
+  ],
+  [
+    "NumberRequired",
+    "{0} alanına sayı girin.",
+    "Enter a number for {0}.",
+    "{0}に数値を入力してください。"
+  ],
+  [
+    "RequiredField",
+    "{0} alanı zorunludur.",
+    "The {0} field is required.",
+    "{0}は必須です。"
+  ],
+  [
+    "Body",
+    "İçerik",
+    "Content",
+    "内容"
+  ],
+  [
+    "Culture",
+    "Dil",
+    "Language",
+    "言語"
+  ],
+  [
+    "Version",
+    "Sürüm",
+    "Version",
+    "バージョン"
+  ],
+  [
+    "PlatformNotice",
+    "Platform bildirimi",
+    "Platform notification",
+    "プラットフォーム通知"
+  ],
+  [
+    "InAppOnlyNotice",
+    "Bu işlem yalnız uygulama içi bildirim oluşturur; e-posta göndermez.",
+    "This creates an in-app notification only; it does not send email.",
+    "この操作ではアプリ内通知のみを作成し、メールは送信しません。"
+  ],
+  [
+    "PublishNotification",
+    "Bildirim yayınla",
+    "Publish notification",
+    "通知を公開"
+  ],
+  [
+    "Engagement.Notify",
+    "Uygulama içi bildirim yayınlandı",
+    "In-app notification published",
+    "アプリ内通知を公開"
+  ]
+]

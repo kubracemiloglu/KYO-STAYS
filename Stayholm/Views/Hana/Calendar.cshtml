@@ -1,0 +1,15 @@
+@model List<Stayholm.Dtos.ReservationDtos.ResultReservationDto>
+@{Layout="~/Views/AdminLayout/Index.cshtml";ViewData["Title"]=T["Calendar"];DateTime first=ViewBag.First;}
+<main class="admin__main"><section class="phase-panel"><h1>@T["Calendar"]</h1>
+<nav><a asp-action="Calendar" asp-route-month="@first.AddMonths(-1).ToString("yyyy-MM-dd")">← @T["Previous"]</a>
+<strong>@first.ToString("MMMM yyyy") · JST</strong>
+<a asp-action="Calendar" asp-route-month="@first.AddMonths(1).ToString("yyyy-MM-dd")">@T["Next"] →</a></nav>
+<div class="month">
+@for(var n=0;n<((int)first.DayOfWeek+6)%7;n++){<span class="gapday"></span>}
+@for(var d=first;d<first.AddMonths(1);d=d.AddDays(1)){
+ var rows=Model.Where(r=>r.CheckInDate<=d&&r.CheckOutDate>d).ToArray();
+ <details><summary>@d.ToString("dd ddd") · @rows.Length</summary>
+ @foreach(var r in rows){<p><a asp-controller="Reservation" asp-action="Details" asp-route-id="@r.ReservationId">@r.HouseTitle</a> · @T[r.Status]</p>}</details>
+}
+</div></section></main>
+

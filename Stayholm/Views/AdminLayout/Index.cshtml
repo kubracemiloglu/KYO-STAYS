@@ -1,0 +1,21 @@
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="@System.Globalization.CultureInfo.CurrentUICulture.Name">
+@await Component.InvokeAsync("_AdminLayoutStyleComponentPartial")
+<body>
+    @await Component.InvokeAsync("_AdminLayoutSvgIconComponentPartial")
+    <div class="admin" id="admin">
+
+        @await Component.InvokeAsync("_AdminLayoutNavbarComponentPartial")
+
+        @await Component.InvokeAsync("_AdminLayoutSidebarComponentPartial")
+        @RenderBody()
+    </div>
+    <div class="toast" id="toast" role="status"><span id="toastText"></span></div>
+    @await Component.InvokeAsync("_AdminLayoutScriptComponentPartial")
+    <script src="~/js/phase1-images.js" asp-append-version="true"></script>
+<script src="~/js/sakura.js" asp-append-version="true"></script><script src="~/js/motion.js" asp-append-version="true"></script></body>
+</html>
+

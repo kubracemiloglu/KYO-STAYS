@@ -1,0 +1,4 @@
+@model Stayholm.Dtos.EngagementDtos.NewsletterTokenDto
+@{var action=ViewContext.RouteData.Values["action"]!.ToString();ViewData["Title"]=T["Newsletter"];}
+<section class="phase-panel"><h1>@T["Newsletter"]</h1><form asp-action="@action" method="post"><div asp-validation-summary="All"></div><input asp-for="Id" type="hidden" /><input asp-for="Token" type="hidden" /><button>@T[action=="Unsubscribe"?"Unsubscribe":"Confirm"]</button></form></section>
+

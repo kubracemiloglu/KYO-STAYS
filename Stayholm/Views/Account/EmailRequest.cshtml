@@ -1,0 +1,4 @@
+@model Stayholm.Dtos.MemberDtos.EmailRequestDto
+@{var action=ViewContext.RouteData.Values["action"]!.ToString();ViewData["Title"]=T[action=="ForgotPassword"?"ForgotPassword":"ResendVerification"];}
+<section class="phase-panel narrow"><h1>@ViewData["Title"]</h1><form method="post" asp-action="@action"><div asp-validation-summary="All"></div><label asp-for="Email">@T["Email"]</label><input asp-for="Email" required /><p>@T["EmailTransportPending"]</p><button>@T["RequestLink"]</button></form></section>
+

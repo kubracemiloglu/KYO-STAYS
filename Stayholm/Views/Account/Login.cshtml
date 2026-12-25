@@ -1,0 +1,11 @@
+@model LoginModel
+@{ViewData["Title"]=T["Login"];}
+<section class="phase-panel narrow"><h1>@T["Login"]</h1>
+<form method="post" asp-action="Login">
+<input type="hidden" name="returnUrl" value="@ViewBag.ReturnUrl" />
+<div asp-validation-summary="All" role="alert"></div>
+<label asp-for="Email">@T["Email"]</label><input asp-for="Email" autocomplete="username" required />
+<label asp-for="Password">@T["Password"]</label><input asp-for="Password" autocomplete="current-password" required />
+<label><input asp-for="RememberMe" /> @T["RememberMe"]</label>
+<button class="btn btn--primary" type="submit">@T["Login"]</button></form><nav><a asp-action="Register">@T["Register"]</a><a asp-action="ForgotPassword">@T["ForgotPassword"]</a><a asp-action="ResendVerification">@T["ResendVerification"]</a></nav></section>
+

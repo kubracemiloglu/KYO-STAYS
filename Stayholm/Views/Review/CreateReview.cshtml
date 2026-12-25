@@ -1,0 +1,7 @@
+@model Stayholm.Dtos.ReviewDtos.CreateReviewDto
+@{Layout="~/Views/AdminLayout/Index.cshtml";ViewData["Title"]=T["CreateReview"];}
+<main class="admin__main"><section class="phase-panel"><h1>@T["CreateReview"]</h1><form asp-action="CreateReview" method="post"><div asp-validation-summary="All" role="alert"></div>
+<label asp-for="ReservationId">@T["CompletedStay"]</label><select asp-for="ReservationId" required>@foreach(var r in (List<Stayholm.Dtos.ReservationDtos.ResultReservationDto>)ViewBag.Reservations){<option value="@r.ReservationId">@r.UserName — @r.HouseTitle — @r.ReservationCode</option>}</select>
+<label asp-for="Rating">@T["Rating"]</label><select asp-for="Rating">@for(var i=1;i<=5;i++){<option value="@i">@i / 5</option>}</select>
+<label asp-for="Comment">@T["Comment"]</label><textarea asp-for="Comment" required minlength="10" maxlength="1000"></textarea><p>@T["ReviewModerationNotice"]</p><button class="btn btn--primary">@T["Save"]</button></form></section></main>
+

@@ -1,0 +1,4 @@
+@model List<MYAcademy_AirbnbProject.Entities.Notification>
+@{Layout="_MemberLayout";ViewData["Title"]=T["Notifications"];}
+<section class="phase-panel"><h1>@T["Notifications"]</h1>@foreach(var n in Model){<article class="review"><p>@(n.Message!=null?LocalizedText.Get(n.Message,n.Messages):T[n.MessageKey].Value) @if(!string.IsNullOrEmpty(n.StatusKey)){<span>@T[n.StatusKey]</span>}</p><a href="@n.LocalUrl">@T["Details"]</a><p>@n.CreatedUtc.ToString("g")</p>@if(n.ReadUtc==null){<form asp-action="ReadNotification" method="post"><input name="id" value="@n.NotificationId" type="hidden" /><button>@T["MarkRead"]</button></form>}</article>}@if(Model.Count==0){<p>@T["NoResults"]</p>}</section>
+

@@ -1,0 +1,12 @@
+@using static Stayholm.Services.Integrations.Words
+@model List<Stayholm.Services.Integrations.HanaTurn>
+@{ViewData["Title"]="HANA AI";}
+<div class="studio"><aside><div class="eyebrow">京都 ・ 花</div><h1>HANA</h1><p>@L("Kişisel Kyoto rehberin","Your personal Kyoto concierge","あなただけの京都ガイド")</p>
+@if(User.Identity?.IsAuthenticated!=true){<a href="/Account/Login?returnUrl=/Hana">@T["Login"] →</a>}
+else{<a href="#history">@L("Geçmiş ve planlar","History and plans","履歴と旅程") ↓</a>}</aside>
+<partial name="_Hana"/></div>
+@if(Model.Count>0){<section id="history" class="phase-panel"><h2>@L("Geçmiş ve planlar","History and plans","履歴と旅程")</h2>
+@foreach(var turn in Model){<article class="review" id="turn-@turn.Id"><small>@turn.Created.ToString("g") UTC</small><h3>@turn.Question</h3><p>@turn.Answer</p>
+<button data-thread="@turn.Thread">@L("Sürdür","Continue","続ける")</button>
+@if(turn.Plan.Length>0){<form method="post" asp-action="Save"><input type="hidden" name="id" value="@turn.Id"><input type="hidden" name="version" value="@turn.Version"><textarea name="plan" rows="8" maxlength="8000" required>@turn.Plan</textarea><button>@(turn.Saved?T["Edit"]:T["Save"])</button> <a asp-action="PlanPdf" asp-route-id="@turn.Id">PDF ↓</a></form>
+<div class="kyomap" data-wards="@string.Join(",",turn.Districts)"></div>}</article>}</section>}

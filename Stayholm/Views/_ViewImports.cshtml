@@ -1,0 +1,7 @@
+﻿@using Stayholm
+@using Stayholm.Models
+@using Stayholm.Infrastructure
+@inject Microsoft.Extensions.Localization.IStringLocalizer<Stayholm.SharedResource> T
+@inject Microsoft.Extensions.Options.IOptions<Stayholm.Settings.ReservationOptions> ReservationSettings
+@inject Stayholm.Services.Abstract.IPortalSettingsService PortalSettings
+@addTagHelper *, Microsoft.AspNetCore.Mvc.TagHelpers

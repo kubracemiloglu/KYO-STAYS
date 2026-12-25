@@ -1,0 +1,9 @@
+@model Stayholm.Dtos.CatalogDtos.CatalogListDto
+@{Layout="~/Views/AdminLayout/Index.cshtml";ViewData["Title"]=T[Model.Module.Label];}
+<main class="admin__main"><section class="phase-panel"><h1>@T[Model.Module.Label]</h1><a asp-action="Edit" asp-route-module="@Model.Module.Slug">@T["Add"]</a>
+<form method="get" class="filter-row"><input name="module" value="@Model.Module.Slug" type="hidden" /><label>@T["Search"]<input name="query" value="@ViewBag.Query" maxlength="120" /></label><button>@T["Filter"]</button></form>
+<div class="table-wrap"><table class="table"><thead><tr><th>@T["Title"]</th><th>@T["Status"]</th><th>@T["Kind"]</th><th>@T["Actions"]</th></tr></thead><tbody>
+@foreach(var row in Model.Items){<tr><td>@LocalizedText.Get(row.Title,row.Titles)</td><td>@T[row.IsActive?"Active":"Inactive"]</td><td>@(row.Kind is "OfficialWard" or "TouristArea"?T[row.Kind].Value:row.Kind)</td><td><a asp-action="Edit" asp-route-module="@Model.Module.Slug" asp-route-id="@row.Id">@T["Edit"]</a><form asp-action="Delete" method="post" class="inline"><input name="module" value="@Model.Module.Slug" type="hidden" /><input name="id" value="@row.Id" type="hidden" /><input name="version" value="@row.Version" type="hidden" /><button>@T["Delete"]</button></form></td></tr>}
+</tbody></table></div>@if(Model.Items.Count==0){<p>@T["NoResults"]</p>}
+<nav>@if(Model.Page>1){<a asp-action="Index" asp-route-module="@Model.Module.Slug" asp-route-query="@ViewBag.Query" asp-route-page="@(Model.Page-1)">@T["Previous"]</a>}@if(Model.HasNext){<a asp-action="Index" asp-route-module="@Model.Module.Slug" asp-route-query="@ViewBag.Query" asp-route-page="@(Model.Page+1)">@T["Next"]</a>}</nav></section></main>
+

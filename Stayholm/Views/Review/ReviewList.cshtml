@@ -1,0 +1,6 @@
+@{Layout="~/Views/AdminLayout/Index.cshtml";ViewData["Title"]=T["Reviews"];}
+<main class="admin__main"><section class="phase-panel"><h1>@T["Reviews"]</h1><a asp-action="CreateReview" class="btn btn--primary">@T["CreateReview"]</a>
+<div class="filter-row"><label>@T["Search"]<input id="tableSearch" type="search" /></label><label>@T["Status"]<select id="statusFilter"><option value="">@T["All"]</option>@foreach(var s in new[]{"Pending","Approved","Rejected","Hidden"}){<option value="@s">@T[s]</option>}</select></label><label>@T["Rating"]<select id="ratingFilter"><option value="">@T["All"]</option>@for(var i=1;i<=5;i++){<option>@i</option>}</select></label><button id="exportRows" type="button">@T["ExportCsv"]</button></div>
+@await Component.InvokeAsync("_ReviewListComponentPartial")
+</section></main><script src="~/js/phase1-table.js" asp-append-version="true"></script>
+

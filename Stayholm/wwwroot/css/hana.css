@@ -1,0 +1,27 @@
+.guest .bud{position:fixed;right:22px;bottom:24px;z-index:20;display:flex;align-items:center;gap:9px;color:white;background:#542034;border:1px solid #fff5;border-radius:40px;box-shadow:0 6px 22px #33141e33;padding:10px 17px;font:17px var(--serif);letter-spacing:.1em}
+.Home-Index .bud{bottom:106px;right:1vw;flex-direction:column;font-size:12px;padding:10px}
+.guest #hana{position:fixed;inset:auto 20px 20px auto;margin:0;padding:0;width:435px;max-height:93svh;border-radius:7px;box-shadow:0 20px 50px #160a1166}
+#hana .bar,.concierge header,.concierge form div,.travel,.hanalink{display:flex;align-items:center;justify-content:space-between;gap:14px}
+#hana .bar{padding:10px 20px;background:#461d2c;color:white;font-size:13px}
+.concierge{display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;height:min(74svh,820px);min-width:0;background:#fffcf8;padding:clamp(15px,2vw,36px);gap:16px}
+.concierge header{justify-content:start;font:26px var(--serif);border-bottom:1px solid var(--line);padding-bottom:14px}
+.concierge header button{margin-left:auto}.concierge small{display:block;font:12px/1.55 Ink;color:#70545c}
+.messages{position:relative;overflow:auto;overscroll-behavior:contain;overflow-wrap:anywhere;padding-right:8px}
+.messages p,.messages article{white-space:pre-line;padding:17px;background:#f5ebe8;border-radius:0 18px 18px;margin:0 0 14px;width:fit-content}
+.messages .mine{margin-left:auto;background:var(--wine);color:white;border-radius:18px 0 18px 18px}
+.messages article button,.messages article>a{display:block;color:var(--wine);margin-top:10px;text-decoration:underline}
+.messages .recommend{padding:12px;background:white;text-decoration:none;overflow:auto}
+.recommend img{width:84px;height:86px;object-fit:cover;float:left;margin-right:12px}
+.ideas{display:flex;gap:6px;flex-wrap:wrap}.ideas>*{border:1px solid var(--line)!important;padding:6px 12px!important;border-radius:24px;font-size:12px}
+.concierge form div{margin-top:8px;border:1px solid var(--line);padding:6px 6px 6px 15px;background:white;border-radius:30px}
+.concierge input{border:none;background:none;min-width:0;flex:1}.concierge form button{background:var(--wine);color:white;width:40px;height:40px;border-radius:50%}
+.concierge :disabled{opacity:.6}
+.studio{display:grid;grid-template-columns:38% 62%;margin:4vw auto;width:90%;max-width:1420px}
+.studio aside{background:linear-gradient(#30192455,#291020cb),url(/brand/1.webp) center/cover;color:white;padding:4vw;display:flex;flex-direction:column;justify-content:end}
+.hanalink{padding:60px 8%;color:var(--wine)!important;font:clamp(28px,4vw,60px) var(--serif)}.hanalink em{font-size:.75em}
+.travel{padding:15px 6%;font-size:12px;border-bottom:1px solid var(--line);flex-wrap:wrap}.travel select{background:none;border:none;color:var(--wine)}.travel a{text-decoration:underline}
+.kyomap,.dates{margin:28px 0}.loadedmap{height:380px;isolation:isolate}.guest .loadedmap img{max-width:none}.guest .loadedmap svg{width:auto;height:auto;stroke:none;fill:none}
+.dates{padding:18px;border:1px solid var(--line);text-align:center}.dates strong{margin:0 14px}.dates div{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;margin:20px 0}
+.guest .dates div button{padding:2px;background:#f0e6df;color:var(--wine)}.dates div button:disabled{opacity:.38;text-decoration:line-through}.guest .dates div button:is(.marked,:hover){background:var(--wine);color:white}
+@media(prefers-reduced-motion:no-preference){.typing{animation:breathe 1s infinite alternate}@keyframes breathe{to{opacity:.45}}}
+@media(max-width:760px){.studio{display:block;margin:0;width:100%}.studio aside{padding:24px}.studio aside h1,.studio aside p{display:none}.guest #hana{inset:auto 0 0;width:100%;max-width:none}.guest .bud,.Home-Index .bud{bottom:65px;right:10px;padding:8px;font-size:0;gap:0}.Explore-Details .bud{bottom:100px}.hanalink{flex-wrap:wrap}.Home-Index .bud{bottom:9px;right:auto;left:46%}.concierge{height:79svh;gap:9px}.ideas{max-height:84px;overflow:auto}.dates{padding:6px}}

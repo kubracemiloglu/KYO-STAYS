@@ -1,0 +1,28 @@
+@using Stayholm.Dtos.CategoryDtos
+<div asp-validation-summary="All" role="alert"></div>
+<label for="Title">@T["Title"]</label><input id="Title" name="Title" value="@Model.Title" maxlength="180" required />
+<label for="Description">@T["Description"]</label><textarea id="Description" name="Description" maxlength="10000" required>@Model.Description</textarea>
+<label for="CategoryId">@T["Category"]</label><select id="CategoryId" name="CategoryId" required>
+@foreach(var c in (List<ResultCategoryDto>)ViewBag.Categories){<option value="@c.CategoryId" selected="@(Model.CategoryId==c.CategoryId)">@LocalizedText.Get(c.CategoryName,c.LocalizedNames)</option>}</select>
+<label for="City">@T["City"]</label><input id="City" name="City" value="@Model.City" required />
+<label for="District">@T["District"]</label><input id="District" name="District" value="@Model.District" required />
+<label for="DistrictId">@T["ManagedDistrict"]</label><select id="DistrictId" name="DistrictId"><option value="">@T["LegacyManualValue"]</option>@foreach(var district in (List<Stayholm.Dtos.CatalogDtos.CatalogDto>)ViewBag.Districts){<option value="@district.Id" selected="@(Model.DistrictId==district.Id)">@LocalizedText.Get(district.Title,district.Titles)</option>}</select>
+<label for="AmenityIds">@T["ManagedAmenities"]</label><select id="AmenityIds" name="AmenityIds" multiple>@foreach(var amenity in (List<Stayholm.Dtos.CatalogDtos.CatalogDto>)ViewBag.ManagedAmenities){<option value="@amenity.Id" selected="@(Model.AmenityIds.Contains(amenity.Id))">@LocalizedText.Get(amenity.Title,amenity.Titles)</option>}</select>
+<label for="PricePerNight">@T["PricePerNight"] (JPY)</label><input id="PricePerNight" name="PricePerNight" type="number" min="1" step="1" value="@Model.PricePerNight.ToString(System.Globalization.CultureInfo.CurrentCulture)" required />
+<label for="GuestCapacity">@T["GuestCapacity"]</label><input id="GuestCapacity" name="GuestCapacity" type="number" min="1" max="50" value="@Model.GuestCapacity" required />
+<label for="BedroomCount">@T["BedroomCount"]</label><input id="BedroomCount" name="BedroomCount" type="number" min="0" max="50" value="@Model.BedroomCount" />
+<label for="BathroomCount">@T["BathroomCount"]</label><input id="BathroomCount" name="BathroomCount" type="number" min="0" max="50" value="@Model.BathroomCount" />
+<label for="PublicationStatus">@T["Status"]</label><select id="PublicationStatus" name="PublicationStatus">
+@foreach(var s in new[]{"Published","Draft","Inactive"}){<option value="@s" selected="@(Model.PublicationStatus==s)">@T[s]</option>}</select>
+<label><input name="IsActive" type="checkbox" value="true" checked="@Model.IsActive" /> @T["IsActive"]</label><input name="IsActive" type="hidden" value="false" />
+<label><input name="IsFeatured" type="checkbox" value="true" checked="@Model.IsFeatured" /> @T["IsFeatured"]</label><input name="IsFeatured" type="hidden" value="false" />
+<fieldset><legend>@T["ImageUrls"]</legend><p>@T["ImageUrlHelp"]</p>
+@for(var i=0;i<Math.Max(5,Model.ImageUrls?.Count??0);i++){<label for="image-@i">@T["ImageUrl"] @(i+1)</label><input id="image-@i" name="ImageUrls[@i]" value="@(Model.ImageUrls!=null && i<Model.ImageUrls.Count?Model.ImageUrls[i]:"")" />}</fieldset>
+<fieldset><legend>@T["Amenities"]</legend>
+@for(var i=0;i<Math.Max(5,Model.Amenities?.Count??0);i++){<label for="amenity-@i">@T["Amenity"] @(i+1)</label><input id="amenity-@i" name="Amenities[@i]" value="@(Model.Amenities!=null && i<Model.Amenities.Count?Model.Amenities[i]:"")" />}</fieldset>
+<fieldset><legend>@T["Translations"]</legend>
+@foreach(var language in new[]{"tr-TR","en-US","ja-JP"}){
+<label for="title-@language">@T["Title"] (@language)</label><input id="title-@language" name="LocalizedTitles[@language]" value="@(Model.LocalizedTitles?.ContainsKey(language)==true?Model.LocalizedTitles[language]:"")" />
+<label for="description-@language">@T["Description"] (@language)</label><textarea id="description-@language" name="LocalizedDescriptions[@language]">@(Model.LocalizedDescriptions?.ContainsKey(language)==true?Model.LocalizedDescriptions[language]:"")</textarea>
+}</fieldset>
+

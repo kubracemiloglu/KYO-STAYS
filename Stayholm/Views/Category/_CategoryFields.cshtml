@@ -1,0 +1,12 @@
+<div asp-validation-summary="All" role="alert"></div>
+<label for="CategoryName">@T["CategoryName"]</label><input id="CategoryName" name="CategoryName" value="@Model.CategoryName" required maxlength="120" />
+<label for="CategoryIcon">@T["CategoryIcon"]</label><input id="CategoryIcon" name="CategoryIcon" value="@Model.CategoryIcon" required maxlength="100" />
+<label for="ImageUrl">@T["ImageUrl"]</label><input id="ImageUrl" name="ImageUrl" value="@Model.ImageUrl" />
+<label for="SortOrder">@T["SortOrder"]</label><input id="SortOrder" name="SortOrder" type="number" value="@Model.SortOrder" />
+<label><input name="IsActive" type="checkbox" value="true" checked="@Model.IsActive" /> @T["IsActive"]</label><input name="IsActive" type="hidden" value="false" />
+<fieldset><legend>@T["Translations"]</legend>
+@foreach(var language in new[]{"tr-TR","en-US","ja-JP"}) {
+<label for="name-@language">@T["CategoryName"] (@language)</label>
+<input id="name-@language" name="LocalizedNames[@language]" value="@(Model.LocalizedNames?.ContainsKey(language)==true ? Model.LocalizedNames[language] : "")" maxlength="120" />
+}</fieldset>
+

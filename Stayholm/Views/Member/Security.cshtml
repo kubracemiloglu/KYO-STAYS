@@ -1,0 +1,5 @@
+@model Stayholm.Dtos.MemberDtos.PasswordChangeDto
+@{Layout="_MemberLayout";ViewData["Title"]=T["Security"];}
+<section class="phase-panel"><h1>@T["Security"]</h1><form method="post"><div asp-validation-summary="All"></div><label asp-for="CurrentPassword">@T["CurrentPassword"]</label><input asp-for="CurrentPassword" autocomplete="current-password" required /><label asp-for="Password">@T["NewPassword"]</label><input asp-for="Password" minlength="12" maxlength="128" autocomplete="new-password" required /><label asp-for="ConfirmPassword">@T["ConfirmPassword"]</label><input asp-for="ConfirmPassword" autocomplete="new-password" required /><p>@T["SessionRevocationNotice"]</p><button>@T["ChangePassword"]</button></form>
+<form asp-action="RevokeSessions" method="post"><button>@T["SignOutAll"]</button></form><h2>@T["SecurityActivity"]</h2>@foreach(var evt in ViewBag.SecurityEvents as List<MYAcademy_AirbnbProject.Entities.ActivityLog>??[]){<p>@T[evt.Action] · @evt.AtUtc.ToString("g")</p>}</section>
+

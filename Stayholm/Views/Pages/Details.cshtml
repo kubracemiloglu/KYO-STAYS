@@ -1,0 +1,4 @@
+@model Stayholm.Dtos.CatalogDtos.CatalogDto
+@{ViewData["Title"]=LocalizedText.Get(Model.Title,Model.Titles);}
+<article class="phase-panel"><h1>@ViewData["Title"]</h1>@if(Model.ImageUrl!=null){<img src="@SafeImage.Display(Model.ImageUrl)" alt="@ViewData["Title"]" loading="lazy" width="640" height="420" />}<p class="preserve-lines">@LocalizedText.Get(Model.Body,Model.Bodies)</p>@if(Model.Kind is "OfficialWard" or "TouristArea"){<p>@T[Model.Kind]</p>}</article>
+

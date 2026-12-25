@@ -1,0 +1,8 @@
+@model Stayholm.Dtos.MemberDtos.MemberTripsDto
+@{Layout="_MemberLayout";ViewData["Title"]=T["MyTrips"];}
+<section class="phase-panel"><h1>@T["MyTrips"]</h1><nav>@foreach(var f in new[]{"all","upcoming","past","cancelled"}){<a asp-action="Trips" asp-route-filter="@f">@T[f]</a>}</nav>
+<div class="table-wrap"><table class="table"><thead><tr><th>@T["House"]</th><th>@T["Dates"]</th><th>@T["Status"]</th><th>@T["TotalPrice"]</th><th>@T["Details"]</th></tr></thead><tbody>
+@foreach(var r in Model.Trips){<tr><td>@r.HouseTitle</td><td>@r.CheckInDate.ToString("d") → @r.CheckOutDate.ToString("d")</td><td>@T[r.Status]</td><td>@LocalizedText.Yen(r.TotalPrice)</td><td><a asp-action="Trip" asp-route-id="@r.ReservationId">@r.ReservationCode</a></td></tr>}
+</tbody></table></div>@if(Model.Trips.Count==0){<p>@T["NoResults"]</p>}
+<nav>@if(Model.Page>1){<a asp-action="Trips" asp-route-filter="@Model.Filter" asp-route-page="@(Model.Page-1)">@T["Previous"]</a>}@if(Model.HasNext){<a asp-action="Trips" asp-route-filter="@Model.Filter" asp-route-page="@(Model.Page+1)">@T["Next"]</a>}</nav></section>
+

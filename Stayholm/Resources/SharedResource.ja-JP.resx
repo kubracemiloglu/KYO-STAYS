@@ -1,0 +1,1173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <data name="Language" xml:space="preserve">
+    <value>言語</value>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>適用</value>
+  </data>
+  <data name="Home" xml:space="preserve">
+    <value>ホーム</value>
+  </data>
+  <data name="Explore" xml:space="preserve">
+    <value>宿泊先を探す</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+    <value>ログイン</value>
+  </data>
+  <data name="Logout" xml:space="preserve">
+    <value>ログアウト</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>メールアドレス</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>パスワード</value>
+  </data>
+  <data name="RememberMe" xml:space="preserve">
+    <value>ログイン状態を保持</value>
+  </data>
+  <data name="Dashboard" xml:space="preserve">
+    <value>ダッシュボード</value>
+  </data>
+  <data name="Categories" xml:space="preserve">
+    <value>カテゴリー</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>カテゴリー</value>
+  </data>
+  <data name="CategoryName" xml:space="preserve">
+    <value>カテゴリー名</value>
+  </data>
+  <data name="CategoryIcon" xml:space="preserve">
+    <value>アイコンコード</value>
+  </data>
+  <data name="Houses" xml:space="preserve">
+    <value>宿泊施設</value>
+  </data>
+  <data name="House" xml:space="preserve">
+    <value>宿泊施設</value>
+  </data>
+  <data name="Users" xml:space="preserve">
+    <value>ユーザー</value>
+  </data>
+  <data name="User" xml:space="preserve">
+    <value>ユーザー</value>
+  </data>
+  <data name="Reviews" xml:space="preserve">
+    <value>レビュー</value>
+  </data>
+  <data name="Reservations" xml:space="preserve">
+    <value>予約</value>
+  </data>
+  <data name="Reservation" xml:space="preserve">
+    <value>予約</value>
+  </data>
+  <data name="CancellationRefund" xml:space="preserve">
+    <value>キャンセルと返金</value>
+  </data>
+  <data name="CreateCategory" xml:space="preserve">
+    <value>カテゴリーを追加</value>
+  </data>
+  <data name="EditCategory" xml:space="preserve">
+    <value>カテゴリーを編集</value>
+  </data>
+  <data name="CreateHouse" xml:space="preserve">
+    <value>宿泊施設を追加</value>
+  </data>
+  <data name="EditHouse" xml:space="preserve">
+    <value>宿泊施設を編集</value>
+  </data>
+  <data name="CreateUser" xml:space="preserve">
+    <value>ユーザーを追加</value>
+  </data>
+  <data name="CreateReview" xml:space="preserve">
+    <value>レビューを追加</value>
+  </data>
+  <data name="CreateReservation" xml:space="preserve">
+    <value>予約を作成</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>保存</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>戻る</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>編集</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>詳細</value>
+  </data>
+  <data name="Preview" xml:space="preserve">
+    <value>プレビュー</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
+    <value>操作</value>
+  </data>
+  <data name="IsActive" xml:space="preserve">
+    <value>有効</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>有効</value>
+  </data>
+  <data name="Inactive" xml:space="preserve">
+    <value>無効</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>状態</value>
+  </data>
+  <data name="Pending" xml:space="preserve">
+    <value>承認待ち</value>
+  </data>
+  <data name="Confirmed" xml:space="preserve">
+    <value>確認済み</value>
+  </data>
+  <data name="Completed" xml:space="preserve">
+    <value>完了</value>
+  </data>
+  <data name="Cancelled" xml:space="preserve">
+    <value>キャンセル済み</value>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>承認済み</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>却下</value>
+  </data>
+  <data name="Hidden" xml:space="preserve">
+    <value>非表示</value>
+  </data>
+  <data name="Approving" xml:space="preserve">
+    <value>承認処理中</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>公開中</value>
+  </data>
+  <data name="Draft" xml:space="preserve">
+    <value>下書き</value>
+  </data>
+  <data name="Admin" xml:space="preserve">
+    <value>管理者</value>
+  </data>
+  <data name="Customer" xml:space="preserve">
+    <value>お客様</value>
+  </data>
+  <data name="Role" xml:space="preserve">
+    <value>権限</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>名</value>
+  </data>
+  <data name="Surname" xml:space="preserve">
+    <value>姓</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>タイトル</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>説明</value>
+  </data>
+  <data name="City" xml:space="preserve">
+    <value>都市</value>
+  </data>
+  <data name="District" xml:space="preserve">
+    <value>エリア</value>
+  </data>
+  <data name="PricePerNight" xml:space="preserve">
+    <value>1泊の料金</value>
+  </data>
+  <data name="GuestCapacity" xml:space="preserve">
+    <value>定員</value>
+  </data>
+  <data name="GuestCount" xml:space="preserve">
+    <value>宿泊人数</value>
+  </data>
+  <data name="Guests" xml:space="preserve">
+    <value>名</value>
+  </data>
+  <data name="BedroomCount" xml:space="preserve">
+    <value>寝室</value>
+  </data>
+  <data name="BathroomCount" xml:space="preserve">
+    <value>バスルーム</value>
+  </data>
+  <data name="ImageUrl" xml:space="preserve">
+    <value>画像URL</value>
+  </data>
+  <data name="ImageUrls" xml:space="preserve">
+    <value>フォトギャラリー</value>
+  </data>
+  <data name="ImageUrlHelp" xml:space="preserve">
+    <value>HTTPSまたはローカルの/images/パスを使用してください。空欄は保存されません。</value>
+  </data>
+  <data name="Amenities" xml:space="preserve">
+    <value>設備</value>
+  </data>
+  <data name="Amenity" xml:space="preserve">
+    <value>設備</value>
+  </data>
+  <data name="IsFeatured" xml:space="preserve">
+    <value>おすすめ</value>
+  </data>
+  <data name="SortOrder" xml:space="preserve">
+    <value>表示順</value>
+  </data>
+  <data name="Translations" xml:space="preserve">
+    <value>コンテンツの翻訳</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>検索</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>絞り込む</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>すべて</value>
+  </data>
+  <data name="Sort" xml:space="preserve">
+    <value>並べ替え</value>
+  </data>
+  <data name="TableView" xml:space="preserve">
+    <value>表</value>
+  </data>
+  <data name="CardView" xml:space="preserve">
+    <value>カード</value>
+  </data>
+  <data name="ExportCsv" xml:space="preserve">
+    <value>CSVダウンロード</value>
+  </data>
+  <data name="Total" xml:space="preserve">
+    <value>合計</value>
+  </data>
+  <data name="Results" xml:space="preserve">
+    <value>検索結果</value>
+  </data>
+  <data name="NoResults" xml:space="preserve">
+    <value>該当するデータがありません。</value>
+  </data>
+  <data name="NoReviews" xml:space="preserve">
+    <value>承認済みレビューはまだありません。</value>
+  </data>
+  <data name="MinPrice" xml:space="preserve">
+    <value>最低料金</value>
+  </data>
+  <data name="MaxPrice" xml:space="preserve">
+    <value>最高料金</value>
+  </data>
+  <data name="CheckInDate" xml:space="preserve">
+    <value>チェックイン日</value>
+  </data>
+  <data name="CheckOutDate" xml:space="preserve">
+    <value>チェックアウト日</value>
+  </data>
+  <data name="Dates" xml:space="preserve">
+    <value>日程</value>
+  </data>
+  <data name="TotalPrice" xml:space="preserve">
+    <value>合計金額</value>
+  </data>
+  <data name="Night" xml:space="preserve">
+    <value>泊</value>
+  </data>
+  <data name="ReservationCode" xml:space="preserve">
+    <value>予約番号</value>
+  </data>
+  <data name="ReservationDetails" xml:space="preserve">
+    <value>予約の詳細</value>
+  </data>
+  <data name="StatusHistory" xml:space="preserve">
+    <value>状態の履歴</value>
+  </data>
+  <data name="BackToList" xml:space="preserve">
+    <value>一覧に戻る</value>
+  </data>
+  <data name="UpdateStatus" xml:space="preserve">
+    <value>状態を更新</value>
+  </data>
+  <data name="SimulationNotice" xml:space="preserve">
+    <value>学習用デモ：支払いと返金はシミュレーションです。実際の決済や返金は行われません。</value>
+  </data>
+  <data name="Simulation" xml:space="preserve">
+    <value>シミュレーション</value>
+  </data>
+  <data name="RefundPolicy" xml:space="preserve">
+    <value>デモ規定：チェックインの7日前までは全額返金、その後は前日まで50%、当日以降は返金なし。</value>
+  </data>
+  <data name="RefundAmount" xml:space="preserve">
+    <value>返金額</value>
+  </data>
+  <data name="Reason" xml:space="preserve">
+    <value>理由</value>
+  </data>
+  <data name="RequestCancellation" xml:space="preserve">
+    <value>キャンセルを申請</value>
+  </data>
+  <data name="Approve" xml:space="preserve">
+    <value>承認</value>
+  </data>
+  <data name="Reject" xml:space="preserve">
+    <value>却下</value>
+  </data>
+  <data name="CancelledReservations" xml:space="preserve">
+    <value>キャンセル済みの予約</value>
+  </data>
+  <data name="Rating" xml:space="preserve">
+    <value>評価</value>
+  </data>
+  <data name="Comment" xml:space="preserve">
+    <value>コメント</value>
+  </data>
+  <data name="AdminReply" xml:space="preserve">
+    <value>管理者からの返信</value>
+  </data>
+  <data name="VerifiedStay" xml:space="preserve">
+    <value>宿泊確認済み</value>
+  </data>
+  <data name="ApprovedReviews" xml:space="preserve">
+    <value>承認済みレビュー</value>
+  </data>
+  <data name="CompletedStay" xml:space="preserve">
+    <value>完了した宿泊</value>
+  </data>
+  <data name="ReviewModerationNotice" xml:space="preserve">
+    <value>レビューは承認待ちで作成され、承認後に公開されます。</value>
+  </data>
+  <data name="AverageRating" xml:space="preserve">
+    <value>平均評価</value>
+  </data>
+  <data name="Occupancy" xml:space="preserve">
+    <value>稼働率</value>
+  </data>
+  <data name="ReservationAmount" xml:space="preserve">
+    <value>予約金額（シミュレーション）</value>
+  </data>
+  <data name="MonthlyReservations" xml:space="preserve">
+    <value>月別の予約数と金額</value>
+  </data>
+  <data name="Month" xml:space="preserve">
+    <value>月</value>
+  </data>
+  <data name="StatusDistribution" xml:space="preserve">
+    <value>状態別の内訳</value>
+  </data>
+  <data name="PopularHouses" xml:space="preserve">
+    <value>人気の宿泊施設</value>
+  </data>
+  <data name="PopularDistricts" xml:space="preserve">
+    <value>人気のエリア</value>
+  </data>
+  <data name="RecentReservations" xml:space="preserve">
+    <value>最近の予約</value>
+  </data>
+  <data name="RecentActivities" xml:space="preserve">
+    <value>最近の操作</value>
+  </data>
+  <data name="From" xml:space="preserve">
+    <value>開始日</value>
+  </data>
+  <data name="To" xml:space="preserve">
+    <value>終了日</value>
+  </data>
+  <data name="Pagination" xml:space="preserve">
+    <value>ページ</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>前へ</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>次へ</value>
+  </data>
+  <data name="Book" xml:space="preserve">
+    <value>予約</value>
+  </data>
+  <data name="CheckAvailability" xml:space="preserve">
+    <value>空室を確認</value>
+  </data>
+  <data name="BookingSummary" xml:space="preserve">
+    <value>予約内容の確認</value>
+  </data>
+  <data name="HoldUntil" xml:space="preserve">
+    <value>仮押さえの有効期限</value>
+  </data>
+  <data name="ConfirmSimulation" xml:space="preserve">
+    <value>シミュレーションを確認して予約する</value>
+  </data>
+  <data name="BookingCreated" xml:space="preserve">
+    <value>予約を作成しました</value>
+  </data>
+  <data name="ServerPriceNotice" xml:space="preserve">
+    <value>金額はサーバーで計算されます。</value>
+  </data>
+  <data name="PendingExplanation" xml:space="preserve">
+    <value>作成された予約は管理者の承認を待ちます。{0}分間の仮押さえとは異なります。</value>
+  </data>
+  <data name="DecreaseGuests" xml:space="preserve">
+    <value>人数を減らす</value>
+  </data>
+  <data name="IncreaseGuests" xml:space="preserve">
+    <value>人数を増やす</value>
+  </data>
+  <data name="EmailConfirmed" xml:space="preserve">
+    <value>メール確認済み</value>
+  </data>
+  <data name="EmailUnconfirmed" xml:space="preserve">
+    <value>メール未確認</value>
+  </data>
+  <data name="PasswordHelp" xml:space="preserve">
+    <value>12文字以上。編集時に空欄にすると現在のパスワードを保持します。</value>
+  </data>
+  <data name="Administration" xml:space="preserve">
+    <value>管理画面</value>
+  </data>
+  <data name="ViewSite" xml:space="preserve">
+    <value>サイトを表示</value>
+  </data>
+  <data name="ToggleMenu" xml:space="preserve">
+    <value>メニューを切り替え</value>
+  </data>
+  <data name="OpenMenu" xml:space="preserve">
+    <value>メニューを開く</value>
+  </data>
+  <data name="CloseMenu" xml:space="preserve">
+    <value>メニューを閉じる</value>
+  </data>
+  <data name="ExpandMenu" xml:space="preserve">
+    <value>メニューを展開</value>
+  </data>
+  <data name="CollapseMenu" xml:space="preserve">
+    <value>メニューを折りたたむ</value>
+  </data>
+  <data name="SiteDescription" xml:space="preserve">
+    <value>京都の宿泊施設を探して旅を計画しましょう。</value>
+  </data>
+  <data name="EducationProject" xml:space="preserve">
+    <value>M&amp;Yソフトウェアアカデミーの学習プロジェクト</value>
+  </data>
+  <data name="SkipToContent" xml:space="preserve">
+    <value>本文へスキップ</value>
+  </data>
+  <data name="OperationFailed" xml:space="preserve">
+    <value>操作を完了できませんでした</value>
+  </data>
+  <data name="AccessDenied" xml:space="preserve">
+    <value>アクセス権限がありません。</value>
+  </data>
+  <data name="InvalidLogin" xml:space="preserve">
+    <value>メールアドレスまたはパスワードが無効です。</value>
+  </data>
+  <data name="InvalidForm" xml:space="preserve">
+    <value>入力内容を確認してください。</value>
+  </data>
+  <data name="InvalidDates" xml:space="preserve">
+    <value>日程が無効です。最大90泊まで選択できます。</value>
+  </data>
+  <data name="InvalidCapacity" xml:space="preserve">
+    <value>宿泊人数が無効、または定員を超えています。</value>
+  </data>
+  <data name="InvalidPrice" xml:space="preserve">
+    <value>有効な整数の円料金を入力してください。</value>
+  </data>
+  <data name="InvalidReference" xml:space="preserve">
+    <value>選択されたデータが存在しないか無効です。</value>
+  </data>
+  <data name="InvalidStatus" xml:space="preserve">
+    <value>予約の状態が無効です。</value>
+  </data>
+  <data name="InvalidTransition" xml:space="preserve">
+    <value>この状態への変更はできません。</value>
+  </data>
+  <data name="DatesUnavailable" xml:space="preserve">
+    <value>選択した日程に空きがありません。</value>
+  </data>
+  <data name="HoldExpired" xml:space="preserve">
+    <value>仮押さえの有効期限が切れました。日程を選び直してください。</value>
+  </data>
+  <data name="BookingBusy" xml:space="preserve">
+    <value>別のリクエストを処理中です。再試行してください。</value>
+  </data>
+  <data name="CalendarCapacity" xml:space="preserve">
+    <value>カレンダーの管理上限に達しました。管理者にお問い合わせください。</value>
+  </data>
+  <data name="ReservationNotManaged" xml:space="preserve">
+    <value>この予約はアトミックカレンダーで管理されていません。</value>
+  </data>
+  <data name="DatabaseUnavailable" xml:space="preserve">
+    <value>現在データベースに接続できません。再試行してください。</value>
+  </data>
+  <data name="DuplicateRecord" xml:space="preserve">
+    <value>このデータは既に存在します。</value>
+  </data>
+  <data name="EmailInUse" xml:space="preserve">
+    <value>このメールアドレスは既に使用されています。</value>
+  </data>
+  <data name="InvalidRole" xml:space="preserve">
+    <value>ユーザー権限が無効です。</value>
+  </data>
+  <data name="PasswordTooShort" xml:space="preserve">
+    <value>パスワードは12文字以上必要です。</value>
+  </data>
+  <data name="AdminProtection" xml:space="preserve">
+    <value>この操作で有効な管理者を無効化したり権限を下げたりすることはできません。</value>
+  </data>
+  <data name="NotFound" xml:space="preserve">
+    <value>データが見つかりません。</value>
+  </data>
+  <data name="InvalidImage" xml:space="preserve">
+    <value>画像URLを確認してください。HTTPSまたはローカル画像を最大20件使用できます。</value>
+  </data>
+  <data name="CategoryInUse" xml:space="preserve">
+    <value>宿泊施設で使用中のカテゴリーは削除できません。</value>
+  </data>
+  <data name="HouseInUse" xml:space="preserve">
+    <value>予約またはカレンダーの履歴があります。削除せず無効にしてください。</value>
+  </data>
+  <data name="ReviewRequiresStay" xml:space="preserve">
+    <value>レビューには対象ユーザーと施設の完了済み予約が必要です。</value>
+  </data>
+  <data name="ReviewExists" xml:space="preserve">
+    <value>この予約には既にレビューがあります。</value>
+  </data>
+  <data name="InvalidReason" xml:space="preserve">
+    <value>キャンセル理由を1000文字以内で入力してください。</value>
+  </data>
+  <data name="RequestExists" xml:space="preserve">
+    <value>この予約には既にキャンセル申請があります。</value>
+  </data>
+  <data name="TooManyRequests" xml:space="preserve">
+    <value>リクエストが多すぎます。しばらくしてから再試行してください。</value>
+  </data>
+  <data name="InvalidDatabase" xml:space="preserve">
+    <value>このデータベースへの書き込みは禁止されています。</value>
+  </data>
+  <data name="The {0} field is required." xml:space="preserve">
+    <value>{0}は必須です。</value>
+  </data>
+  <data name="The field {0} must be between {1} and {2}." xml:space="preserve">
+    <value>{0}は{1}から{2}の範囲で入力してください。</value>
+  </data>
+  <data name="The {0} field is not a valid e-mail address." xml:space="preserve">
+    <value>{0}に有効なメールアドレスを入力してください。</value>
+  </data>
+  <data name="The field {0} must be a string with a maximum length of {1}." xml:space="preserve">
+    <value>{0}は{1}文字以内で入力してください。</value>
+  </data>
+  <data name="The field {0} must be a string with a minimum length of {2} and a maximum length of {1}." xml:space="preserve">
+    <value>{0}は{2}文字以上{1}文字以内で入力してください。</value>
+  </data>
+  <data name="The field {0} must match the regular expression '{1}'." xml:space="preserve">
+    <value>{0}の形式が無効です。</value>
+  </data>
+  <data name="Refunds" xml:space="preserve">
+    <value>返金</value>
+  </data>
+  <data name="Simulated" xml:space="preserve">
+    <value>シミュレーション完了</value>
+  </data>
+  <data name="SimulateRefund" xml:space="preserve">
+    <value>返金をシミュレーション</value>
+  </data>
+  <data name="Category.CreateCategory" xml:space="preserve">
+    <value>カテゴリーを作成</value>
+  </data>
+  <data name="Category.UpdateCategory" xml:space="preserve">
+    <value>カテゴリーを更新</value>
+  </data>
+  <data name="Category.DeleteCategory" xml:space="preserve">
+    <value>カテゴリーを削除</value>
+  </data>
+  <data name="House.CreateHouse" xml:space="preserve">
+    <value>宿泊施設を作成</value>
+  </data>
+  <data name="House.UpdateHouse" xml:space="preserve">
+    <value>宿泊施設を更新</value>
+  </data>
+  <data name="House.DeleteHouse" xml:space="preserve">
+    <value>宿泊施設を削除</value>
+  </data>
+  <data name="AppUser.Save" xml:space="preserve">
+    <value>ユーザーを保存</value>
+  </data>
+  <data name="Reservation.CreateReservation" xml:space="preserve">
+    <value>予約を作成</value>
+  </data>
+  <data name="Reservation.UpdateStatus" xml:space="preserve">
+    <value>予約状態を更新</value>
+  </data>
+  <data name="Reservation.DeleteReservation" xml:space="preserve">
+    <value>予約をキャンセル</value>
+  </data>
+  <data name="Cancellation.Request" xml:space="preserve">
+    <value>キャンセルを申請</value>
+  </data>
+  <data name="Cancellation.Decide" xml:space="preserve">
+    <value>キャンセル申請を処理</value>
+  </data>
+  <data name="Cancellation.UpdateRefund" xml:space="preserve">
+    <value>返金シミュレーションを更新</value>
+  </data>
+  <data name="Review.CreateReview" xml:space="preserve">
+    <value>レビューを作成</value>
+  </data>
+  <data name="Review.Moderate" xml:space="preserve">
+    <value>レビューを審査</value>
+  </data>
+  <data name="Review.DeleteReview" xml:space="preserve">
+    <value>レビューを削除</value>
+  </data>
+  <data name="Explore.Hold" xml:space="preserve">
+    <value>仮押さえを作成</value>
+  </data>
+  <data name="Explore.Confirm" xml:space="preserve">
+    <value>予約確認を作成</value>
+  </data>
+  <data name="Account.Logout" xml:space="preserve">
+    <value>ログアウト</value>
+  </data>
+  <data name="Account" xml:space="preserve">
+    <value>アカウント</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>会員登録</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>パスワードの確認</value>
+  </data>
+  <data name="ForgotPassword" xml:space="preserve">
+    <value>パスワードを忘れた方</value>
+  </data>
+  <data name="ResendVerification" xml:space="preserve">
+    <value>確認リンクを再送</value>
+  </data>
+  <data name="ConfirmEmail" xml:space="preserve">
+    <value>メールアドレスの確認</value>
+  </data>
+  <data name="ConfirmTokenNotice" xml:space="preserve">
+    <value>操作を完了するには確認してください。このリンクは一度だけ使用できます。</value>
+  </data>
+  <data name="RequestLink" xml:space="preserve">
+    <value>リンクをリクエスト</value>
+  </data>
+  <data name="ResetPassword" xml:space="preserve">
+    <value>パスワードをリセット</value>
+  </data>
+  <data name="NewPassword" xml:space="preserve">
+    <value>新しいパスワード</value>
+  </data>
+  <data name="CurrentPassword" xml:space="preserve">
+    <value>現在のパスワード</value>
+  </data>
+  <data name="ChangePassword" xml:space="preserve">
+    <value>パスワードを変更</value>
+  </data>
+  <data name="Confirm" xml:space="preserve">
+    <value>確認</value>
+  </data>
+  <data name="RegistrationEmailNotice" xml:space="preserve">
+    <value>認証が必要です。SMTP無効時は送信待ちになります。</value>
+  </data>
+  <data name="EmailTransportPending" xml:space="preserve">
+    <value>メール配信が有効な場合のみリンクが届きます。</value>
+  </data>
+  <data name="RegistrationReceived" xml:space="preserve">
+    <value>受付済みです。新規登録には認証が必要です。</value>
+  </data>
+  <data name="EmailRequestRecorded" xml:space="preserve">
+    <value>対象のアドレスには期限付きリンクを送信予約します。</value>
+  </data>
+  <data name="EmailVerified" xml:space="preserve">
+    <value>メールを確認しました。ログインできます。</value>
+  </data>
+  <data name="EmailChanged" xml:space="preserve">
+    <value>メールアドレスを変更し、既存のセッションを無効にしました。再度ログインしてください。</value>
+  </data>
+  <data name="PasswordResetDone" xml:space="preserve">
+    <value>パスワードを更新し、以前のセッションを無効にしました。再度ログインしてください。</value>
+  </data>
+  <data name="MyAccount" xml:space="preserve">
+    <value>マイアカウント</value>
+  </data>
+  <data name="AccountOverview" xml:space="preserve">
+    <value>アカウント概要</value>
+  </data>
+  <data name="MyTrips" xml:space="preserve">
+    <value>予約一覧</value>
+  </data>
+  <data name="UpcomingTrips" xml:space="preserve">
+    <value>今後の宿泊</value>
+  </data>
+  <data name="Wishlist" xml:space="preserve">
+    <value>お気に入り</value>
+  </data>
+  <data name="StayComparison" xml:space="preserve">
+    <value>宿泊施設の比較</value>
+  </data>
+  <data name="MyReviews" xml:space="preserve">
+    <value>自分のレビュー</value>
+  </data>
+  <data name="CancellationRequests" xml:space="preserve">
+    <value>キャンセル申請</value>
+  </data>
+  <data name="Notifications" xml:space="preserve">
+    <value>通知</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>プロフィール</value>
+  </data>
+  <data name="Security" xml:space="preserve">
+    <value>アカウントの安全管理</value>
+  </data>
+  <data name="Preferences" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="Welcome" xml:space="preserve">
+    <value>ようこそ</value>
+  </data>
+  <data name="UnreadNotifications" xml:space="preserve">
+    <value>未読の通知</value>
+  </data>
+  <data name="upcoming" xml:space="preserve">
+    <value>今後</value>
+  </data>
+  <data name="past" xml:space="preserve">
+    <value>過去</value>
+  </data>
+  <data name="PhoneNumber" xml:space="preserve">
+    <value>電話番号</value>
+  </data>
+  <data name="Country" xml:space="preserve">
+    <value>国</value>
+  </data>
+  <data name="ProfileImageUrl" xml:space="preserve">
+    <value>プロフィール画像URL</value>
+  </data>
+  <data name="ChangeEmail" xml:space="preserve">
+    <value>メールアドレスを変更</value>
+  </data>
+  <data name="NewEmail" xml:space="preserve">
+    <value>新しいメールアドレス</value>
+  </data>
+  <data name="DisplayCurrency" xml:space="preserve">
+    <value>表示通貨の希望</value>
+  </data>
+  <data name="CurrencyPreferenceNotice" xml:space="preserve">
+    <value>換算は目安です。予約は日本円です。</value>
+  </data>
+  <data name="EmailNotifications" xml:space="preserve">
+    <value>メール通知の希望</value>
+  </data>
+  <data name="MarketingConsent" xml:space="preserve">
+    <value>案内メールの希望</value>
+  </data>
+  <data name="SessionRevocationNotice" xml:space="preserve">
+    <value>パスワードの変更により、既存セッションと以前のセキュリティトークンが無効になります。</value>
+  </data>
+  <data name="SignOutAll" xml:space="preserve">
+    <value>すべてのセッションをログアウト</value>
+  </data>
+  <data name="RemoveFavorite" xml:space="preserve">
+    <value>お気に入りから削除</value>
+  </data>
+  <data name="AddFavorite" xml:space="preserve">
+    <value>お気に入りに追加</value>
+  </data>
+  <data name="AddComparison" xml:space="preserve">
+    <value>比較に追加</value>
+  </data>
+  <data name="RemoveComparison" xml:space="preserve">
+    <value>比較から削除</value>
+  </data>
+  <data name="ComparisonHelp" xml:space="preserve">
+    <value>公開中の宿泊施設を最大4件まで比較できます。</value>
+  </data>
+  <data name="WriteReview" xml:space="preserve">
+    <value>レビューを書く</value>
+  </data>
+  <data name="RefundStatus" xml:space="preserve">
+    <value>返金状況</value>
+  </data>
+  <data name="MarkRead" xml:space="preserve">
+    <value>既読にする</value>
+  </data>
+  <data name="BookingNotification" xml:space="preserve">
+    <value>予約の状態：</value>
+  </data>
+  <data name="CancellationNotification" xml:space="preserve">
+    <value>キャンセル申請の状態：</value>
+  </data>
+  <data name="RefundNotification" xml:space="preserve">
+    <value>返金シミュレーションの状態：</value>
+  </data>
+  <data name="ProfileSaved" xml:space="preserve">
+    <value>プロフィールを保存しました。</value>
+  </data>
+  <data name="PreferencesSaved" xml:space="preserve">
+    <value>設定を保存しました。</value>
+  </data>
+  <data name="InvalidToken" xml:space="preserve">
+    <value>リンクが無効、有効期限切れ、または使用済みです。</value>
+  </data>
+  <data name="ConcurrentChange" xml:space="preserve">
+    <value>別の操作でデータが変更されました。更新して再試行してください。</value>
+  </data>
+  <data name="TokenCooldown" xml:space="preserve">
+    <value>新しいリンクを要求する前に、しばらくお待ちください。</value>
+  </data>
+  <data name="InvalidPublicUrl" xml:space="preserve">
+    <value>メールリンクの基準URLが安全に設定されていません。</value>
+  </data>
+  <data name="ComparisonLimit" xml:space="preserve">
+    <value>比較できる宿泊施設は最大4件です。</value>
+  </data>
+  <data name="KyotoDistricts" xml:space="preserve">
+    <value>京都のエリア</value>
+  </data>
+  <data name="Attractions" xml:space="preserve">
+    <value>観光スポット</value>
+  </data>
+  <data name="TravelGuides" xml:space="preserve">
+    <value>京都旅行ガイド</value>
+  </data>
+  <data name="FAQ" xml:space="preserve">
+    <value>よくある質問</value>
+  </data>
+  <data name="SiteSettings" xml:space="preserve">
+    <value>サイト設定</value>
+  </data>
+  <data name="SiteContent" xml:space="preserve">
+    <value>サイトコンテンツ</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>追加</value>
+  </data>
+  <data name="Kind" xml:space="preserve">
+    <value>種類</value>
+  </data>
+  <data name="DistrictType" xml:space="preserve">
+    <value>エリアの種類</value>
+  </data>
+  <data name="OfficialWard" xml:space="preserve">
+    <value>行政区</value>
+  </data>
+  <data name="TouristArea" xml:space="preserve">
+    <value>観光エリア</value>
+  </data>
+  <data name="ParentWard" xml:space="preserve">
+    <value>所属する行政区</value>
+  </data>
+  <data name="DistrictTypeNotice" xml:space="preserve">
+    <value>観光エリアと行政区は別のデータです。観光エリアには適切な行政区を選択してください。</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>なし</value>
+  </data>
+  <data name="Latitude" xml:space="preserve">
+    <value>緯度</value>
+  </data>
+  <data name="Longitude" xml:space="preserve">
+    <value>経度</value>
+  </data>
+  <data name="CoordinatesCultureHint" xml:space="preserve">
+    <value>小数点の区切りは「{0}」です。緯度と経度を一緒に入力してください。</value>
+  </data>
+  <data name="SettingKey" xml:space="preserve">
+    <value>設定またはコンテンツのキー</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>値</value>
+  </data>
+  <data name="NoSecretsInSettings" xml:space="preserve">
+    <value>ここにパスワードやAPIキーを保存しないでください。安全な設定はUser Secretsまたは環境変数で管理します。</value>
+  </data>
+  <data name="SiteTitle" xml:space="preserve">
+    <value>サイト名</value>
+  </data>
+  <data name="ContactEmail" xml:space="preserve">
+    <value>お問い合わせメール</value>
+  </data>
+  <data name="SupportPhone" xml:space="preserve">
+    <value>問い合わせ電話番号</value>
+  </data>
+  <data name="DefaultCheckIn" xml:space="preserve">
+    <value>標準チェックイン時刻</value>
+  </data>
+  <data name="DefaultCheckOut" xml:space="preserve">
+    <value>標準チェックアウト時刻</value>
+  </data>
+  <data name="NewsletterNotice" xml:space="preserve">
+    <value>ニュースレターのお知らせ</value>
+  </data>
+  <data name="ReservationNotice" xml:space="preserve">
+    <value>予約のお知らせ</value>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>質問</value>
+  </data>
+  <data name="Answer" xml:space="preserve">
+    <value>回答</value>
+  </data>
+  <data name="ContactMessages" xml:space="preserve">
+    <value>問い合わせメッセージ</value>
+  </data>
+  <data name="NewsletterManagement" xml:space="preserve">
+    <value>ニュースレター管理</value>
+  </data>
+  <data name="ActivityLogs" xml:space="preserve">
+    <value>操作履歴</value>
+  </data>
+  <data name="EmailOutbox" xml:space="preserve">
+    <value>メール送信待ちキュー</value>
+  </data>
+  <data name="Reply" xml:space="preserve">
+    <value>返信</value>
+  </data>
+  <data name="QueueReply" xml:space="preserve">
+    <value>返信をキューに登録</value>
+  </data>
+  <data name="Unread" xml:space="preserve">
+    <value>未読</value>
+  </data>
+  <data name="Reviewed" xml:space="preserve">
+    <value>確認済み</value>
+  </data>
+  <data name="Archived" xml:space="preserve">
+    <value>アーカイブ済み</value>
+  </data>
+  <data name="ReplyPreparing" xml:space="preserve">
+    <value>返信の準備中</value>
+  </data>
+  <data name="ReplyQueued" xml:space="preserve">
+    <value>返信を送信予約しました</value>
+  </data>
+  <data name="Activity" xml:space="preserve">
+    <value>操作</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>日時</value>
+  </data>
+  <data name="Purpose" xml:space="preserve">
+    <value>用途</value>
+  </data>
+  <data name="AwaitingTransport" xml:space="preserve">
+    <value>送信機能待ち・未送信</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>有効期限切れ</value>
+  </data>
+  <data name="verify" xml:space="preserve">
+    <value>メールの確認</value>
+  </data>
+  <data name="reset" xml:space="preserve">
+    <value>パスワードのリセット</value>
+  </data>
+  <data name="emailchange" xml:space="preserve">
+    <value>メールアドレスの変更</value>
+  </data>
+  <data name="contact-reply" xml:space="preserve">
+    <value>問い合わせへの返信</value>
+  </data>
+  <data name="newsletter-confirm" xml:space="preserve">
+    <value>ニュースレターの確認</value>
+  </data>
+  <data name="newsletter-unsubscribe" xml:space="preserve">
+    <value>配信停止リンク</value>
+  </data>
+  <data name="DiscoverKyoto" xml:space="preserve">
+    <value>京都を巡る</value>
+  </data>
+  <data name="Contact" xml:space="preserve">
+    <value>お問い合わせ</value>
+  </data>
+  <data name="Subject" xml:space="preserve">
+    <value>件名</value>
+  </data>
+  <data name="Message" xml:space="preserve">
+    <value>メッセージ</value>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>送信</value>
+  </data>
+  <data name="ContactRecorded" xml:space="preserve">
+    <value>メッセージを保存しました。メールは送信されていません。</value>
+  </data>
+  <data name="Newsletter" xml:space="preserve">
+    <value>ニュースレター</value>
+  </data>
+  <data name="NewsletterConsent" xml:space="preserve">
+    <value>このアドレスへのニュースレター確認リクエストに同意します。</value>
+  </data>
+  <data name="Subscribe" xml:space="preserve">
+    <value>登録</value>
+  </data>
+  <data name="Unsubscribe" xml:space="preserve">
+    <value>配信停止</value>
+  </data>
+  <data name="NewsletterRequestRecorded" xml:space="preserve">
+    <value>対象のアドレスに確認メールを送信予約します。</value>
+  </data>
+  <data name="NewsletterConfirmed" xml:space="preserve">
+    <value>登録を確認しました。</value>
+  </data>
+  <data name="NewsletterUnsubscribed" xml:space="preserve">
+    <value>配信を停止しました。</value>
+  </data>
+  <data name="Unsubscribed" xml:space="preserve">
+    <value>配信停止済み</value>
+  </data>
+  <data name="ConsentRequired" xml:space="preserve">
+    <value>登録には明示的な同意が必要です。</value>
+  </data>
+  <data name="ManagedDistrict" xml:space="preserve">
+    <value>管理されたエリア</value>
+  </data>
+  <data name="ManagedAmenities" xml:space="preserve">
+    <value>管理された設備</value>
+  </data>
+  <data name="LegacyManualValue" xml:space="preserve">
+    <value>既存の手動入力を使用</value>
+  </data>
+  <data name="InvalidDistrictKind" xml:space="preserve">
+    <value>行政区または観光エリアを選択してください。</value>
+  </data>
+  <data name="InvalidCoordinates" xml:space="preserve">
+    <value>有効な緯度と経度を一緒に入力してください。</value>
+  </data>
+  <data name="InvalidSetting" xml:space="preserve">
+    <value>この設定キーは使用できません。</value>
+  </data>
+  <data name="DistrictInUse" xml:space="preserve">
+    <value>参照されているエリアは削除できません。</value>
+  </data>
+  <data name="AmenityInUse" xml:space="preserve">
+    <value>宿泊施設で使用中の設備は削除できません。</value>
+  </data>
+  <data name="'{0}' and '{1}' do not match." xml:space="preserve">
+    <value>{0}と{1}が一致しません。</value>
+  </data>
+  <data name="Member.Profile" xml:space="preserve">
+    <value>プロフィールを更新</value>
+  </data>
+  <data name="Member.Preferences" xml:space="preserve">
+    <value>設定を更新</value>
+  </data>
+  <data name="Member.Security" xml:space="preserve">
+    <value>パスワードを変更</value>
+  </data>
+  <data name="Member.RevokeSessions" xml:space="preserve">
+    <value>セッションを無効化</value>
+  </data>
+  <data name="Member.ChangeEmail" xml:space="preserve">
+    <value>メール変更を申請</value>
+  </data>
+  <data name="Member.Favorite" xml:space="preserve">
+    <value>お気に入りを更新</value>
+  </data>
+  <data name="Member.Compare" xml:space="preserve">
+    <value>比較を更新</value>
+  </data>
+  <data name="Member.Review" xml:space="preserve">
+    <value>レビューを保存</value>
+  </data>
+  <data name="Member.DeleteReview" xml:space="preserve">
+    <value>レビューを削除</value>
+  </data>
+  <data name="Member.RequestCancellation" xml:space="preserve">
+    <value>キャンセルを申請</value>
+  </data>
+  <data name="Member.ReadNotification" xml:space="preserve">
+    <value>通知を既読</value>
+  </data>
+  <data name="Catalog.Edit" xml:space="preserve">
+    <value>コンテンツを保存</value>
+  </data>
+  <data name="Catalog.Delete" xml:space="preserve">
+    <value>コンテンツを削除</value>
+  </data>
+  <data name="Engagement.Reply" xml:space="preserve">
+    <value>返信をキュー登録</value>
+  </data>
+  <data name="Engagement.ContactStatus" xml:space="preserve">
+    <value>メッセージの状態を更新</value>
+  </data>
+  <data name="Engagement.Unsubscribe" xml:space="preserve">
+    <value>配信を停止</value>
+  </data>
+  <data name="Account.ConfirmEmail" xml:space="preserve">
+    <value>メールを確認</value>
+  </data>
+  <data name="Account.ConfirmEmailChange" xml:space="preserve">
+    <value>メールを変更</value>
+  </data>
+  <data name="Account.ResetPassword" xml:space="preserve">
+    <value>パスワードをリセット</value>
+  </data>
+  <data name="SecurityActivity" xml:space="preserve">
+    <value>アカウントのセキュリティ履歴</value>
+  </data>
+  <data name="Security.Registered" xml:space="preserve">
+    <value>アカウントを作成</value>
+  </data>
+  <data name="Security.EmailVerified" xml:space="preserve">
+    <value>メールを確認</value>
+  </data>
+  <data name="Security.EmailChanged" xml:space="preserve">
+    <value>メールを変更</value>
+  </data>
+  <data name="Security.PasswordReset" xml:space="preserve">
+    <value>パスワードをリセット</value>
+  </data>
+  <data name="Security.PasswordChanged" xml:space="preserve">
+    <value>パスワードを変更</value>
+  </data>
+  <data name="Security.SessionsRevoked" xml:space="preserve">
+    <value>すべてのセッションを無効化</value>
+  </data>
+  <data name="AdministrativeWards" xml:space="preserve">
+    <value>関連する行政区（複数選択）</value>
+  </data>
+  <data name="InvalidField" xml:space="preserve">
+    <value>{0}の値が無効です。</value>
+  </data>
+  <data name="NumberRequired" xml:space="preserve">
+    <value>{0}に数値を入力してください。</value>
+  </data>
+  <data name="RequiredField" xml:space="preserve">
+    <value>{0}は必須です。</value>
+  </data>
+  <data name="Body" xml:space="preserve">
+    <value>内容</value>
+  </data>
+  <data name="Culture" xml:space="preserve">
+    <value>言語</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>バージョン</value>
+  </data>
+  <data name="PlatformNotice" xml:space="preserve">
+    <value>プラットフォーム通知</value>
+  </data>
+  <data name="InAppOnlyNotice" xml:space="preserve">
+    <value>この操作ではアプリ内通知のみを作成し、メールは送信しません。</value>
+  </data>
+  <data name="PublishNotification" xml:space="preserve">
+    <value>通知を公開</value>
+  </data>
+  <data name="Engagement.Notify" xml:space="preserve">
+    <value>アプリ内通知を公開</value>
+  </data>
+  <data name="Close" xml:space="preserve"><value>閉じる</value></data>
+<data name="Sending" xml:space="preserve"><value>送信中</value></data>
+<data name="SmtpAccepted" xml:space="preserve"><value>SMTP受付済み</value></data>
+<data name="DeliveryReview" xml:space="preserve"><value>送信要確認</value></data>
+<data name="booking" xml:space="preserve"><value>予約</value></data>
+<data name="Calendar" xml:space="preserve"><value>予約カレンダー</value></data>
+</root>

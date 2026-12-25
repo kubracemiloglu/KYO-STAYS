@@ -1,0 +1,14 @@
+@model List<Stayholm.Dtos.ReservationDtos.ResultReservationDto>
+@{Layout="~/Views/AdminLayout/Index.cshtml";ViewData["Title"]=T["Reservations"];}
+<main class="admin__main"><section class="phase-panel"><h1>@T["Reservations"]</h1>
+<a href="/Hana/Calendar">@T["Calendar"] →</a><div class="metric-grid"><article>@T["Total"]: @Model.Count</article><article>@T["Confirmed"]: @Model.Count(x=>x.Status=="Confirmed")</article><article>@T["Pending"]: @Model.Count(x=>x.Status=="Pending")</article><article>@T["ReservationAmount"]: @LocalizedText.Yen(Model.Where(x=>x.Status!="Cancelled").Sum(x=>x.TotalPrice))</article></div><p>@T["SimulationNotice"]</p>
+<a asp-action="CreateReservation" class="btn btn--primary">@T["CreateReservation"]</a>
+<a href="/Hana/Workbook" class="btn btn--primary">XLSX ↓</a><div class="filter-row"><label>@T["Search"]<input id="tableSearch" type="search" /></label><label>@T["Status"]<select id="statusFilter"><option value="">@T["All"]</option>@foreach(var s in BookingRules.Statuses){<option value="@s">@T[s]</option>}</select></label><button id="exportRows" type="button">@T["ExportCsv"]</button></div>
+<div class="table-wrap"><table class="table" id="dataTable"><thead><tr><th>@T["ReservationCode"]</th><th>@T["User"]</th><th>@T["House"]</th><th>@T["Dates"]</th><th>@T["Guests"]</th><th>@T["TotalPrice"]</th><th>@T["Status"]</th><th>@T["Actions"]</th></tr></thead><tbody>
+@foreach(var r in Model){<tr data-row data-status="@r.Status"><td><a asp-action="Details" asp-route-id="@r.ReservationId">@r.ReservationCode</a></td><td>@r.UserName</td><td>@r.HouseTitle</td><td>@r.CheckInDate.ToString("d") → @r.CheckOutDate.ToString("d")</td><td>@r.GuestCount</td><td>@LocalizedText.Yen(r.TotalPrice)</td><td><span class="state" data-kind="@r.Status">@T[r.Status]</span></td><td>
+@if(BookingRules.Statuses.Any(s=>BookingRules.CanTransition(r.Status,s))){<form asp-action="UpdateStatus" method="post"><input name="id" value="@r.ReservationId" type="hidden" /><label class="sr-only" for="status-@r.ReservationId">@T["Status"]</label><select name="status" id="status-@r.ReservationId">
+@foreach(var s in BookingRules.Statuses.Where(s=>BookingRules.CanTransition(r.Status,s))){<option value="@s">@T[s]</option>}</select><button>@T["UpdateStatus"]</button></form>}
+</td></tr>}</tbody></table></div>@if(Model.Count==0){<p>@T["NoResults"]</p>}
+</section></main><script src="~/js/phase1-table.js" asp-append-version="true"></script>
+
+

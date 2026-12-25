@@ -1,0 +1,4 @@
+@model Stayholm.Dtos.MemberDtos.MemberReviewDto
+@{Layout="_MemberLayout";ViewData["Title"]=T["WriteReview"];}
+<section class="phase-panel"><h1>@T["WriteReview"]</h1><form method="post"><div asp-validation-summary="All"></div><input name="id" value="@ViewBag.ReviewId" type="hidden" /><input asp-for="ReservationId" type="hidden" /><input asp-for="Version" type="hidden" /><label asp-for="Rating">@T["Rating"]</label><select asp-for="Rating">@for(var i=1;i<=5;i++){<option value="@i">@i/5</option>}</select><label asp-for="Comment">@T["Comment"]</label><textarea asp-for="Comment" minlength="10" maxlength="1000" required></textarea><p>@T["ReviewModerationNotice"]</p><button>@T["Save"]</button></form></section>
+

@@ -1,0 +1,4 @@
+@model Stayholm.Dtos.MemberDtos.MemberOverviewDto
+@{Layout="_MemberLayout";ViewData["Title"]=T["AccountOverview"];}
+<section class="phase-panel"><h1>@T["Welcome"] @Model.Name</h1><div class="metric-grid"><article><a href="/Member/Trips">@T["MyTrips"] ↗<strong>@Model.Trips</strong></a></article><article><a href="/Member/Trips?filter=upcoming">@T["UpcomingTrips"] ↗<strong>@Model.Upcoming</strong></a></article><article><a href="/Member/Favorites">@T["Wishlist"] ↗<strong>@Model.Favorites</strong></a></article><article><a href="/Member/Notifications">@T["UnreadNotifications"] ↗<strong>@Model.Unread</strong></a></article></div><p>@T["SimulationNotice"]</p></section>
+

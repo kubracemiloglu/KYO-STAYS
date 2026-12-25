@@ -1,0 +1,4 @@
+@model List<Stayholm.Dtos.ReviewDtos.ResultReviewDto>
+@{Layout="_MemberLayout";ViewData["Title"]=T["MyReviews"];}
+<section class="phase-panel"><h1>@T["MyReviews"]</h1>@foreach(var r in Model){<article class="review"><h2>@r.HouseTitle · @r.Rating/5</h2><p>@r.Comment</p><p>@T[r.Status]</p>@if(r.AdminReply!=null){<blockquote>@r.AdminReply</blockquote>}<a asp-action="Review" asp-route-id="@r.ReviewId">@T["Edit"]</a><form asp-action="DeleteReview" method="post"><input name="id" value="@r.ReviewId" type="hidden" /><input name="version" value="@r.ReviewVersion" type="hidden" /><button>@T["Delete"]</button></form></article>}@if(Model.Count==0){<p>@T["NoResults"]</p>}</section>
+

@@ -1,0 +1,4 @@
+@model Stayholm.Dtos.MemberDtos.EmailChangeDto
+@{Layout="_MemberLayout";ViewData["Title"]=T["ChangeEmail"];}
+<section class="phase-panel"><h1>@T["ChangeEmail"]</h1><form method="post"><div asp-validation-summary="All"></div><label asp-for="Email">@T["NewEmail"]</label><input asp-for="Email" required /><label asp-for="CurrentPassword">@T["CurrentPassword"]</label><input asp-for="CurrentPassword" autocomplete="current-password" required /><p>@T["EmailTransportPending"]</p><button>@T["RequestLink"]</button></form></section>
+

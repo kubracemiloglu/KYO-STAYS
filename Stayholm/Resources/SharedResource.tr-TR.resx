@@ -1,0 +1,1173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <data name="Language" xml:space="preserve">
+    <value>Dil</value>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>Uygula</value>
+  </data>
+  <data name="Home" xml:space="preserve">
+    <value>Ana sayfa</value>
+  </data>
+  <data name="Explore" xml:space="preserve">
+    <value>Konaklamaları keşfet</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+    <value>Giriş yap</value>
+  </data>
+  <data name="Logout" xml:space="preserve">
+    <value>Çıkış yap</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>E-posta</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Parola</value>
+  </data>
+  <data name="RememberMe" xml:space="preserve">
+    <value>Beni hatırla</value>
+  </data>
+  <data name="Dashboard" xml:space="preserve">
+    <value>Gösterge paneli</value>
+  </data>
+  <data name="Categories" xml:space="preserve">
+    <value>Kategoriler</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>Kategori</value>
+  </data>
+  <data name="CategoryName" xml:space="preserve">
+    <value>Kategori adı</value>
+  </data>
+  <data name="CategoryIcon" xml:space="preserve">
+    <value>İkon kodu</value>
+  </data>
+  <data name="Houses" xml:space="preserve">
+    <value>Konaklamalar</value>
+  </data>
+  <data name="House" xml:space="preserve">
+    <value>Konaklama</value>
+  </data>
+  <data name="Users" xml:space="preserve">
+    <value>Kullanıcılar</value>
+  </data>
+  <data name="User" xml:space="preserve">
+    <value>Kullanıcı</value>
+  </data>
+  <data name="Reviews" xml:space="preserve">
+    <value>Yorumlar</value>
+  </data>
+  <data name="Reservations" xml:space="preserve">
+    <value>Rezervasyonlar</value>
+  </data>
+  <data name="Reservation" xml:space="preserve">
+    <value>Rezervasyon</value>
+  </data>
+  <data name="CancellationRefund" xml:space="preserve">
+    <value>İptal ve iade</value>
+  </data>
+  <data name="CreateCategory" xml:space="preserve">
+    <value>Kategori ekle</value>
+  </data>
+  <data name="EditCategory" xml:space="preserve">
+    <value>Kategori düzenle</value>
+  </data>
+  <data name="CreateHouse" xml:space="preserve">
+    <value>Konaklama ekle</value>
+  </data>
+  <data name="EditHouse" xml:space="preserve">
+    <value>Konaklama düzenle</value>
+  </data>
+  <data name="CreateUser" xml:space="preserve">
+    <value>Kullanıcı ekle</value>
+  </data>
+  <data name="CreateReview" xml:space="preserve">
+    <value>Yorum ekle</value>
+  </data>
+  <data name="CreateReservation" xml:space="preserve">
+    <value>Rezervasyon oluştur</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Kaydet</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Vazgeç</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Düzenle</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Sil</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>Ayrıntılar</value>
+  </data>
+  <data name="Preview" xml:space="preserve">
+    <value>Önizle</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
+    <value>İşlemler</value>
+  </data>
+  <data name="IsActive" xml:space="preserve">
+    <value>Aktif</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Aktif</value>
+  </data>
+  <data name="Inactive" xml:space="preserve">
+    <value>Pasif</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Durum</value>
+  </data>
+  <data name="Pending" xml:space="preserve">
+    <value>Beklemede</value>
+  </data>
+  <data name="Confirmed" xml:space="preserve">
+    <value>Onaylandı</value>
+  </data>
+  <data name="Completed" xml:space="preserve">
+    <value>Tamamlandı</value>
+  </data>
+  <data name="Cancelled" xml:space="preserve">
+    <value>İptal edilen</value>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>Onaylandı</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>Reddedildi</value>
+  </data>
+  <data name="Hidden" xml:space="preserve">
+    <value>Gizlendi</value>
+  </data>
+  <data name="Approving" xml:space="preserve">
+    <value>Onay işlemi sürüyor</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Yayında</value>
+  </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Taslak</value>
+  </data>
+  <data name="Admin" xml:space="preserve">
+    <value>Yönetici</value>
+  </data>
+  <data name="Customer" xml:space="preserve">
+    <value>Müşteri</value>
+  </data>
+  <data name="Role" xml:space="preserve">
+    <value>Rol</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Ad</value>
+  </data>
+  <data name="Surname" xml:space="preserve">
+    <value>Soyad</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Başlık</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Açıklama</value>
+  </data>
+  <data name="City" xml:space="preserve">
+    <value>Şehir</value>
+  </data>
+  <data name="District" xml:space="preserve">
+    <value>Bölge</value>
+  </data>
+  <data name="PricePerNight" xml:space="preserve">
+    <value>Gecelik fiyat</value>
+  </data>
+  <data name="GuestCapacity" xml:space="preserve">
+    <value>Misafir kapasitesi</value>
+  </data>
+  <data name="GuestCount" xml:space="preserve">
+    <value>Misafir sayısı</value>
+  </data>
+  <data name="Guests" xml:space="preserve">
+    <value>Misafir</value>
+  </data>
+  <data name="BedroomCount" xml:space="preserve">
+    <value>Yatak odası</value>
+  </data>
+  <data name="BathroomCount" xml:space="preserve">
+    <value>Banyo</value>
+  </data>
+  <data name="ImageUrl" xml:space="preserve">
+    <value>Görsel adresi</value>
+  </data>
+  <data name="ImageUrls" xml:space="preserve">
+    <value>Fotoğraf galerisi</value>
+  </data>
+  <data name="ImageUrlHelp" xml:space="preserve">
+    <value>HTTPS veya yerel /images/ adresi kullanın. Boş alanlar kaydedilmez.</value>
+  </data>
+  <data name="Amenities" xml:space="preserve">
+    <value>Olanaklar</value>
+  </data>
+  <data name="Amenity" xml:space="preserve">
+    <value>Olanak</value>
+  </data>
+  <data name="IsFeatured" xml:space="preserve">
+    <value>Öne çıkan</value>
+  </data>
+  <data name="SortOrder" xml:space="preserve">
+    <value>Sıralama</value>
+  </data>
+  <data name="Translations" xml:space="preserve">
+    <value>İçerik çevirileri</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Ara</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Filtrele</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>Tümü</value>
+  </data>
+  <data name="Sort" xml:space="preserve">
+    <value>Sırala</value>
+  </data>
+  <data name="TableView" xml:space="preserve">
+    <value>Tablo</value>
+  </data>
+  <data name="CardView" xml:space="preserve">
+    <value>Kartlar</value>
+  </data>
+  <data name="ExportCsv" xml:space="preserve">
+    <value>CSV indir</value>
+  </data>
+  <data name="Total" xml:space="preserve">
+    <value>Toplam</value>
+  </data>
+  <data name="Results" xml:space="preserve">
+    <value>Sonuçlar</value>
+  </data>
+  <data name="NoResults" xml:space="preserve">
+    <value>Kayıt bulunamadı.</value>
+  </data>
+  <data name="NoReviews" xml:space="preserve">
+    <value>Henüz onaylanmış yorum yok.</value>
+  </data>
+  <data name="MinPrice" xml:space="preserve">
+    <value>En düşük fiyat</value>
+  </data>
+  <data name="MaxPrice" xml:space="preserve">
+    <value>En yüksek fiyat</value>
+  </data>
+  <data name="CheckInDate" xml:space="preserve">
+    <value>Giriş tarihi</value>
+  </data>
+  <data name="CheckOutDate" xml:space="preserve">
+    <value>Çıkış tarihi</value>
+  </data>
+  <data name="Dates" xml:space="preserve">
+    <value>Tarihler</value>
+  </data>
+  <data name="TotalPrice" xml:space="preserve">
+    <value>Toplam tutar</value>
+  </data>
+  <data name="Night" xml:space="preserve">
+    <value>Gece</value>
+  </data>
+  <data name="ReservationCode" xml:space="preserve">
+    <value>Rezervasyon kodu</value>
+  </data>
+  <data name="ReservationDetails" xml:space="preserve">
+    <value>Rezervasyon ayrıntıları</value>
+  </data>
+  <data name="StatusHistory" xml:space="preserve">
+    <value>Durum geçmişi</value>
+  </data>
+  <data name="BackToList" xml:space="preserve">
+    <value>Listeye dön</value>
+  </data>
+  <data name="UpdateStatus" xml:space="preserve">
+    <value>Durumu güncelle</value>
+  </data>
+  <data name="SimulationNotice" xml:space="preserve">
+    <value>Eğitim projesi: ödeme ve iadeler simülasyondur. Gerçek tahsilat veya para iadesi yapılmaz.</value>
+  </data>
+  <data name="Simulation" xml:space="preserve">
+    <value>Simülasyon</value>
+  </data>
+  <data name="RefundPolicy" xml:space="preserve">
+    <value>Demo politika: girişten en az 7 gün önce tam iade; girişten önce %50; giriş günü ve sonrasında iade yok.</value>
+  </data>
+  <data name="RefundAmount" xml:space="preserve">
+    <value>İade tutarı</value>
+  </data>
+  <data name="Reason" xml:space="preserve">
+    <value>Neden</value>
+  </data>
+  <data name="RequestCancellation" xml:space="preserve">
+    <value>İptal talebi oluştur</value>
+  </data>
+  <data name="Approve" xml:space="preserve">
+    <value>Onayla</value>
+  </data>
+  <data name="Reject" xml:space="preserve">
+    <value>Reddet</value>
+  </data>
+  <data name="CancelledReservations" xml:space="preserve">
+    <value>İptal edilen rezervasyonlar</value>
+  </data>
+  <data name="Rating" xml:space="preserve">
+    <value>Puan</value>
+  </data>
+  <data name="Comment" xml:space="preserve">
+    <value>Yorum</value>
+  </data>
+  <data name="AdminReply" xml:space="preserve">
+    <value>Yönetici yanıtı</value>
+  </data>
+  <data name="VerifiedStay" xml:space="preserve">
+    <value>Doğrulanmış konaklama</value>
+  </data>
+  <data name="ApprovedReviews" xml:space="preserve">
+    <value>Onaylanmış yorumlar</value>
+  </data>
+  <data name="CompletedStay" xml:space="preserve">
+    <value>Tamamlanan konaklama</value>
+  </data>
+  <data name="ReviewModerationNotice" xml:space="preserve">
+    <value>Yorum beklemede oluşturulur; onaylanmadan kullanıcı arayüzünde yayınlanmaz.</value>
+  </data>
+  <data name="AverageRating" xml:space="preserve">
+    <value>Ortalama puan</value>
+  </data>
+  <data name="Occupancy" xml:space="preserve">
+    <value>Doluluk oranı</value>
+  </data>
+  <data name="ReservationAmount" xml:space="preserve">
+    <value>Rezervasyon tutarı (simülasyon)</value>
+  </data>
+  <data name="MonthlyReservations" xml:space="preserve">
+    <value>Aylık rezervasyonlar ve tutarlar</value>
+  </data>
+  <data name="Month" xml:space="preserve">
+    <value>Ay</value>
+  </data>
+  <data name="StatusDistribution" xml:space="preserve">
+    <value>Durum dağılımı</value>
+  </data>
+  <data name="PopularHouses" xml:space="preserve">
+    <value>Popüler konaklamalar</value>
+  </data>
+  <data name="PopularDistricts" xml:space="preserve">
+    <value>Popüler bölgeler</value>
+  </data>
+  <data name="RecentReservations" xml:space="preserve">
+    <value>Son rezervasyonlar</value>
+  </data>
+  <data name="RecentActivities" xml:space="preserve">
+    <value>Son sistem aktiviteleri</value>
+  </data>
+  <data name="From" xml:space="preserve">
+    <value>Başlangıç</value>
+  </data>
+  <data name="To" xml:space="preserve">
+    <value>Bitiş</value>
+  </data>
+  <data name="Pagination" xml:space="preserve">
+    <value>Sayfalar</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Önceki</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Sonraki</value>
+  </data>
+  <data name="Book" xml:space="preserve">
+    <value>Rezervasyon</value>
+  </data>
+  <data name="CheckAvailability" xml:space="preserve">
+    <value>Müsaitliği kontrol et</value>
+  </data>
+  <data name="BookingSummary" xml:space="preserve">
+    <value>Rezervasyon özeti</value>
+  </data>
+  <data name="HoldUntil" xml:space="preserve">
+    <value>Geçici tutma bitişi</value>
+  </data>
+  <data name="ConfirmSimulation" xml:space="preserve">
+    <value>Simülasyonu onayla ve rezervasyon oluştur</value>
+  </data>
+  <data name="BookingCreated" xml:space="preserve">
+    <value>Rezervasyon oluşturuldu</value>
+  </data>
+  <data name="ServerPriceNotice" xml:space="preserve">
+    <value>Tutar sunucu tarafında hesaplanır.</value>
+  </data>
+  <data name="PendingExplanation" xml:space="preserve">
+    <value>Oluşturulan rezervasyon yönetici onayını bekler. {0} dakikalık geçici tutma ile aynı işlem değildir.</value>
+  </data>
+  <data name="DecreaseGuests" xml:space="preserve">
+    <value>Misafir sayısını azalt</value>
+  </data>
+  <data name="IncreaseGuests" xml:space="preserve">
+    <value>Misafir sayısını artır</value>
+  </data>
+  <data name="EmailConfirmed" xml:space="preserve">
+    <value>E-posta doğrulandı</value>
+  </data>
+  <data name="EmailUnconfirmed" xml:space="preserve">
+    <value>E-posta doğrulanmadı</value>
+  </data>
+  <data name="PasswordHelp" xml:space="preserve">
+    <value>En az 12 karakter. Düzenlemede boş bırakırsanız mevcut parola korunur.</value>
+  </data>
+  <data name="Administration" xml:space="preserve">
+    <value>Yönetim paneli</value>
+  </data>
+  <data name="ViewSite" xml:space="preserve">
+    <value>Siteyi görüntüle</value>
+  </data>
+  <data name="ToggleMenu" xml:space="preserve">
+    <value>Menüyü aç veya daralt</value>
+  </data>
+  <data name="OpenMenu" xml:space="preserve">
+    <value>Menüyü aç</value>
+  </data>
+  <data name="CloseMenu" xml:space="preserve">
+    <value>Menüyü kapat</value>
+  </data>
+  <data name="ExpandMenu" xml:space="preserve">
+    <value>Menüyü genişlet</value>
+  </data>
+  <data name="CollapseMenu" xml:space="preserve">
+    <value>Menüyü daralt</value>
+  </data>
+  <data name="SiteDescription" xml:space="preserve">
+    <value>Kyoto konaklamalarını keşfedin ve seyahatinizi planlayın.</value>
+  </data>
+  <data name="EducationProject" xml:space="preserve">
+    <value>M&amp;Y Yazılım Eğitim Akademi eğitim projesi</value>
+  </data>
+  <data name="SkipToContent" xml:space="preserve">
+    <value>İçeriğe geç</value>
+  </data>
+  <data name="OperationFailed" xml:space="preserve">
+    <value>İşlem tamamlanamadı</value>
+  </data>
+  <data name="AccessDenied" xml:space="preserve">
+    <value>Erişim izniniz yok.</value>
+  </data>
+  <data name="InvalidLogin" xml:space="preserve">
+    <value>E-posta veya parola geçersiz.</value>
+  </data>
+  <data name="InvalidForm" xml:space="preserve">
+    <value>Form alanlarını kontrol edin.</value>
+  </data>
+  <data name="InvalidDates" xml:space="preserve">
+    <value>Tarih aralığı geçersiz. En fazla 90 gece seçebilirsiniz.</value>
+  </data>
+  <data name="InvalidCapacity" xml:space="preserve">
+    <value>Misafir sayısı kapasiteyi aşıyor veya geçersiz.</value>
+  </data>
+  <data name="InvalidPrice" xml:space="preserve">
+    <value>Geçerli bir tam sayı JPY fiyatı girin.</value>
+  </data>
+  <data name="InvalidReference" xml:space="preserve">
+    <value>Seçilen kayıt bulunamadı veya aktif değil.</value>
+  </data>
+  <data name="InvalidStatus" xml:space="preserve">
+    <value>Geçersiz rezervasyon durumu.</value>
+  </data>
+  <data name="InvalidTransition" xml:space="preserve">
+    <value>Bu durum değişikliğine izin verilmiyor.</value>
+  </data>
+  <data name="DatesUnavailable" xml:space="preserve">
+    <value>Seçilen tarihler müsait değil.</value>
+  </data>
+  <data name="HoldExpired" xml:space="preserve">
+    <value>Geçici tutma süresi doldu. Tarihleri yeniden seçin.</value>
+  </data>
+  <data name="BookingBusy" xml:space="preserve">
+    <value>Başka bir istek işleniyor. Yeniden deneyin.</value>
+  </data>
+  <data name="CalendarCapacity" xml:space="preserve">
+    <value>Bu konaklama için takvim bakım sınırına ulaşıldı. Yöneticiyle iletişime geçin.</value>
+  </data>
+  <data name="ReservationNotManaged" xml:space="preserve">
+    <value>Rezervasyon atomik takvim tarafından yönetilmiyor.</value>
+  </data>
+  <data name="DatabaseUnavailable" xml:space="preserve">
+    <value>Veritabanına şu anda erişilemiyor. Lütfen tekrar deneyin.</value>
+  </data>
+  <data name="DuplicateRecord" xml:space="preserve">
+    <value>Bu kayıt zaten mevcut.</value>
+  </data>
+  <data name="EmailInUse" xml:space="preserve">
+    <value>Bu e-posta adresi zaten kullanılıyor.</value>
+  </data>
+  <data name="InvalidRole" xml:space="preserve">
+    <value>Geçersiz kullanıcı rolü.</value>
+  </data>
+  <data name="PasswordTooShort" xml:space="preserve">
+    <value>Parola en az 12 karakter olmalı.</value>
+  </data>
+  <data name="AdminProtection" xml:space="preserve">
+    <value>Aktif yönetici hesabı bu işlemle pasifleştirilemez veya rolü düşürülemez.</value>
+  </data>
+  <data name="NotFound" xml:space="preserve">
+    <value>Kayıt bulunamadı.</value>
+  </data>
+  <data name="InvalidImage" xml:space="preserve">
+    <value>Görsel adreslerini kontrol edin. En fazla 20 HTTPS veya yerel görsel kullanın.</value>
+  </data>
+  <data name="CategoryInUse" xml:space="preserve">
+    <value>Bu kategori konaklamalarda kullanılıyor; silinemez.</value>
+  </data>
+  <data name="HouseInUse" xml:space="preserve">
+    <value>Bu konaklamanın rezervasyon veya takvim geçmişi var. Silmek yerine pasifleştirin.</value>
+  </data>
+  <data name="ReviewRequiresStay" xml:space="preserve">
+    <value>Yorum için kullanıcı ve konaklamayla eşleşen tamamlanmış rezervasyon gerekli.</value>
+  </data>
+  <data name="ReviewExists" xml:space="preserve">
+    <value>Bu rezervasyon için yorum zaten var.</value>
+  </data>
+  <data name="InvalidReason" xml:space="preserve">
+    <value>Geçerli bir iptal nedeni girin (en fazla 1000 karakter).</value>
+  </data>
+  <data name="RequestExists" xml:space="preserve">
+    <value>Bu rezervasyonun iptal talebi zaten var.</value>
+  </data>
+  <data name="TooManyRequests" xml:space="preserve">
+    <value>Çok fazla istek gönderdiniz. Biraz sonra yeniden deneyin.</value>
+  </data>
+  <data name="InvalidDatabase" xml:space="preserve">
+    <value>Bu veritabanına yazılamaz.</value>
+  </data>
+  <data name="The {0} field is required." xml:space="preserve">
+    <value>{0} alanı zorunludur.</value>
+  </data>
+  <data name="The field {0} must be between {1} and {2}." xml:space="preserve">
+    <value>{0}, {1} ile {2} arasında olmalıdır.</value>
+  </data>
+  <data name="The {0} field is not a valid e-mail address." xml:space="preserve">
+    <value>{0} geçerli bir e-posta adresi olmalıdır.</value>
+  </data>
+  <data name="The field {0} must be a string with a maximum length of {1}." xml:space="preserve">
+    <value>{0} en fazla {1} karakter olabilir.</value>
+  </data>
+  <data name="The field {0} must be a string with a minimum length of {2} and a maximum length of {1}." xml:space="preserve">
+    <value>{0}, {2} ile {1} karakter arasında olmalıdır.</value>
+  </data>
+  <data name="The field {0} must match the regular expression '{1}'." xml:space="preserve">
+    <value>{0} alanının biçimi geçersiz.</value>
+  </data>
+  <data name="Refunds" xml:space="preserve">
+    <value>İadeler</value>
+  </data>
+  <data name="Simulated" xml:space="preserve">
+    <value>Simülasyon tamamlandı</value>
+  </data>
+  <data name="SimulateRefund" xml:space="preserve">
+    <value>İadeyi simüle et</value>
+  </data>
+  <data name="Category.CreateCategory" xml:space="preserve">
+    <value>Kategori oluşturuldu</value>
+  </data>
+  <data name="Category.UpdateCategory" xml:space="preserve">
+    <value>Kategori güncellendi</value>
+  </data>
+  <data name="Category.DeleteCategory" xml:space="preserve">
+    <value>Kategori silindi</value>
+  </data>
+  <data name="House.CreateHouse" xml:space="preserve">
+    <value>Konaklama oluşturuldu</value>
+  </data>
+  <data name="House.UpdateHouse" xml:space="preserve">
+    <value>Konaklama güncellendi</value>
+  </data>
+  <data name="House.DeleteHouse" xml:space="preserve">
+    <value>Konaklama silindi</value>
+  </data>
+  <data name="AppUser.Save" xml:space="preserve">
+    <value>Kullanıcı kaydedildi</value>
+  </data>
+  <data name="Reservation.CreateReservation" xml:space="preserve">
+    <value>Rezervasyon oluşturuldu</value>
+  </data>
+  <data name="Reservation.UpdateStatus" xml:space="preserve">
+    <value>Rezervasyon durumu güncellendi</value>
+  </data>
+  <data name="Reservation.DeleteReservation" xml:space="preserve">
+    <value>Rezervasyon iptal edildi</value>
+  </data>
+  <data name="Cancellation.Request" xml:space="preserve">
+    <value>İptal talebi oluşturuldu</value>
+  </data>
+  <data name="Cancellation.Decide" xml:space="preserve">
+    <value>İptal talebi işlendi</value>
+  </data>
+  <data name="Cancellation.UpdateRefund" xml:space="preserve">
+    <value>İade simülasyonu güncellendi</value>
+  </data>
+  <data name="Review.CreateReview" xml:space="preserve">
+    <value>Yorum oluşturuldu</value>
+  </data>
+  <data name="Review.Moderate" xml:space="preserve">
+    <value>Yorum moderasyonu uygulandı</value>
+  </data>
+  <data name="Review.DeleteReview" xml:space="preserve">
+    <value>Yorum silindi</value>
+  </data>
+  <data name="Explore.Hold" xml:space="preserve">
+    <value>Geçici rezervasyon tutması oluşturuldu</value>
+  </data>
+  <data name="Explore.Confirm" xml:space="preserve">
+    <value>Rezervasyon onay özeti oluşturuldu</value>
+  </data>
+  <data name="Account.Logout" xml:space="preserve">
+    <value>Oturum kapatıldı</value>
+  </data>
+  <data name="Account" xml:space="preserve">
+    <value>Hesap</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>Kayıt ol</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>Parola tekrarı</value>
+  </data>
+  <data name="ForgotPassword" xml:space="preserve">
+    <value>Parolamı unuttum</value>
+  </data>
+  <data name="ResendVerification" xml:space="preserve">
+    <value>Doğrulama bağlantısı iste</value>
+  </data>
+  <data name="ConfirmEmail" xml:space="preserve">
+    <value>E-posta doğrulama</value>
+  </data>
+  <data name="ConfirmTokenNotice" xml:space="preserve">
+    <value>İşlemi tamamlamak için onaylayın. Bağlantı yalnızca bir kez kullanılabilir.</value>
+  </data>
+  <data name="RequestLink" xml:space="preserve">
+    <value>Bağlantı iste</value>
+  </data>
+  <data name="ResetPassword" xml:space="preserve">
+    <value>Parolayı sıfırla</value>
+  </data>
+  <data name="NewPassword" xml:space="preserve">
+    <value>Yeni parola</value>
+  </data>
+  <data name="CurrentPassword" xml:space="preserve">
+    <value>Mevcut parola</value>
+  </data>
+  <data name="ChangePassword" xml:space="preserve">
+    <value>Parolayı değiştir</value>
+  </data>
+  <data name="Confirm" xml:space="preserve">
+    <value>Onayla</value>
+  </data>
+  <data name="RegistrationEmailNotice" xml:space="preserve">
+    <value>Giriş için doğrulama gerekir. SMTP kapalıysa iletiler kuyrukta kalır.</value>
+  </data>
+  <data name="EmailTransportPending" xml:space="preserve">
+    <value>Bağlantı yalnızca e-posta teslimatı etkinse ulaşır.</value>
+  </data>
+  <data name="RegistrationReceived" xml:space="preserve">
+    <value>Kayıt isteği işlendi. Yeni hesap için doğrulama gerekir.</value>
+  </data>
+  <data name="EmailRequestRecorded" xml:space="preserve">
+    <value>Uygun adres için süreli bağlantı kuyruğa alınır.</value>
+  </data>
+  <data name="EmailVerified" xml:space="preserve">
+    <value>E-posta doğrulandı. Giriş yapabilirsiniz.</value>
+  </data>
+  <data name="EmailChanged" xml:space="preserve">
+    <value>E-posta değiştirildi ve eski oturumlar kapatıldı. Yeniden giriş yapın.</value>
+  </data>
+  <data name="PasswordResetDone" xml:space="preserve">
+    <value>Parola güncellendi; önceki oturumlar geçersiz. Yeniden giriş yapın.</value>
+  </data>
+  <data name="MyAccount" xml:space="preserve">
+    <value>Hesabım</value>
+  </data>
+  <data name="AccountOverview" xml:space="preserve">
+    <value>Hesap özeti</value>
+  </data>
+  <data name="MyTrips" xml:space="preserve">
+    <value>Seyahatlerim</value>
+  </data>
+  <data name="UpcomingTrips" xml:space="preserve">
+    <value>Yaklaşan seyahatler</value>
+  </data>
+  <data name="Wishlist" xml:space="preserve">
+    <value>Favorilerim</value>
+  </data>
+  <data name="StayComparison" xml:space="preserve">
+    <value>Konaklama karşılaştırma</value>
+  </data>
+  <data name="MyReviews" xml:space="preserve">
+    <value>Yorumlarım</value>
+  </data>
+  <data name="CancellationRequests" xml:space="preserve">
+    <value>İptal taleplerim</value>
+  </data>
+  <data name="Notifications" xml:space="preserve">
+    <value>Bildirimler</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>Profil</value>
+  </data>
+  <data name="Security" xml:space="preserve">
+    <value>Hesap güvenliği</value>
+  </data>
+  <data name="Preferences" xml:space="preserve">
+    <value>Tercihler</value>
+  </data>
+  <data name="Welcome" xml:space="preserve">
+    <value>Hoş geldiniz</value>
+  </data>
+  <data name="UnreadNotifications" xml:space="preserve">
+    <value>Okunmamış bildirimler</value>
+  </data>
+  <data name="upcoming" xml:space="preserve">
+    <value>Yaklaşan</value>
+  </data>
+  <data name="past" xml:space="preserve">
+    <value>Geçmiş</value>
+  </data>
+  <data name="PhoneNumber" xml:space="preserve">
+    <value>Telefon</value>
+  </data>
+  <data name="Country" xml:space="preserve">
+    <value>Ülke</value>
+  </data>
+  <data name="ProfileImageUrl" xml:space="preserve">
+    <value>Profil görseli adresi</value>
+  </data>
+  <data name="ChangeEmail" xml:space="preserve">
+    <value>E-postayı değiştir</value>
+  </data>
+  <data name="NewEmail" xml:space="preserve">
+    <value>Yeni e-posta</value>
+  </data>
+  <data name="DisplayCurrency" xml:space="preserve">
+    <value>Görünüm para birimi tercihi</value>
+  </data>
+  <data name="CurrencyPreferenceNotice" xml:space="preserve">
+    <value>Dönüşüm yaklaşık değerdir. Rezervasyonlar JPY ile hesaplanır.</value>
+  </data>
+  <data name="EmailNotifications" xml:space="preserve">
+    <value>E-posta bildirim tercihi</value>
+  </data>
+  <data name="MarketingConsent" xml:space="preserve">
+    <value>Tanıtım iletileri için tercih</value>
+  </data>
+  <data name="SessionRevocationNotice" xml:space="preserve">
+    <value>Parola değişimi tüm eski oturumları ve önceki güvenlik token'larını geçersiz kılar.</value>
+  </data>
+  <data name="SignOutAll" xml:space="preserve">
+    <value>Tüm oturumlardan çık</value>
+  </data>
+  <data name="RemoveFavorite" xml:space="preserve">
+    <value>Favoriden çıkar</value>
+  </data>
+  <data name="AddFavorite" xml:space="preserve">
+    <value>Favorilere ekle</value>
+  </data>
+  <data name="AddComparison" xml:space="preserve">
+    <value>Karşılaştırmaya ekle</value>
+  </data>
+  <data name="RemoveComparison" xml:space="preserve">
+    <value>Karşılaştırmadan çıkar</value>
+  </data>
+  <data name="ComparisonHelp" xml:space="preserve">
+    <value>En fazla dört yayındaki konaklamayı karşılaştırabilirsiniz.</value>
+  </data>
+  <data name="WriteReview" xml:space="preserve">
+    <value>Yorum yaz</value>
+  </data>
+  <data name="RefundStatus" xml:space="preserve">
+    <value>İade durumu</value>
+  </data>
+  <data name="MarkRead" xml:space="preserve">
+    <value>Okundu işaretle</value>
+  </data>
+  <data name="BookingNotification" xml:space="preserve">
+    <value>Rezervasyon durumu:</value>
+  </data>
+  <data name="CancellationNotification" xml:space="preserve">
+    <value>İptal talebi durumu:</value>
+  </data>
+  <data name="RefundNotification" xml:space="preserve">
+    <value>İade simülasyonu durumu:</value>
+  </data>
+  <data name="ProfileSaved" xml:space="preserve">
+    <value>Profil kaydedildi.</value>
+  </data>
+  <data name="PreferencesSaved" xml:space="preserve">
+    <value>Tercihler kaydedildi.</value>
+  </data>
+  <data name="InvalidToken" xml:space="preserve">
+    <value>Bağlantı geçersiz, süresi dolmuş veya daha önce kullanılmış.</value>
+  </data>
+  <data name="ConcurrentChange" xml:space="preserve">
+    <value>Kayıt başka bir işlemle değişti. Sayfayı yenileyip yeniden deneyin.</value>
+  </data>
+  <data name="TokenCooldown" xml:space="preserve">
+    <value>Yeni bağlantı istemeden önce biraz bekleyin.</value>
+  </data>
+  <data name="InvalidPublicUrl" xml:space="preserve">
+    <value>E-posta bağlantı adresi güvenli biçimde yapılandırılmamış.</value>
+  </data>
+  <data name="ComparisonLimit" xml:space="preserve">
+    <value>En fazla dört konaklama karşılaştırılabilir.</value>
+  </data>
+  <data name="KyotoDistricts" xml:space="preserve">
+    <value>Kyoto bölgeleri</value>
+  </data>
+  <data name="Attractions" xml:space="preserve">
+    <value>Gezilecek yerler</value>
+  </data>
+  <data name="TravelGuides" xml:space="preserve">
+    <value>Kyoto seyahat rehberi</value>
+  </data>
+  <data name="FAQ" xml:space="preserve">
+    <value>Sık sorulan sorular</value>
+  </data>
+  <data name="SiteSettings" xml:space="preserve">
+    <value>Site ayarları</value>
+  </data>
+  <data name="SiteContent" xml:space="preserve">
+    <value>Site içerikleri</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>Ekle</value>
+  </data>
+  <data name="Kind" xml:space="preserve">
+    <value>Tür</value>
+  </data>
+  <data name="DistrictType" xml:space="preserve">
+    <value>Bölge türü</value>
+  </data>
+  <data name="OfficialWard" xml:space="preserve">
+    <value>Resmî idari bölge</value>
+  </data>
+  <data name="TouristArea" xml:space="preserve">
+    <value>Turistik semt veya alan</value>
+  </data>
+  <data name="ParentWard" xml:space="preserve">
+    <value>Bağlı resmî idari bölge</value>
+  </data>
+  <data name="DistrictTypeNotice" xml:space="preserve">
+    <value>Turistik semtler ile resmî idari bölgeler ayrı kayıtlardır. Turistik alan için uygun idari bölgeyi seçin.</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>Yok</value>
+  </data>
+  <data name="Latitude" xml:space="preserve">
+    <value>Enlem</value>
+  </data>
+  <data name="Longitude" xml:space="preserve">
+    <value>Boylam</value>
+  </data>
+  <data name="CoordinatesCultureHint" xml:space="preserve">
+    <value>Ondalık ayırıcı: {0}. Enlem ve boylamı birlikte girin.</value>
+  </data>
+  <data name="SettingKey" xml:space="preserve">
+    <value>Ayar veya içerik anahtarı</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>Değer</value>
+  </data>
+  <data name="NoSecretsInSettings" xml:space="preserve">
+    <value>Bu alanlarda parola veya API anahtarı saklamayın. Güvenlik ayarları User Secrets/ortam değişkenlerindedir.</value>
+  </data>
+  <data name="SiteTitle" xml:space="preserve">
+    <value>Site başlığı</value>
+  </data>
+  <data name="ContactEmail" xml:space="preserve">
+    <value>İletişim e-postası</value>
+  </data>
+  <data name="SupportPhone" xml:space="preserve">
+    <value>Destek telefonu</value>
+  </data>
+  <data name="DefaultCheckIn" xml:space="preserve">
+    <value>Varsayılan giriş saati</value>
+  </data>
+  <data name="DefaultCheckOut" xml:space="preserve">
+    <value>Varsayılan çıkış saati</value>
+  </data>
+  <data name="NewsletterNotice" xml:space="preserve">
+    <value>Abonelik bilgilendirmesi</value>
+  </data>
+  <data name="ReservationNotice" xml:space="preserve">
+    <value>Rezervasyon bilgilendirmesi</value>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>Soru</value>
+  </data>
+  <data name="Answer" xml:space="preserve">
+    <value>Yanıt</value>
+  </data>
+  <data name="ContactMessages" xml:space="preserve">
+    <value>İletişim mesajları</value>
+  </data>
+  <data name="NewsletterManagement" xml:space="preserve">
+    <value>Abonelik yönetimi</value>
+  </data>
+  <data name="ActivityLogs" xml:space="preserve">
+    <value>Sistem aktivite kayıtları</value>
+  </data>
+  <data name="EmailOutbox" xml:space="preserve">
+    <value>E-posta bekleme kuyruğu</value>
+  </data>
+  <data name="Reply" xml:space="preserve">
+    <value>Yanıt</value>
+  </data>
+  <data name="QueueReply" xml:space="preserve">
+    <value>Yanıtı kuyruğa al</value>
+  </data>
+  <data name="Unread" xml:space="preserve">
+    <value>Okunmadı</value>
+  </data>
+  <data name="Reviewed" xml:space="preserve">
+    <value>İncelendi</value>
+  </data>
+  <data name="Archived" xml:space="preserve">
+    <value>Arşivlendi</value>
+  </data>
+  <data name="ReplyPreparing" xml:space="preserve">
+    <value>Yanıt kuyruğa hazırlanıyor</value>
+  </data>
+  <data name="ReplyQueued" xml:space="preserve">
+    <value>Yanıt kuyruğa alındı</value>
+  </data>
+  <data name="Activity" xml:space="preserve">
+    <value>Aktivite</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>Tarih</value>
+  </data>
+  <data name="Purpose" xml:space="preserve">
+    <value>Amaç</value>
+  </data>
+  <data name="AwaitingTransport" xml:space="preserve">
+    <value>Taşıma altyapısı bekleniyor; gönderilmedi</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Süresi doldu</value>
+  </data>
+  <data name="verify" xml:space="preserve">
+    <value>E-posta doğrulama</value>
+  </data>
+  <data name="reset" xml:space="preserve">
+    <value>Parola sıfırlama</value>
+  </data>
+  <data name="emailchange" xml:space="preserve">
+    <value>E-posta değişikliği</value>
+  </data>
+  <data name="contact-reply" xml:space="preserve">
+    <value>İletişim yanıtı</value>
+  </data>
+  <data name="newsletter-confirm" xml:space="preserve">
+    <value>Abonelik doğrulaması</value>
+  </data>
+  <data name="newsletter-unsubscribe" xml:space="preserve">
+    <value>Abonelikten ayrılma bağlantısı</value>
+  </data>
+  <data name="DiscoverKyoto" xml:space="preserve">
+    <value>Kyoto'yu keşfet</value>
+  </data>
+  <data name="Contact" xml:space="preserve">
+    <value>İletişim</value>
+  </data>
+  <data name="Subject" xml:space="preserve">
+    <value>Konu</value>
+  </data>
+  <data name="Message" xml:space="preserve">
+    <value>Mesaj</value>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>Gönder</value>
+  </data>
+  <data name="ContactRecorded" xml:space="preserve">
+    <value>Mesajınız veritabanına kaydedildi. E-posta gönderimi yapılmadı.</value>
+  </data>
+  <data name="Newsletter" xml:space="preserve">
+    <value>E-posta aboneliği</value>
+  </data>
+  <data name="NewsletterConsent" xml:space="preserve">
+    <value>Bu adrese tanıtım aboneliği için doğrulama isteğini kabul ediyorum.</value>
+  </data>
+  <data name="Subscribe" xml:space="preserve">
+    <value>Abone ol</value>
+  </data>
+  <data name="Unsubscribe" xml:space="preserve">
+    <value>Abonelikten ayrıl</value>
+  </data>
+  <data name="NewsletterRequestRecorded" xml:space="preserve">
+    <value>Uygun adres için doğrulama kuyruğa alınır.</value>
+  </data>
+  <data name="NewsletterConfirmed" xml:space="preserve">
+    <value>Abonelik doğrulandı.</value>
+  </data>
+  <data name="NewsletterUnsubscribed" xml:space="preserve">
+    <value>Abonelikten ayrıldınız.</value>
+  </data>
+  <data name="Unsubscribed" xml:space="preserve">
+    <value>Abonelikten ayrıldı</value>
+  </data>
+  <data name="ConsentRequired" xml:space="preserve">
+    <value>Abonelik için açık onay gereklidir.</value>
+  </data>
+  <data name="ManagedDistrict" xml:space="preserve">
+    <value>Yönetilen bölge</value>
+  </data>
+  <data name="ManagedAmenities" xml:space="preserve">
+    <value>Yönetilen olanaklar</value>
+  </data>
+  <data name="LegacyManualValue" xml:space="preserve">
+    <value>Mevcut manuel alanı kullan</value>
+  </data>
+  <data name="InvalidDistrictKind" xml:space="preserve">
+    <value>Resmî bölge veya turistik alan türünü seçin.</value>
+  </data>
+  <data name="InvalidCoordinates" xml:space="preserve">
+    <value>Enlem ve boylamı geçerli sınırlar içinde birlikte girin.</value>
+  </data>
+  <data name="InvalidSetting" xml:space="preserve">
+    <value>Bu ayar anahtarına izin verilmiyor.</value>
+  </data>
+  <data name="DistrictInUse" xml:space="preserve">
+    <value>Bölge ilişkili kayıtlarda kullanılıyor; silinemez.</value>
+  </data>
+  <data name="AmenityInUse" xml:space="preserve">
+    <value>Olanak konaklamalarda kullanılıyor; silinemez.</value>
+  </data>
+  <data name="'{0}' and '{1}' do not match." xml:space="preserve">
+    <value>{0} ve {1} eşleşmiyor.</value>
+  </data>
+  <data name="Member.Profile" xml:space="preserve">
+    <value>Profil güncellendi</value>
+  </data>
+  <data name="Member.Preferences" xml:space="preserve">
+    <value>Tercihler güncellendi</value>
+  </data>
+  <data name="Member.Security" xml:space="preserve">
+    <value>Parola değiştirildi</value>
+  </data>
+  <data name="Member.RevokeSessions" xml:space="preserve">
+    <value>Oturumlar geçersiz kılındı</value>
+  </data>
+  <data name="Member.ChangeEmail" xml:space="preserve">
+    <value>E-posta değişikliği istendi</value>
+  </data>
+  <data name="Member.Favorite" xml:space="preserve">
+    <value>Favoriler güncellendi</value>
+  </data>
+  <data name="Member.Compare" xml:space="preserve">
+    <value>Karşılaştırma güncellendi</value>
+  </data>
+  <data name="Member.Review" xml:space="preserve">
+    <value>Kullanıcı yorumu kaydedildi</value>
+  </data>
+  <data name="Member.DeleteReview" xml:space="preserve">
+    <value>Kullanıcı yorumu silindi</value>
+  </data>
+  <data name="Member.RequestCancellation" xml:space="preserve">
+    <value>Kullanıcı iptal istedi</value>
+  </data>
+  <data name="Member.ReadNotification" xml:space="preserve">
+    <value>Bildirim okundu</value>
+  </data>
+  <data name="Catalog.Edit" xml:space="preserve">
+    <value>İçerik kaydedildi</value>
+  </data>
+  <data name="Catalog.Delete" xml:space="preserve">
+    <value>İçerik silindi</value>
+  </data>
+  <data name="Engagement.Reply" xml:space="preserve">
+    <value>Yanıt kuyruğa alındı</value>
+  </data>
+  <data name="Engagement.ContactStatus" xml:space="preserve">
+    <value>Mesaj durumu değişti</value>
+  </data>
+  <data name="Engagement.Unsubscribe" xml:space="preserve">
+    <value>Abonelik durduruldu</value>
+  </data>
+  <data name="Account.ConfirmEmail" xml:space="preserve">
+    <value>E-posta doğrulandı</value>
+  </data>
+  <data name="Account.ConfirmEmailChange" xml:space="preserve">
+    <value>E-posta değiştirildi</value>
+  </data>
+  <data name="Account.ResetPassword" xml:space="preserve">
+    <value>Parola sıfırlandı</value>
+  </data>
+  <data name="SecurityActivity" xml:space="preserve">
+    <value>Hesap güvenlik geçmişi</value>
+  </data>
+  <data name="Security.Registered" xml:space="preserve">
+    <value>Hesap oluşturuldu</value>
+  </data>
+  <data name="Security.EmailVerified" xml:space="preserve">
+    <value>E-posta doğrulandı</value>
+  </data>
+  <data name="Security.EmailChanged" xml:space="preserve">
+    <value>E-posta değiştirildi</value>
+  </data>
+  <data name="Security.PasswordReset" xml:space="preserve">
+    <value>Parola sıfırlandı</value>
+  </data>
+  <data name="Security.PasswordChanged" xml:space="preserve">
+    <value>Parola değiştirildi</value>
+  </data>
+  <data name="Security.SessionsRevoked" xml:space="preserve">
+    <value>Tüm oturumlar geçersiz kılındı</value>
+  </data>
+  <data name="AdministrativeWards" xml:space="preserve">
+    <value>İlgili resmî idari bölgeler (çoklu seçim)</value>
+  </data>
+  <data name="InvalidField" xml:space="preserve">
+    <value>{0} alanının değeri geçersiz.</value>
+  </data>
+  <data name="NumberRequired" xml:space="preserve">
+    <value>{0} alanına sayı girin.</value>
+  </data>
+  <data name="RequiredField" xml:space="preserve">
+    <value>{0} alanı zorunludur.</value>
+  </data>
+  <data name="Body" xml:space="preserve">
+    <value>İçerik</value>
+  </data>
+  <data name="Culture" xml:space="preserve">
+    <value>Dil</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Sürüm</value>
+  </data>
+  <data name="PlatformNotice" xml:space="preserve">
+    <value>Platform bildirimi</value>
+  </data>
+  <data name="InAppOnlyNotice" xml:space="preserve">
+    <value>Bu işlem yalnız uygulama içi bildirim oluşturur; e-posta göndermez.</value>
+  </data>
+  <data name="PublishNotification" xml:space="preserve">
+    <value>Bildirim yayınla</value>
+  </data>
+  <data name="Engagement.Notify" xml:space="preserve">
+    <value>Uygulama içi bildirim yayınlandı</value>
+  </data>
+  <data name="Close" xml:space="preserve"><value>Kapat</value></data>
+<data name="Sending" xml:space="preserve"><value>İletiliyor</value></data>
+<data name="SmtpAccepted" xml:space="preserve"><value>SMTP kabul etti</value></data>
+<data name="DeliveryReview" xml:space="preserve"><value>Teslimat kontrol edilmeli</value></data>
+<data name="booking" xml:space="preserve"><value>Rezervasyon</value></data>
+<data name="Calendar" xml:space="preserve"><value>Doluluk takvimi</value></data>
+</root>

@@ -1,0 +1,4 @@
+@model Stayholm.Dtos.CategoryDtos.CreateCategoryDto
+@{Layout="~/Views/AdminLayout/Index.cshtml";ViewData["Title"]=T["CreateCategory"];}
+<main class="admin__main"><section class="phase-panel"><h1>@T["CreateCategory"]</h1><form asp-action="CreateCategory" method="post"><partial name="_CategoryFields" /><button class="btn btn--primary">@T["Save"]</button><a asp-action="CategoryList">@T["Cancel"]</a></form></section></main>
+

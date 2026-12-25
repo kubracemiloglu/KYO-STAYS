@@ -1,0 +1,30 @@
+:root{--c-primary:#863650;--c-primary-600:#662138;--c-primary-50:#f8eaee;--c-primary-100:#efdadd;--c-sidebar:#361524;--c-sidebar-active:#ffffff19;--c-bg:#f4efe9;--c-border:#ded5ce;--c-border-soft:#e9e0da;--c-ink:#341c25;--c-text:#392d32;--c-muted:#77656c;--c-hover:#efdfde;--c-yellow:#f6bbc1;--c-surface:#fffcf7}
+:root.dark{color-scheme:dark;--c-primary:#e99bb0;--c-primary-600:#a44b68;--c-primary-50:#4b2d38;--c-primary-100:#543242;--c-bg:#19151a;--c-border:#503e47;--c-border-soft:#40333c;--c-ink:#fff2e7;--c-text:#f3e3e3;--c-muted:#d4bfc7;--c-surface:#292229;--c-hover:#41323a}
+body,.admin,.admin input,.admin button,.admin select{font-family:Ink,sans-serif;color:var(--c-text)}
+.admin .navbar,.admin :is(.card,.modal__panel,.phase-panel,.table-wrap,.table,th,td,input,textarea,select){background:var(--c-surface);color:var(--c-text);border-color:var(--c-border)}
+.admin .admin__main{min-width:0;background:var(--c-bg)}.admin .sidebar,.admin .navbar__brand{background:var(--c-sidebar)}
+.admin .brand-text b{font:20px var(--serif);letter-spacing:.08em;color:white}
+.admin .nav-link.is-active{color:#ffe4e7;background:#ffffff18;box-shadow:inset 3px 0 #eda3af}
+.admin .phase-panel{margin:0 auto;padding:24px;border-radius:4px;max-width:1680px;overflow:auto}
+.admin .phase-panel h1,.admin .page-title{font:42px var(--serif);color:var(--c-ink)}
+.admin .phase-panel h2{color:var(--c-ink);font:25px var(--serif)}
+.admin .phase-panel button,.admin .btn--primary{border:0;background:#81364e;color:white;padding:10px 17px;border-radius:4px}
+.admin .metric-grid{grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:10px;margin:24px 0 12px}
+.admin .metric-grid article,.charts article{background:var(--c-bg);padding:16px;border:none;border-radius:5px;min-width:0}
+.admin .metric-grid h2{font:13px Ink;margin:0 0 10px;color:var(--c-muted)}
+.admin .metric-grid strong{font:24px Ink;color:var(--c-ink);overflow-wrap:anywhere}
+.admin .metric-grid article:nth-child(5){background:#61263c}.admin .metric-grid article:nth-child(5) *{color:#fff0ed}
+.charts{display:grid;grid-template-columns:1.6fr 1fr;gap:20px;margin:25px 0}.charts article>div{height:250px}.admin .charts h2{margin:0 0 18px}
+.admin .table-wrap{overflow:auto}.admin .table th{background:var(--c-bg)}.admin .table td{padding:14px}.admin .phase-panel fieldset{border-color:var(--c-border)}
+.admin .phase-panel form:not(.filter-row){max-width:960px}.admin .phase-panel label{font-size:13px}
+.admin .phase-panel :is(a,legend){color:var(--c-primary)}
+.dark .admin :is(.card,.form-control,.form-input,.modal__body,.table-toolbar,.card__footer,.page-header,.navbar__body,.form-section){background:var(--c-surface);color:var(--c-text)}
+@media(max-width:950px){.charts{grid-template-columns:1fr}.admin .navbar__actions :is(.user-name,.navbar__chip){display:none}.admin .phase-panel{padding:14px}.admin .navbar__brand .brand-text{display:none}.admin .navbar__body{padding:0 6px}.admin .culture-form select{max-width:85px}.admin .navbar__actions button{padding:5px}.admin .navbar__actions{gap:2px}.admin .navbar__brand{padding:4px;width:40px}}
+
+.admin .metric-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.admin .metric-grid article:nth-child(5){grid-column:span 2}.admin .metric-grid strong{font-variant-numeric:tabular-nums}.admin .metric-grid article{padding:14px 18px}.admin .metric-grid h2{margin-bottom:5px}.admin .toast{background:#662036;color:white}
+@media(max-width:800px){.admin .metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.admin .metric-grid strong{font-size:19px}}
+.thumb{object-fit:cover;margin-right:12px;vertical-align:middle;border-radius:3px}.state{padding:5px 9px;border-radius:18px;color:#235b46;background:#e0efe6;font-size:12px;display:inline-block}.state[data-kind=Cancelled]{background:#f9e2e5;color:#752136}.state[data-kind=Pending]{background:#f8e9ce;color:#734919}
+.month{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:24px}.month details{background:var(--c-bg);padding:14px 8px;overflow-wrap:anywhere}.month summary{cursor:pointer}.month details[open]{grid-column:span 2}.month p{margin-top:10px}@media(max-width:850px){.month{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Keep absolute accessibility labels inside their scrolling table. */
+.admin .table-wrap{position:relative;max-width:100%}

@@ -1,0 +1,9 @@
+@model Stayholm.Dtos.ReservationDtos.GetReservationByIdDto
+@{Layout="~/Views/AdminLayout/Index.cshtml";ViewData["Title"]=T["ReservationDetails"];}
+<main class="admin__main"><section class="phase-panel"><h1>@T["ReservationDetails"] · @Model.ReservationCode</h1>
+<p>@Model.UserName · @Model.HouseTitle</p>
+<p>@Model.CheckInDate.ToString("d") → @Model.CheckOutDate.ToString("d") · @Model.GuestCount @T["Guests"]</p>
+<p>@T["PricePerNight"]: @LocalizedText.Yen(Model.PricePerNight) · @T["TotalPrice"]: @LocalizedText.Yen(Model.TotalPrice)</p><p>@T["SimulationNotice"]</p>
+<h2>@T["StatusHistory"]</h2><ul>@foreach(var s in Model.StatusHistory){<li>@T[s.Status] — @s.AtUtc.ToLocalTime().ToString("g")</li>}</ul>
+<a asp-action="ReservationList">@T["BackToList"]</a></section></main>
+

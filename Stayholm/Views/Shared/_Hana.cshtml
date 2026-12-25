@@ -1,0 +1,14 @@
+@using static Stayholm.Services.Integrations.Words
+@inject Stayholm.Services.Integrations.Gemini Ai
+<section class="concierge">
+<header><img width="43" src="/brand/mon.svg" alt=""><div>HANA AI<small>@L("Kişisel Kyoto rehberin","Your personal Kyoto concierge","あなただけの京都ガイド")</small></div><button type="button" data-reset title="@L("Yeni sohbet","New chat","新しい会話")">＋</button></header>
+<div class="messages" aria-live="polite">
+<p>@L("Kyoto’da nasıl bir gün hayal ediyorsun?","What would your day in Kyoto look like?","京都でどんな一日を過ごしたいですか？")</p>
+@if(!Ai.Ready){<p class="offline">@L("Gemini bağlantısı yapılandırılmadı. İlan ve rehberlere doğrudan ulaşabilirsiniz.","Gemini is not configured. Browse stays and guides directly.","Gemini は未設定です。宿とガイドをご覧ください。")</p>}
+</div>
+<div class="ideas"><a href="/Explore">@T["Explore"]</a><a href="/Pages?module=guides">@T["DiscoverKyoto"]</a>
+@if(Ai.Ready){<button>@L("İki kişilik 25.000 JPY altı ryokan","Ryokan for two below ¥25,000","2人で25,000円以下の旅館")</button><button>@L("Üç günlük sakin bir bahar rotası","Three slow days in spring","春のゆったり3日間")</button>}</div>
+<form method="post" asp-controller="Hana" asp-action="Ask">
+<small>@L("Mesaj Google’a iletilir. Kişisel bilgi paylaşmayın.","Sent to Google. Omit personal details.","Google に送信されます。個人情報は入力しないでください。")</small>
+<div><input name="message" maxlength="650" required autocomplete="off" aria-label="HANA" disabled="@(!Ai.Ready)" placeholder="@L("HANA’ya sor…","Ask HANA…","花に質問…")"><button disabled="@(!Ai.Ready)" aria-label="@T["Submit"]">↑</button></div></form>
+</section>

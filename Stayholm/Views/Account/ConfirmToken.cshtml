@@ -1,0 +1,4 @@
+@model Stayholm.Dtos.MemberDtos.TokenDto
+@{var action=ViewContext.RouteData.Values["action"]!.ToString();ViewData["Title"]=T["ConfirmEmail"];}
+<section class="phase-panel narrow"><h1>@T["ConfirmEmail"]</h1><p>@T["ConfirmTokenNotice"]</p><form asp-action="@action" method="post"><div asp-validation-summary="All"></div><input asp-for="UserId" type="hidden" /><input asp-for="Token" type="hidden" /><button>@T["Confirm"]</button></form></section>
+

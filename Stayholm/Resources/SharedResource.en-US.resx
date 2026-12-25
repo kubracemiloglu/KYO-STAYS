@@ -1,0 +1,1173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <data name="Language" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="Apply" xml:space="preserve">
+    <value>Apply</value>
+  </data>
+  <data name="Home" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <data name="Explore" xml:space="preserve">
+    <value>Explore stays</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+    <value>Sign in</value>
+  </data>
+  <data name="Logout" xml:space="preserve">
+    <value>Sign out</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="RememberMe" xml:space="preserve">
+    <value>Remember me</value>
+  </data>
+  <data name="Dashboard" xml:space="preserve">
+    <value>Dashboard</value>
+  </data>
+  <data name="Categories" xml:space="preserve">
+    <value>Categories</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>Category</value>
+  </data>
+  <data name="CategoryName" xml:space="preserve">
+    <value>Category name</value>
+  </data>
+  <data name="CategoryIcon" xml:space="preserve">
+    <value>Icon code</value>
+  </data>
+  <data name="Houses" xml:space="preserve">
+    <value>Stays</value>
+  </data>
+  <data name="House" xml:space="preserve">
+    <value>Stay</value>
+  </data>
+  <data name="Users" xml:space="preserve">
+    <value>Users</value>
+  </data>
+  <data name="User" xml:space="preserve">
+    <value>User</value>
+  </data>
+  <data name="Reviews" xml:space="preserve">
+    <value>Reviews</value>
+  </data>
+  <data name="Reservations" xml:space="preserve">
+    <value>Reservations</value>
+  </data>
+  <data name="Reservation" xml:space="preserve">
+    <value>Reservation</value>
+  </data>
+  <data name="CancellationRefund" xml:space="preserve">
+    <value>Cancellation &amp; refund</value>
+  </data>
+  <data name="CreateCategory" xml:space="preserve">
+    <value>Add category</value>
+  </data>
+  <data name="EditCategory" xml:space="preserve">
+    <value>Edit category</value>
+  </data>
+  <data name="CreateHouse" xml:space="preserve">
+    <value>Add stay</value>
+  </data>
+  <data name="EditHouse" xml:space="preserve">
+    <value>Edit stay</value>
+  </data>
+  <data name="CreateUser" xml:space="preserve">
+    <value>Add user</value>
+  </data>
+  <data name="CreateReview" xml:space="preserve">
+    <value>Add review</value>
+  </data>
+  <data name="CreateReservation" xml:space="preserve">
+    <value>Create reservation</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Details" xml:space="preserve">
+    <value>Details</value>
+  </data>
+  <data name="Preview" xml:space="preserve">
+    <value>Preview</value>
+  </data>
+  <data name="Actions" xml:space="preserve">
+    <value>Actions</value>
+  </data>
+  <data name="IsActive" xml:space="preserve">
+    <value>Active</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Active</value>
+  </data>
+  <data name="Inactive" xml:space="preserve">
+    <value>Inactive</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Pending" xml:space="preserve">
+    <value>Pending</value>
+  </data>
+  <data name="Confirmed" xml:space="preserve">
+    <value>Confirmed</value>
+  </data>
+  <data name="Completed" xml:space="preserve">
+    <value>Completed</value>
+  </data>
+  <data name="Cancelled" xml:space="preserve">
+    <value>Cancelled</value>
+  </data>
+  <data name="Approved" xml:space="preserve">
+    <value>Approved</value>
+  </data>
+  <data name="Rejected" xml:space="preserve">
+    <value>Rejected</value>
+  </data>
+  <data name="Hidden" xml:space="preserve">
+    <value>Hidden</value>
+  </data>
+  <data name="Approving" xml:space="preserve">
+    <value>Approval in progress</value>
+  </data>
+  <data name="Published" xml:space="preserve">
+    <value>Published</value>
+  </data>
+  <data name="Draft" xml:space="preserve">
+    <value>Draft</value>
+  </data>
+  <data name="Admin" xml:space="preserve">
+    <value>Administrator</value>
+  </data>
+  <data name="Customer" xml:space="preserve">
+    <value>Customer</value>
+  </data>
+  <data name="Role" xml:space="preserve">
+    <value>Role</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>First name</value>
+  </data>
+  <data name="Surname" xml:space="preserve">
+    <value>Last name</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Title</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Description</value>
+  </data>
+  <data name="City" xml:space="preserve">
+    <value>City</value>
+  </data>
+  <data name="District" xml:space="preserve">
+    <value>District</value>
+  </data>
+  <data name="PricePerNight" xml:space="preserve">
+    <value>Nightly price</value>
+  </data>
+  <data name="GuestCapacity" xml:space="preserve">
+    <value>Guest capacity</value>
+  </data>
+  <data name="GuestCount" xml:space="preserve">
+    <value>Guest count</value>
+  </data>
+  <data name="Guests" xml:space="preserve">
+    <value>Guests</value>
+  </data>
+  <data name="BedroomCount" xml:space="preserve">
+    <value>Bedrooms</value>
+  </data>
+  <data name="BathroomCount" xml:space="preserve">
+    <value>Bathrooms</value>
+  </data>
+  <data name="ImageUrl" xml:space="preserve">
+    <value>Image URL</value>
+  </data>
+  <data name="ImageUrls" xml:space="preserve">
+    <value>Photo gallery</value>
+  </data>
+  <data name="ImageUrlHelp" xml:space="preserve">
+    <value>Use HTTPS or a local /images/ path. Empty fields are ignored.</value>
+  </data>
+  <data name="Amenities" xml:space="preserve">
+    <value>Amenities</value>
+  </data>
+  <data name="Amenity" xml:space="preserve">
+    <value>Amenity</value>
+  </data>
+  <data name="IsFeatured" xml:space="preserve">
+    <value>Featured</value>
+  </data>
+  <data name="SortOrder" xml:space="preserve">
+    <value>Display order</value>
+  </data>
+  <data name="Translations" xml:space="preserve">
+    <value>Content translations</value>
+  </data>
+  <data name="Search" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="Filter" xml:space="preserve">
+    <value>Filter</value>
+  </data>
+  <data name="All" xml:space="preserve">
+    <value>All</value>
+  </data>
+  <data name="Sort" xml:space="preserve">
+    <value>Sort</value>
+  </data>
+  <data name="TableView" xml:space="preserve">
+    <value>Table</value>
+  </data>
+  <data name="CardView" xml:space="preserve">
+    <value>Cards</value>
+  </data>
+  <data name="ExportCsv" xml:space="preserve">
+    <value>Download CSV</value>
+  </data>
+  <data name="Total" xml:space="preserve">
+    <value>Total</value>
+  </data>
+  <data name="Results" xml:space="preserve">
+    <value>Results</value>
+  </data>
+  <data name="NoResults" xml:space="preserve">
+    <value>No records found.</value>
+  </data>
+  <data name="NoReviews" xml:space="preserve">
+    <value>No approved reviews yet.</value>
+  </data>
+  <data name="MinPrice" xml:space="preserve">
+    <value>Minimum price</value>
+  </data>
+  <data name="MaxPrice" xml:space="preserve">
+    <value>Maximum price</value>
+  </data>
+  <data name="CheckInDate" xml:space="preserve">
+    <value>Check-in date</value>
+  </data>
+  <data name="CheckOutDate" xml:space="preserve">
+    <value>Check-out date</value>
+  </data>
+  <data name="Dates" xml:space="preserve">
+    <value>Dates</value>
+  </data>
+  <data name="TotalPrice" xml:space="preserve">
+    <value>Total amount</value>
+  </data>
+  <data name="Night" xml:space="preserve">
+    <value>Night</value>
+  </data>
+  <data name="ReservationCode" xml:space="preserve">
+    <value>Reservation code</value>
+  </data>
+  <data name="ReservationDetails" xml:space="preserve">
+    <value>Reservation details</value>
+  </data>
+  <data name="StatusHistory" xml:space="preserve">
+    <value>Status history</value>
+  </data>
+  <data name="BackToList" xml:space="preserve">
+    <value>Back to list</value>
+  </data>
+  <data name="UpdateStatus" xml:space="preserve">
+    <value>Update status</value>
+  </data>
+  <data name="SimulationNotice" xml:space="preserve">
+    <value>Educational demo: payments and refunds are simulated. No money is collected or refunded.</value>
+  </data>
+  <data name="Simulation" xml:space="preserve">
+    <value>Simulation</value>
+  </data>
+  <data name="RefundPolicy" xml:space="preserve">
+    <value>Demo policy: full refund at least 7 days before check-in; 50% before check-in; none from check-in day.</value>
+  </data>
+  <data name="RefundAmount" xml:space="preserve">
+    <value>Refund amount</value>
+  </data>
+  <data name="Reason" xml:space="preserve">
+    <value>Reason</value>
+  </data>
+  <data name="RequestCancellation" xml:space="preserve">
+    <value>Request cancellation</value>
+  </data>
+  <data name="Approve" xml:space="preserve">
+    <value>Approve</value>
+  </data>
+  <data name="Reject" xml:space="preserve">
+    <value>Reject</value>
+  </data>
+  <data name="CancelledReservations" xml:space="preserve">
+    <value>Cancelled reservations</value>
+  </data>
+  <data name="Rating" xml:space="preserve">
+    <value>Rating</value>
+  </data>
+  <data name="Comment" xml:space="preserve">
+    <value>Comment</value>
+  </data>
+  <data name="AdminReply" xml:space="preserve">
+    <value>Administrator reply</value>
+  </data>
+  <data name="VerifiedStay" xml:space="preserve">
+    <value>Verified stay</value>
+  </data>
+  <data name="ApprovedReviews" xml:space="preserve">
+    <value>Approved reviews</value>
+  </data>
+  <data name="CompletedStay" xml:space="preserve">
+    <value>Completed stay</value>
+  </data>
+  <data name="ReviewModerationNotice" xml:space="preserve">
+    <value>Reviews start pending and are published only after approval.</value>
+  </data>
+  <data name="AverageRating" xml:space="preserve">
+    <value>Average rating</value>
+  </data>
+  <data name="Occupancy" xml:space="preserve">
+    <value>Occupancy</value>
+  </data>
+  <data name="ReservationAmount" xml:space="preserve">
+    <value>Reservation amount (simulation)</value>
+  </data>
+  <data name="MonthlyReservations" xml:space="preserve">
+    <value>Monthly bookings and amounts</value>
+  </data>
+  <data name="Month" xml:space="preserve">
+    <value>Month</value>
+  </data>
+  <data name="StatusDistribution" xml:space="preserve">
+    <value>Status distribution</value>
+  </data>
+  <data name="PopularHouses" xml:space="preserve">
+    <value>Popular stays</value>
+  </data>
+  <data name="PopularDistricts" xml:space="preserve">
+    <value>Popular districts</value>
+  </data>
+  <data name="RecentReservations" xml:space="preserve">
+    <value>Recent reservations</value>
+  </data>
+  <data name="RecentActivities" xml:space="preserve">
+    <value>Recent system activity</value>
+  </data>
+  <data name="From" xml:space="preserve">
+    <value>From</value>
+  </data>
+  <data name="To" xml:space="preserve">
+    <value>To</value>
+  </data>
+  <data name="Pagination" xml:space="preserve">
+    <value>Pagination</value>
+  </data>
+  <data name="Previous" xml:space="preserve">
+    <value>Previous</value>
+  </data>
+  <data name="Next" xml:space="preserve">
+    <value>Next</value>
+  </data>
+  <data name="Book" xml:space="preserve">
+    <value>Book a stay</value>
+  </data>
+  <data name="CheckAvailability" xml:space="preserve">
+    <value>Check availability</value>
+  </data>
+  <data name="BookingSummary" xml:space="preserve">
+    <value>Booking summary</value>
+  </data>
+  <data name="HoldUntil" xml:space="preserve">
+    <value>Hold expires</value>
+  </data>
+  <data name="ConfirmSimulation" xml:space="preserve">
+    <value>Confirm simulation and create reservation</value>
+  </data>
+  <data name="BookingCreated" xml:space="preserve">
+    <value>Reservation created</value>
+  </data>
+  <data name="ServerPriceNotice" xml:space="preserve">
+    <value>The server calculates the amount.</value>
+  </data>
+  <data name="PendingExplanation" xml:space="preserve">
+    <value>A created reservation awaits administrator approval. It is separate from the {0}-minute temporary hold.</value>
+  </data>
+  <data name="DecreaseGuests" xml:space="preserve">
+    <value>Decrease guests</value>
+  </data>
+  <data name="IncreaseGuests" xml:space="preserve">
+    <value>Increase guests</value>
+  </data>
+  <data name="EmailConfirmed" xml:space="preserve">
+    <value>Email confirmed</value>
+  </data>
+  <data name="EmailUnconfirmed" xml:space="preserve">
+    <value>Email unconfirmed</value>
+  </data>
+  <data name="PasswordHelp" xml:space="preserve">
+    <value>At least 12 characters. Leave blank when editing to keep the current password.</value>
+  </data>
+  <data name="Administration" xml:space="preserve">
+    <value>Administration</value>
+  </data>
+  <data name="ViewSite" xml:space="preserve">
+    <value>View site</value>
+  </data>
+  <data name="ToggleMenu" xml:space="preserve">
+    <value>Toggle navigation</value>
+  </data>
+  <data name="OpenMenu" xml:space="preserve">
+    <value>Open menu</value>
+  </data>
+  <data name="CloseMenu" xml:space="preserve">
+    <value>Close menu</value>
+  </data>
+  <data name="ExpandMenu" xml:space="preserve">
+    <value>Expand menu</value>
+  </data>
+  <data name="CollapseMenu" xml:space="preserve">
+    <value>Collapse menu</value>
+  </data>
+  <data name="SiteDescription" xml:space="preserve">
+    <value>Discover Kyoto stays and plan your journey.</value>
+  </data>
+  <data name="EducationProject" xml:space="preserve">
+    <value>M&amp;Y Software Academy educational project</value>
+  </data>
+  <data name="SkipToContent" xml:space="preserve">
+    <value>Skip to content</value>
+  </data>
+  <data name="OperationFailed" xml:space="preserve">
+    <value>Operation could not be completed</value>
+  </data>
+  <data name="AccessDenied" xml:space="preserve">
+    <value>Access denied.</value>
+  </data>
+  <data name="InvalidLogin" xml:space="preserve">
+    <value>Invalid email or password.</value>
+  </data>
+  <data name="InvalidForm" xml:space="preserve">
+    <value>Check the form fields.</value>
+  </data>
+  <data name="InvalidDates" xml:space="preserve">
+    <value>Invalid date range. Choose up to 90 nights.</value>
+  </data>
+  <data name="InvalidCapacity" xml:space="preserve">
+    <value>Guest count is invalid or exceeds capacity.</value>
+  </data>
+  <data name="InvalidPrice" xml:space="preserve">
+    <value>Enter a valid whole-number JPY price.</value>
+  </data>
+  <data name="InvalidReference" xml:space="preserve">
+    <value>The selected record is missing or inactive.</value>
+  </data>
+  <data name="InvalidStatus" xml:space="preserve">
+    <value>Invalid reservation status.</value>
+  </data>
+  <data name="InvalidTransition" xml:space="preserve">
+    <value>This status transition is not allowed.</value>
+  </data>
+  <data name="DatesUnavailable" xml:space="preserve">
+    <value>The selected dates are unavailable.</value>
+  </data>
+  <data name="HoldExpired" xml:space="preserve">
+    <value>The hold expired. Select dates again.</value>
+  </data>
+  <data name="BookingBusy" xml:space="preserve">
+    <value>Another request is being processed. Please retry.</value>
+  </data>
+  <data name="CalendarCapacity" xml:space="preserve">
+    <value>Calendar maintenance capacity reached. Contact the administrator.</value>
+  </data>
+  <data name="ReservationNotManaged" xml:space="preserve">
+    <value>The reservation is not managed by the atomic calendar.</value>
+  </data>
+  <data name="DatabaseUnavailable" xml:space="preserve">
+    <value>The database is temporarily unavailable. Please retry.</value>
+  </data>
+  <data name="DuplicateRecord" xml:space="preserve">
+    <value>This record already exists.</value>
+  </data>
+  <data name="EmailInUse" xml:space="preserve">
+    <value>This email address is already in use.</value>
+  </data>
+  <data name="InvalidRole" xml:space="preserve">
+    <value>Invalid user role.</value>
+  </data>
+  <data name="PasswordTooShort" xml:space="preserve">
+    <value>The password must contain at least 12 characters.</value>
+  </data>
+  <data name="AdminProtection" xml:space="preserve">
+    <value>An active administrator cannot be deactivated or demoted through this operation.</value>
+  </data>
+  <data name="NotFound" xml:space="preserve">
+    <value>Record not found.</value>
+  </data>
+  <data name="InvalidImage" xml:space="preserve">
+    <value>Check image URLs. Use up to 20 HTTPS or local images.</value>
+  </data>
+  <data name="CategoryInUse" xml:space="preserve">
+    <value>This category is used by stays and cannot be deleted.</value>
+  </data>
+  <data name="HouseInUse" xml:space="preserve">
+    <value>This stay has booking or calendar history. Deactivate it instead.</value>
+  </data>
+  <data name="ReviewRequiresStay" xml:space="preserve">
+    <value>A matching completed reservation is required to review.</value>
+  </data>
+  <data name="ReviewExists" xml:space="preserve">
+    <value>This reservation already has a review.</value>
+  </data>
+  <data name="InvalidReason" xml:space="preserve">
+    <value>Enter a cancellation reason (up to 1000 characters).</value>
+  </data>
+  <data name="RequestExists" xml:space="preserve">
+    <value>A cancellation request already exists for this reservation.</value>
+  </data>
+  <data name="TooManyRequests" xml:space="preserve">
+    <value>Too many requests. Please try again later.</value>
+  </data>
+  <data name="InvalidDatabase" xml:space="preserve">
+    <value>Writes to this database are not allowed.</value>
+  </data>
+  <data name="The {0} field is required." xml:space="preserve">
+    <value>The {0} field is required.</value>
+  </data>
+  <data name="The field {0} must be between {1} and {2}." xml:space="preserve">
+    <value>The field {0} must be between {1} and {2}.</value>
+  </data>
+  <data name="The {0} field is not a valid e-mail address." xml:space="preserve">
+    <value>The {0} field is not a valid e-mail address.</value>
+  </data>
+  <data name="The field {0} must be a string with a maximum length of {1}." xml:space="preserve">
+    <value>The field {0} must be a string with a maximum length of {1}.</value>
+  </data>
+  <data name="The field {0} must be a string with a minimum length of {2} and a maximum length of {1}." xml:space="preserve">
+    <value>The field {0} must be a string with a minimum length of {2} and a maximum length of {1}.</value>
+  </data>
+  <data name="The field {0} must match the regular expression '{1}'." xml:space="preserve">
+    <value>The format of {0} is invalid.</value>
+  </data>
+  <data name="Refunds" xml:space="preserve">
+    <value>Refunds</value>
+  </data>
+  <data name="Simulated" xml:space="preserve">
+    <value>Simulation completed</value>
+  </data>
+  <data name="SimulateRefund" xml:space="preserve">
+    <value>Simulate refund</value>
+  </data>
+  <data name="Category.CreateCategory" xml:space="preserve">
+    <value>Category created</value>
+  </data>
+  <data name="Category.UpdateCategory" xml:space="preserve">
+    <value>Category updated</value>
+  </data>
+  <data name="Category.DeleteCategory" xml:space="preserve">
+    <value>Category deleted</value>
+  </data>
+  <data name="House.CreateHouse" xml:space="preserve">
+    <value>Stay created</value>
+  </data>
+  <data name="House.UpdateHouse" xml:space="preserve">
+    <value>Stay updated</value>
+  </data>
+  <data name="House.DeleteHouse" xml:space="preserve">
+    <value>Stay deleted</value>
+  </data>
+  <data name="AppUser.Save" xml:space="preserve">
+    <value>User saved</value>
+  </data>
+  <data name="Reservation.CreateReservation" xml:space="preserve">
+    <value>Reservation created</value>
+  </data>
+  <data name="Reservation.UpdateStatus" xml:space="preserve">
+    <value>Reservation status updated</value>
+  </data>
+  <data name="Reservation.DeleteReservation" xml:space="preserve">
+    <value>Reservation cancelled</value>
+  </data>
+  <data name="Cancellation.Request" xml:space="preserve">
+    <value>Cancellation requested</value>
+  </data>
+  <data name="Cancellation.Decide" xml:space="preserve">
+    <value>Cancellation processed</value>
+  </data>
+  <data name="Cancellation.UpdateRefund" xml:space="preserve">
+    <value>Refund simulation updated</value>
+  </data>
+  <data name="Review.CreateReview" xml:space="preserve">
+    <value>Review created</value>
+  </data>
+  <data name="Review.Moderate" xml:space="preserve">
+    <value>Review moderated</value>
+  </data>
+  <data name="Review.DeleteReview" xml:space="preserve">
+    <value>Review deleted</value>
+  </data>
+  <data name="Explore.Hold" xml:space="preserve">
+    <value>Temporary hold created</value>
+  </data>
+  <data name="Explore.Confirm" xml:space="preserve">
+    <value>Booking confirmation created</value>
+  </data>
+  <data name="Account.Logout" xml:space="preserve">
+    <value>Signed out</value>
+  </data>
+  <data name="Account" xml:space="preserve">
+    <value>Account</value>
+  </data>
+  <data name="Register" xml:space="preserve">
+    <value>Register</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>Confirm password</value>
+  </data>
+  <data name="ForgotPassword" xml:space="preserve">
+    <value>Forgot password</value>
+  </data>
+  <data name="ResendVerification" xml:space="preserve">
+    <value>Request verification link</value>
+  </data>
+  <data name="ConfirmEmail" xml:space="preserve">
+    <value>Verify email</value>
+  </data>
+  <data name="ConfirmTokenNotice" xml:space="preserve">
+    <value>Confirm to complete this action. This link can be used once.</value>
+  </data>
+  <data name="RequestLink" xml:space="preserve">
+    <value>Request link</value>
+  </data>
+  <data name="ResetPassword" xml:space="preserve">
+    <value>Reset password</value>
+  </data>
+  <data name="NewPassword" xml:space="preserve">
+    <value>New password</value>
+  </data>
+  <data name="CurrentPassword" xml:space="preserve">
+    <value>Current password</value>
+  </data>
+  <data name="ChangePassword" xml:space="preserve">
+    <value>Change password</value>
+  </data>
+  <data name="Confirm" xml:space="preserve">
+    <value>Confirm</value>
+  </data>
+  <data name="RegistrationEmailNotice" xml:space="preserve">
+    <value>Verification is required. Messages stay queued when SMTP is disabled.</value>
+  </data>
+  <data name="EmailTransportPending" xml:space="preserve">
+    <value>Links arrive only when email delivery is enabled.</value>
+  </data>
+  <data name="RegistrationReceived" xml:space="preserve">
+    <value>Request processed. New accounts require verification.</value>
+  </data>
+  <data name="EmailRequestRecorded" xml:space="preserve">
+    <value>A time-limited link is queued for eligible addresses.</value>
+  </data>
+  <data name="EmailVerified" xml:space="preserve">
+    <value>Email verified. You may sign in.</value>
+  </data>
+  <data name="EmailChanged" xml:space="preserve">
+    <value>Email updated and old sessions revoked. Sign in again.</value>
+  </data>
+  <data name="PasswordResetDone" xml:space="preserve">
+    <value>Password updated; previous sessions are invalid. Sign in again.</value>
+  </data>
+  <data name="MyAccount" xml:space="preserve">
+    <value>My account</value>
+  </data>
+  <data name="AccountOverview" xml:space="preserve">
+    <value>Account overview</value>
+  </data>
+  <data name="MyTrips" xml:space="preserve">
+    <value>My trips</value>
+  </data>
+  <data name="UpcomingTrips" xml:space="preserve">
+    <value>Upcoming trips</value>
+  </data>
+  <data name="Wishlist" xml:space="preserve">
+    <value>Wishlist</value>
+  </data>
+  <data name="StayComparison" xml:space="preserve">
+    <value>Stay comparison</value>
+  </data>
+  <data name="MyReviews" xml:space="preserve">
+    <value>My reviews</value>
+  </data>
+  <data name="CancellationRequests" xml:space="preserve">
+    <value>Cancellation requests</value>
+  </data>
+  <data name="Notifications" xml:space="preserve">
+    <value>Notifications</value>
+  </data>
+  <data name="Profile" xml:space="preserve">
+    <value>Profile</value>
+  </data>
+  <data name="Security" xml:space="preserve">
+    <value>Account security</value>
+  </data>
+  <data name="Preferences" xml:space="preserve">
+    <value>Preferences</value>
+  </data>
+  <data name="Welcome" xml:space="preserve">
+    <value>Welcome</value>
+  </data>
+  <data name="UnreadNotifications" xml:space="preserve">
+    <value>Unread notifications</value>
+  </data>
+  <data name="upcoming" xml:space="preserve">
+    <value>Upcoming</value>
+  </data>
+  <data name="past" xml:space="preserve">
+    <value>Past</value>
+  </data>
+  <data name="PhoneNumber" xml:space="preserve">
+    <value>Phone number</value>
+  </data>
+  <data name="Country" xml:space="preserve">
+    <value>Country</value>
+  </data>
+  <data name="ProfileImageUrl" xml:space="preserve">
+    <value>Profile image URL</value>
+  </data>
+  <data name="ChangeEmail" xml:space="preserve">
+    <value>Change email</value>
+  </data>
+  <data name="NewEmail" xml:space="preserve">
+    <value>New email</value>
+  </data>
+  <data name="DisplayCurrency" xml:space="preserve">
+    <value>Display currency preference</value>
+  </data>
+  <data name="CurrencyPreferenceNotice" xml:space="preserve">
+    <value>Conversions are indicative. Bookings use JPY.</value>
+  </data>
+  <data name="EmailNotifications" xml:space="preserve">
+    <value>Email notification preference</value>
+  </data>
+  <data name="MarketingConsent" xml:space="preserve">
+    <value>Marketing message preference</value>
+  </data>
+  <data name="SessionRevocationNotice" xml:space="preserve">
+    <value>Changing your password invalidates all old sessions and previous security tokens.</value>
+  </data>
+  <data name="SignOutAll" xml:space="preserve">
+    <value>Sign out all sessions</value>
+  </data>
+  <data name="RemoveFavorite" xml:space="preserve">
+    <value>Remove favorite</value>
+  </data>
+  <data name="AddFavorite" xml:space="preserve">
+    <value>Add favorite</value>
+  </data>
+  <data name="AddComparison" xml:space="preserve">
+    <value>Add to comparison</value>
+  </data>
+  <data name="RemoveComparison" xml:space="preserve">
+    <value>Remove from comparison</value>
+  </data>
+  <data name="ComparisonHelp" xml:space="preserve">
+    <value>Compare up to four published stays.</value>
+  </data>
+  <data name="WriteReview" xml:space="preserve">
+    <value>Write review</value>
+  </data>
+  <data name="RefundStatus" xml:space="preserve">
+    <value>Refund status</value>
+  </data>
+  <data name="MarkRead" xml:space="preserve">
+    <value>Mark as read</value>
+  </data>
+  <data name="BookingNotification" xml:space="preserve">
+    <value>Reservation status:</value>
+  </data>
+  <data name="CancellationNotification" xml:space="preserve">
+    <value>Cancellation request status:</value>
+  </data>
+  <data name="RefundNotification" xml:space="preserve">
+    <value>Refund simulation status:</value>
+  </data>
+  <data name="ProfileSaved" xml:space="preserve">
+    <value>Profile saved.</value>
+  </data>
+  <data name="PreferencesSaved" xml:space="preserve">
+    <value>Preferences saved.</value>
+  </data>
+  <data name="InvalidToken" xml:space="preserve">
+    <value>The link is invalid, expired, or already used.</value>
+  </data>
+  <data name="ConcurrentChange" xml:space="preserve">
+    <value>The record changed in another operation. Refresh and retry.</value>
+  </data>
+  <data name="TokenCooldown" xml:space="preserve">
+    <value>Wait before requesting another link.</value>
+  </data>
+  <data name="InvalidPublicUrl" xml:space="preserve">
+    <value>The email link base URL is not securely configured.</value>
+  </data>
+  <data name="ComparisonLimit" xml:space="preserve">
+    <value>You may compare up to four stays.</value>
+  </data>
+  <data name="KyotoDistricts" xml:space="preserve">
+    <value>Kyoto districts</value>
+  </data>
+  <data name="Attractions" xml:space="preserve">
+    <value>Attractions</value>
+  </data>
+  <data name="TravelGuides" xml:space="preserve">
+    <value>Kyoto travel guide</value>
+  </data>
+  <data name="FAQ" xml:space="preserve">
+    <value>FAQ</value>
+  </data>
+  <data name="SiteSettings" xml:space="preserve">
+    <value>Site settings</value>
+  </data>
+  <data name="SiteContent" xml:space="preserve">
+    <value>Site content</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="Kind" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="DistrictType" xml:space="preserve">
+    <value>District type</value>
+  </data>
+  <data name="OfficialWard" xml:space="preserve">
+    <value>Official administrative ward</value>
+  </data>
+  <data name="TouristArea" xml:space="preserve">
+    <value>Tourist area</value>
+  </data>
+  <data name="ParentWard" xml:space="preserve">
+    <value>Parent administrative ward</value>
+  </data>
+  <data name="DistrictTypeNotice" xml:space="preserve">
+    <value>Tourist areas and administrative wards are distinct records. Select the appropriate ward for a tourist area.</value>
+  </data>
+  <data name="None" xml:space="preserve">
+    <value>None</value>
+  </data>
+  <data name="Latitude" xml:space="preserve">
+    <value>Latitude</value>
+  </data>
+  <data name="Longitude" xml:space="preserve">
+    <value>Longitude</value>
+  </data>
+  <data name="CoordinatesCultureHint" xml:space="preserve">
+    <value>Decimal separator: {0}. Enter latitude and longitude together.</value>
+  </data>
+  <data name="SettingKey" xml:space="preserve">
+    <value>Setting or content key</value>
+  </data>
+  <data name="Value" xml:space="preserve">
+    <value>Value</value>
+  </data>
+  <data name="NoSecretsInSettings" xml:space="preserve">
+    <value>Do not store passwords or API keys here. Security settings belong in User Secrets or environment variables.</value>
+  </data>
+  <data name="SiteTitle" xml:space="preserve">
+    <value>Site title</value>
+  </data>
+  <data name="ContactEmail" xml:space="preserve">
+    <value>Contact email</value>
+  </data>
+  <data name="SupportPhone" xml:space="preserve">
+    <value>Support phone</value>
+  </data>
+  <data name="DefaultCheckIn" xml:space="preserve">
+    <value>Default check-in time</value>
+  </data>
+  <data name="DefaultCheckOut" xml:space="preserve">
+    <value>Default check-out time</value>
+  </data>
+  <data name="NewsletterNotice" xml:space="preserve">
+    <value>Newsletter notice</value>
+  </data>
+  <data name="ReservationNotice" xml:space="preserve">
+    <value>Reservation notice</value>
+  </data>
+  <data name="Question" xml:space="preserve">
+    <value>Question</value>
+  </data>
+  <data name="Answer" xml:space="preserve">
+    <value>Answer</value>
+  </data>
+  <data name="ContactMessages" xml:space="preserve">
+    <value>Contact messages</value>
+  </data>
+  <data name="NewsletterManagement" xml:space="preserve">
+    <value>Newsletter management</value>
+  </data>
+  <data name="ActivityLogs" xml:space="preserve">
+    <value>Activity logs</value>
+  </data>
+  <data name="EmailOutbox" xml:space="preserve">
+    <value>Email outbox</value>
+  </data>
+  <data name="Reply" xml:space="preserve">
+    <value>Reply</value>
+  </data>
+  <data name="QueueReply" xml:space="preserve">
+    <value>Queue reply</value>
+  </data>
+  <data name="Unread" xml:space="preserve">
+    <value>Unread</value>
+  </data>
+  <data name="Reviewed" xml:space="preserve">
+    <value>Reviewed</value>
+  </data>
+  <data name="Archived" xml:space="preserve">
+    <value>Archived</value>
+  </data>
+  <data name="ReplyPreparing" xml:space="preserve">
+    <value>Preparing reply</value>
+  </data>
+  <data name="ReplyQueued" xml:space="preserve">
+    <value>Reply queued</value>
+  </data>
+  <data name="Activity" xml:space="preserve">
+    <value>Activity</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="Purpose" xml:space="preserve">
+    <value>Purpose</value>
+  </data>
+  <data name="AwaitingTransport" xml:space="preserve">
+    <value>Awaiting transport; not sent</value>
+  </data>
+  <data name="Expired" xml:space="preserve">
+    <value>Expired</value>
+  </data>
+  <data name="verify" xml:space="preserve">
+    <value>Email verification</value>
+  </data>
+  <data name="reset" xml:space="preserve">
+    <value>Password reset</value>
+  </data>
+  <data name="emailchange" xml:space="preserve">
+    <value>Email change</value>
+  </data>
+  <data name="contact-reply" xml:space="preserve">
+    <value>Contact reply</value>
+  </data>
+  <data name="newsletter-confirm" xml:space="preserve">
+    <value>Newsletter confirmation</value>
+  </data>
+  <data name="newsletter-unsubscribe" xml:space="preserve">
+    <value>Unsubscribe link</value>
+  </data>
+  <data name="DiscoverKyoto" xml:space="preserve">
+    <value>Discover Kyoto</value>
+  </data>
+  <data name="Contact" xml:space="preserve">
+    <value>Contact</value>
+  </data>
+  <data name="Subject" xml:space="preserve">
+    <value>Subject</value>
+  </data>
+  <data name="Message" xml:space="preserve">
+    <value>Message</value>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>Submit</value>
+  </data>
+  <data name="ContactRecorded" xml:space="preserve">
+    <value>Your message was saved. No email was sent.</value>
+  </data>
+  <data name="Newsletter" xml:space="preserve">
+    <value>Newsletter</value>
+  </data>
+  <data name="NewsletterConsent" xml:space="preserve">
+    <value>I consent to a newsletter confirmation request for this address.</value>
+  </data>
+  <data name="Subscribe" xml:space="preserve">
+    <value>Subscribe</value>
+  </data>
+  <data name="Unsubscribe" xml:space="preserve">
+    <value>Unsubscribe</value>
+  </data>
+  <data name="NewsletterRequestRecorded" xml:space="preserve">
+    <value>Confirmation is queued for eligible addresses.</value>
+  </data>
+  <data name="NewsletterConfirmed" xml:space="preserve">
+    <value>Subscription confirmed.</value>
+  </data>
+  <data name="NewsletterUnsubscribed" xml:space="preserve">
+    <value>You are unsubscribed.</value>
+  </data>
+  <data name="Unsubscribed" xml:space="preserve">
+    <value>Unsubscribed</value>
+  </data>
+  <data name="ConsentRequired" xml:space="preserve">
+    <value>Explicit consent is required to subscribe.</value>
+  </data>
+  <data name="ManagedDistrict" xml:space="preserve">
+    <value>Managed district</value>
+  </data>
+  <data name="ManagedAmenities" xml:space="preserve">
+    <value>Managed amenities</value>
+  </data>
+  <data name="LegacyManualValue" xml:space="preserve">
+    <value>Use existing manual value</value>
+  </data>
+  <data name="InvalidDistrictKind" xml:space="preserve">
+    <value>Select administrative ward or tourist area.</value>
+  </data>
+  <data name="InvalidCoordinates" xml:space="preserve">
+    <value>Enter valid latitude and longitude together.</value>
+  </data>
+  <data name="InvalidSetting" xml:space="preserve">
+    <value>This setting key is not allowed.</value>
+  </data>
+  <data name="DistrictInUse" xml:space="preserve">
+    <value>This district is referenced and cannot be deleted.</value>
+  </data>
+  <data name="AmenityInUse" xml:space="preserve">
+    <value>This amenity is used by stays and cannot be deleted.</value>
+  </data>
+  <data name="'{0}' and '{1}' do not match." xml:space="preserve">
+    <value>'{0}' and '{1}' do not match.</value>
+  </data>
+  <data name="Member.Profile" xml:space="preserve">
+    <value>Profile updated</value>
+  </data>
+  <data name="Member.Preferences" xml:space="preserve">
+    <value>Preferences updated</value>
+  </data>
+  <data name="Member.Security" xml:space="preserve">
+    <value>Password changed</value>
+  </data>
+  <data name="Member.RevokeSessions" xml:space="preserve">
+    <value>Sessions revoked</value>
+  </data>
+  <data name="Member.ChangeEmail" xml:space="preserve">
+    <value>Email change requested</value>
+  </data>
+  <data name="Member.Favorite" xml:space="preserve">
+    <value>Favorites updated</value>
+  </data>
+  <data name="Member.Compare" xml:space="preserve">
+    <value>Comparison updated</value>
+  </data>
+  <data name="Member.Review" xml:space="preserve">
+    <value>Member review saved</value>
+  </data>
+  <data name="Member.DeleteReview" xml:space="preserve">
+    <value>Member review deleted</value>
+  </data>
+  <data name="Member.RequestCancellation" xml:space="preserve">
+    <value>Member requested cancellation</value>
+  </data>
+  <data name="Member.ReadNotification" xml:space="preserve">
+    <value>Notification read</value>
+  </data>
+  <data name="Catalog.Edit" xml:space="preserve">
+    <value>Content saved</value>
+  </data>
+  <data name="Catalog.Delete" xml:space="preserve">
+    <value>Content deleted</value>
+  </data>
+  <data name="Engagement.Reply" xml:space="preserve">
+    <value>Reply queued</value>
+  </data>
+  <data name="Engagement.ContactStatus" xml:space="preserve">
+    <value>Message status changed</value>
+  </data>
+  <data name="Engagement.Unsubscribe" xml:space="preserve">
+    <value>Subscription stopped</value>
+  </data>
+  <data name="Account.ConfirmEmail" xml:space="preserve">
+    <value>Email verified</value>
+  </data>
+  <data name="Account.ConfirmEmailChange" xml:space="preserve">
+    <value>Email changed</value>
+  </data>
+  <data name="Account.ResetPassword" xml:space="preserve">
+    <value>Password reset</value>
+  </data>
+  <data name="SecurityActivity" xml:space="preserve">
+    <value>Account security history</value>
+  </data>
+  <data name="Security.Registered" xml:space="preserve">
+    <value>Account created</value>
+  </data>
+  <data name="Security.EmailVerified" xml:space="preserve">
+    <value>Email verified</value>
+  </data>
+  <data name="Security.EmailChanged" xml:space="preserve">
+    <value>Email changed</value>
+  </data>
+  <data name="Security.PasswordReset" xml:space="preserve">
+    <value>Password reset</value>
+  </data>
+  <data name="Security.PasswordChanged" xml:space="preserve">
+    <value>Password changed</value>
+  </data>
+  <data name="Security.SessionsRevoked" xml:space="preserve">
+    <value>All sessions revoked</value>
+  </data>
+  <data name="AdministrativeWards" xml:space="preserve">
+    <value>Related administrative wards (multiple)</value>
+  </data>
+  <data name="InvalidField" xml:space="preserve">
+    <value>The value for {0} is invalid.</value>
+  </data>
+  <data name="NumberRequired" xml:space="preserve">
+    <value>Enter a number for {0}.</value>
+  </data>
+  <data name="RequiredField" xml:space="preserve">
+    <value>The {0} field is required.</value>
+  </data>
+  <data name="Body" xml:space="preserve">
+    <value>Content</value>
+  </data>
+  <data name="Culture" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="Version" xml:space="preserve">
+    <value>Version</value>
+  </data>
+  <data name="PlatformNotice" xml:space="preserve">
+    <value>Platform notification</value>
+  </data>
+  <data name="InAppOnlyNotice" xml:space="preserve">
+    <value>This creates an in-app notification only; it does not send email.</value>
+  </data>
+  <data name="PublishNotification" xml:space="preserve">
+    <value>Publish notification</value>
+  </data>
+  <data name="Engagement.Notify" xml:space="preserve">
+    <value>In-app notification published</value>
+  </data>
+  <data name="Close" xml:space="preserve"><value>Close</value></data>
+<data name="Sending" xml:space="preserve"><value>Sending</value></data>
+<data name="SmtpAccepted" xml:space="preserve"><value>Accepted by SMTP</value></data>
+<data name="DeliveryReview" xml:space="preserve"><value>Check delivery</value></data>
+<data name="booking" xml:space="preserve"><value>Booking</value></data>
+<data name="Calendar" xml:space="preserve"><value>Occupancy calendar</value></data>
+</root>

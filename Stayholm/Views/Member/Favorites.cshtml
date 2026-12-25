@@ -1,0 +1,5 @@
+@model List<Stayholm.Dtos.HouseDtos.ResultHouseDto>
+@{Layout="_MemberLayout";ViewData["Title"]=T["Wishlist"];}
+<section class="phase-panel"><h1>@T["Wishlist"]</h1><div class="house-grid">@foreach(var h in Model){<div class="saved-stay"><partial name="_Residence" model="h" /><form asp-action="Favorite" method="post"><input name="houseId" value="@h.HouseId" type="hidden" /><button name="add" value="false">@T["RemoveFavorite"]</button></form><form asp-action="Compare" method="post"><input name="houseId" value="@h.HouseId" type="hidden" /><button name="add" value="true">@T["AddComparison"]</button></form></div>}</div>@if(Model.Count==0){<p>@T["NoResults"]</p>}</section>
+
+

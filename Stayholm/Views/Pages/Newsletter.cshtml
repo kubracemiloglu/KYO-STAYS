@@ -1,0 +1,6 @@
+@model Stayholm.Dtos.EngagementDtos.NewsletterDto
+@{ViewData["Title"]=T["Newsletter"];}
+@{var notice=(await PortalSettings.GetAsync()).NewsletterNotice;}
+@if(notice!=null){<p>@notice</p>}
+<section class="phase-panel"><h1>@T["Newsletter"]</h1><form method="post"><div asp-validation-summary="All"></div><label asp-for="Email">@T["Email"]</label><input asp-for="Email" required /><label><input asp-for="Consent" required /> @T["NewsletterConsent"]</label><p>@T["EmailTransportPending"]</p><button>@T["Subscribe"]</button></form><a asp-action="RequestUnsubscribe">@T["Unsubscribe"]</a></section>
+

@@ -1,0 +1,5 @@
+<header class="navbar admin__navbar">
+<a asp-controller="Dashboard" asp-action="Index" class="navbar__brand"><img width="32" src="/brand/mon.svg" alt=""><span class="brand-text"><b>KYO STAYS</b><small>@T["Administration"]</small></span></a>
+<div class="navbar__body"><button type="button" class="icon-btn navbar__menu-btn" id="sidebarToggle" aria-label="@T["ToggleMenu"]" aria-controls="sidebar" aria-expanded="true"><svg class="icon"><use href="#i-sidebar" /></svg></button>
+<div class="navbar__actions"><span class="navbar__chip">Kyoto <b id="kyotoClock">--:--</b> · JPY ¥</span><button class="icon-btn" id="theme" aria-label="☀ / ☾">☾</button><partial name="_CultureSelector" /><span class="user-name"><b aria-hidden="true">@(User.Identity?.Name?.FirstOrDefault())</b> @User.Identity?.Name</span><form asp-controller="Account" asp-action="Logout" method="post"><button class="btn btn--secondary">@T["Logout"]</button></form></div></div></header>
+

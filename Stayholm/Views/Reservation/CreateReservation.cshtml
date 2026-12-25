@@ -1,0 +1,13 @@
+@model Stayholm.Dtos.ReservationDtos.CreateReservationDto
+@{Layout="~/Views/AdminLayout/Index.cshtml";ViewData["Title"]=T["CreateReservation"];}
+<main class="admin__main"><section class="phase-panel"><h1>@T["CreateReservation"]</h1><p>@T["SimulationNotice"]</p>
+<form asp-action="CreateReservation" method="post" id="reservationForm" data-fallback="@T["DatabaseUnavailable"]" data-date-error="@T["InvalidDates"]"><div asp-validation-summary="All" role="alert"></div>
+<label asp-for="AppUserId">@T["User"]</label><select asp-for="AppUserId" required>@foreach(var u in ((List<Stayholm.Dtos.AppUserDtos.ResultAppUserDto>)ViewBag.Users).Where(x=>x.IsActive)){<option value="@u.AppUserId">@u.Name @u.Surname</option>}</select>
+<label asp-for="HouseId">@T["House"]</label><select asp-for="HouseId" required>@foreach(var h in ((List<Stayholm.Dtos.HouseDtos.ResultHouseDto>)ViewBag.Houses).Where(x=>x.IsActive && x.PublicationStatus=="Published")){<option value="@h.HouseId">@LocalizedText.Get(h.Title,h.LocalizedTitles) — @LocalizedText.Yen(h.PricePerNight)</option>}</select>
+<label asp-for="CheckInDate">@T["CheckInDate"]</label><input asp-for="CheckInDate" type="date" min="@BookingRules.TokyoToday.ToString("yyyy-MM-dd")" required />
+<label asp-for="CheckOutDate">@T["CheckOutDate"]</label><input asp-for="CheckOutDate" type="date" min="@BookingRules.TokyoToday.AddDays(1).ToString("yyyy-MM-dd")" required />
+<label asp-for="GuestCount">@T["Guests"]</label><div><button type="button" data-step="-1" aria-label="@T["DecreaseGuests"]">−</button><input asp-for="GuestCount" type="number" min="1" max="50" required /><button type="button" data-step="1" aria-label="@T["IncreaseGuests"]">+</button></div>
+<output id="quote" role="status" aria-live="polite">@T["ServerPriceNotice"]</output><p>@T["PendingExplanation",ReservationSettings.Value.HoldMinutes]</p>
+<button type="submit" class="btn btn--primary">@T["Save"]</button><a asp-action="ReservationList">@T["Cancel"]</a></form>
+</section></main><script src="~/js/phase1-booking.js" asp-append-version="true"></script>
+

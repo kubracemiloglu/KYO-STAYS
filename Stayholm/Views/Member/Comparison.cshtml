@@ -1,0 +1,7 @@
+@model List<Stayholm.Dtos.HouseDtos.ResultHouseDto>
+@{Layout="_MemberLayout";ViewData["Title"]=T["StayComparison"];}
+<section class="phase-panel"><h1>@T["StayComparison"]</h1><p>@T["ComparisonHelp"]</p><div class="table-wrap"><table class="table"><thead><tr><th>@T["House"]</th><th>@T["District"]</th><th>@T["PricePerNight"]</th><th>@T["GuestCapacity"]</th><th>@T["BedroomCount"]</th><th>@T["BathroomCount"]</th><th>@T["AverageRating"]</th><th>@T["Amenities"]</th><th>@T["Actions"]</th></tr></thead><tbody>
+@foreach(var h in Model){<tr><td><a asp-controller="Explore" asp-action="Details" asp-route-id="@h.HouseId"><img src="@StayPhoto.Url(StayPhoto.Order(h.ImageUrls).FirstOrDefault())" loading="lazy" width="180" height="120" alt="@h.Title">@LocalizedText.Get(h.Title,h.LocalizedTitles)</a></td><td>@h.District</td><td>@LocalizedText.Yen(h.PricePerNight)</td><td>@h.GuestCapacity</td><td>@h.BedroomCount</td><td>@h.BathroomCount</td><td>@(h.ReviewCount==0?"—":h.Rating.ToString("N1")) (@h.ReviewCount)</td><td>@string.Join(", ",h.Amenities??[])</td><td><form asp-action="Compare" method="post"><input name="houseId" value="@h.HouseId" type="hidden" /><button name="add" value="false">@T["RemoveComparison"]</button></form></td></tr>}
+</tbody></table></div>@if(Model.Count==0){<p>@T["NoResults"]</p>}</section>
+
+

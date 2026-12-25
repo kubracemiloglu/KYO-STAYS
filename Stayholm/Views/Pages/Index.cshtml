@@ -1,0 +1,9 @@
+@model Stayholm.Dtos.CatalogDtos.CatalogListDto
+@{ViewData["Title"]=T[Model.Module.Label];}
+<partial name="_Travel"/><section class="phase-panel"><h1>@T[Model.Module.Label]</h1><form method="get" class="filter-row"><input name="module" value="@Model.Module.Slug" type="hidden" /><label>@T["Search"]<input name="query" maxlength="120" /></label><button>@T["Search"]</button></form>
+@if(Model.Module.Slug=="districts"){<partial name="_WardMap" />}
+@if(Model.Module.Slug=="attractions"){<div class="kyomap"></div>}
+@foreach(var item in Model.Items){<article class="review"><h2><a asp-action="Details" asp-route-module="@Model.Module.Slug" asp-route-id="@item.Id">@LocalizedText.Get(item.Title,item.Titles)</a></h2>@if(Model.Module.Slug=="faq"){<p class="preserve-lines">@LocalizedText.Get(item.Body,item.Bodies)</p>}</article>}
+@if(Model.Items.Count==0){<p>@T["NoResults"]</p>}<nav>@if(Model.Page>1){<a asp-route-module="@Model.Module.Slug" asp-route-page="@(Model.Page-1)">@T["Previous"]</a>}@if(Model.HasNext){<a asp-route-module="@Model.Module.Slug" asp-route-page="@(Model.Page+1)">@T["Next"]</a>}</nav></section>
+
+

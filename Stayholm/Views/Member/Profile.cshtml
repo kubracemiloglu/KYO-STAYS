@@ -1,0 +1,8 @@
+@model Stayholm.Dtos.MemberDtos.ProfileDto
+@{Layout="_MemberLayout";ViewData["Title"]=T["Profile"];}
+<p>@Model.Email · @T[Model.IsEmailConfirmed?"EmailConfirmed":"EmailUnconfirmed"]</p>
+<section class="phase-panel"><h1>@T["Profile"]</h1><img src="@SafeImage.Display(Model.ProfileImageUrl)" alt="" width="80" height="80" /><form method="post"><div asp-validation-summary="All"></div>
+<label asp-for="Name">@T["Name"]</label><input asp-for="Name" required maxlength="80" /><label asp-for="Surname">@T["Surname"]</label><input asp-for="Surname" required maxlength="80" />
+<label asp-for="PhoneNumber">@T["PhoneNumber"]</label><input asp-for="PhoneNumber" /><label asp-for="City">@T["City"]</label><input asp-for="City" /><label asp-for="Country">@T["Country"]</label><input asp-for="Country" />
+<label asp-for="ProfileImageUrl">@T["ProfileImageUrl"]</label><input asp-for="ProfileImageUrl" /><p>@T["ImageUrlHelp"]</p><button>@T["Save"]</button></form><a asp-action="ChangeEmail">@T["ChangeEmail"]</a></section>
+

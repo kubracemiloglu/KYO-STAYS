@@ -1,0 +1,9 @@
+<form asp-controller="Culture" asp-action="Set" method="post" class="culture-form">
+<input type="hidden" name="returnUrl" value="@(Context.Request.Path + Context.Request.QueryString)" />
+<label class="sr-only" for="culture">@T["Language"]</label>
+<select id="culture" name="culture" aria-label="@T["Language"]">
+@foreach(var culture in new[]{("tr-TR","Türkçe"),("en-US","English"),("ja-JP","日本語")}) {
+<option value="@culture.Item1" selected="@(System.Globalization.CultureInfo.CurrentUICulture.Name==culture.Item1)">@culture.Item2</option>
+}
+</select><button type="submit" class="btn btn--secondary">@T["Apply"]</button></form>
+

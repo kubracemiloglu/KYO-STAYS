@@ -1,0 +1,4 @@
+@model Stayholm.Dtos.HouseDtos.UpdateHouseDto
+@{Layout="~/Views/AdminLayout/Index.cshtml";ViewData["Title"]=T["EditHouse"];}
+<main class="admin__main"><section class="phase-panel"><h1>@T["EditHouse"]</h1><form asp-action="UpdateHouse" method="post"><input asp-for="HouseId" type="hidden" /><partial name="_HouseFields" /><button class="btn btn--primary">@T["Save"]</button><a asp-action="HouseList">@T["Cancel"]</a></form></section></main>
+

@@ -1,0 +1,19 @@
+@model Stayholm.Dtos.HouseDtos.ResultHouseDto
+@{
+    var title = LocalizedText.Get(Model.Title,Model.LocalizedTitles);
+    var mark = title.StartsWith("Demo · ") ? "Demo" : title.StartsWith("デモ · ") ? "デモ" : "";
+    if(mark.Length>0) title=title[(mark.Length+3)..];
+}
+<article class="residence">
+    <a asp-controller="Explore" asp-action="Details" asp-route-id="@Model.HouseId">
+        <figure>
+            <img src="@StayPhoto.Url(StayPhoto.Order(Model.ImageUrls).FirstOrDefault(),1200)" loading="lazy" alt="@title" width="900" height="630">
+            @if(mark.Length>0){<small class="proof">@mark</small>}
+            <span aria-hidden="true">↗</span>
+        </figure>
+        <div class="location"><span>@Model.District @if(ViewData["Kind"] is string kind){<text> / @kind</text>}</span>
+        @if(Model.ReviewCount>0){<span>★ @Model.Rating.ToString("N1") (@Model.ReviewCount)</span>}</div>
+        <h3>@title</h3>
+    </a>
+    <div class="tariff"><span>@Model.GuestCapacity @T["Guests"]</span><span><b data-yen="@((long)Model.PricePerNight)">@LocalizedText.Yen(Model.PricePerNight)</b> / @T["Night"]</span></div>
+</article>

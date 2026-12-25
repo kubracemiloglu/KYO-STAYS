@@ -1,0 +1,22 @@
+@model Stayholm.Dtos.CatalogDtos.CatalogEditDto
+@{Layout="~/Views/AdminLayout/Index.cshtml";ViewData["Title"]=T[Model.Module.Label];}
+<main class="admin__main"><section class="phase-panel"><h1>@T[Model.Module.Label]</h1><form method="post"><input name="module" value="@Model.Module.Slug" type="hidden" /><input asp-for="Item.Id" type="hidden" /><input asp-for="Item.Version" type="hidden" /><div asp-validation-summary="All"></div>
+<label asp-for="Item.Title">@T[Model.Module.Slug=="faq"?"Question":"Title"]</label><input asp-for="Item.Title" required maxlength="180" />
+@if(Model.Module.Body){<label asp-for="Item.Body">@T[Model.Module.Slug=="faq"?"Answer":"Description"]</label><textarea asp-for="Item.Body" maxlength="20000"></textarea>}
+<label><input asp-for="Item.IsActive" /> @T["IsActive"]</label><label asp-for="Item.SortOrder">@T["SortOrder"]</label><input asp-for="Item.SortOrder" type="number" />
+<label asp-for="Item.ImageUrl">@T["ImageUrl"]</label><input asp-for="Item.ImageUrl" /><p>@T["ImageUrlHelp"]</p>
+@if(Model.Module.Slug=="districts"){
+<label asp-for="Item.Kind">@T["DistrictType"]</label><select asp-for="Item.Kind"><option value="OfficialWard">@T["OfficialWard"]</option><option value="TouristArea">@T["TouristArea"]</option></select>
+<label asp-for="Item.ParentDistrictId">@T["ParentWard"]</label><select asp-for="Item.ParentDistrictId"><option value="">@T["None"]</option>@foreach(var d in Model.Districts.Where(x=>x.Kind=="OfficialWard"&&x.Id!=Model.Item.Id)){<option value="@d.Id">@LocalizedText.Get(d.Title,d.Titles)</option>}</select><p>@T["DistrictTypeNotice"]</p>
+<label asp-for="Item.WardIds">@T["AdministrativeWards"]</label><select asp-for="Item.WardIds" multiple>@foreach(var d in Model.Districts.Where(x=>x.Kind=="OfficialWard"&&x.Id!=Model.Item.Id)){<option value="@d.Id">@LocalizedText.Get(d.Title,d.Titles)</option>}</select>
+}
+@if(Model.Module.District){<label asp-for="Item.DistrictId">@T["District"]</label><select asp-for="Item.DistrictId"><option value="">@T["None"]</option>@foreach(var d in Model.Districts){<option value="@d.Id">@LocalizedText.Get(d.Title,d.Titles)</option>}</select>}
+@if(Model.Module.Coordinates){<label asp-for="Item.Latitude">@T["Latitude"]</label><input asp-for="Item.Latitude" type="text" inputmode="decimal" /><label asp-for="Item.Longitude">@T["Longitude"]</label><input asp-for="Item.Longitude" type="text" inputmode="decimal" /><p>@T["CoordinatesCultureHint",System.Globalization.CultureInfo.CurrentCulture.NumberFormat.NumberDecimalSeparator]</p>}
+@if(Model.Module.Key){<label asp-for="Item.Key">@T["SettingKey"]</label>
+@if(Model.Module.Slug=="settings"){<select asp-for="Item.Key">@foreach(var key in CatalogModules.SettingKeys){<option value="@key">@T[key]</option>}</select><label asp-for="Item.Value">@T["Value"]</label><textarea asp-for="Item.Value" maxlength="2000"></textarea><p>@T["NoSecretsInSettings"]</p>}
+else{<input asp-for="Item.Key" maxlength="60" required />}}
+<fieldset><legend>@T["Translations"]</legend>@foreach(var language in new[]{"tr-TR","en-US","ja-JP"}){
+<label for="title-@language">@T["Title"] (@language)</label><input id="title-@language" name="Item.Titles[@language]" value="@Model.Item.Titles.GetValueOrDefault(language)" maxlength="180" />
+@if(Model.Module.Body||Model.Module.Slug=="settings"){<label for="body-@language">@T["Description"] (@language)</label><textarea id="body-@language" name="Item.Bodies[@language]" maxlength="20000">@Model.Item.Bodies.GetValueOrDefault(language)</textarea>}
+}</fieldset><button>@T["Save"]</button><a asp-action="Index" asp-route-module="@Model.Module.Slug">@T["BackToList"]</a></form></section></main>
+

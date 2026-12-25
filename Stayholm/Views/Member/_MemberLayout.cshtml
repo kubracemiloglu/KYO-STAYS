@@ -1,0 +1,7 @@
+@{Layout="~/Views/Shared/_Layout.cshtml";}
+<section class="phase-panel"><div class="eyebrow">@T["MyAccount"]</div><nav class="member-nav" aria-label="@T["MyAccount"]">
+@foreach(var item in new[]{("Index","AccountOverview"),("Trips","MyTrips"),("Favorites","Wishlist"),("Comparison","StayComparison"),("Reviews","MyReviews"),("Cancellations","CancellationRequests"),("Notifications","Notifications"),("Profile","Profile"),("Security","Security"),("Preferences","Preferences")}){<a asp-controller="Member" asp-action="@item.Item1">@T[item.Item2]</a>}
+<a href="/Hana#history">HANA AI</a></nav></section>
+@if(TempData["MemberNotice"] is string notice){<p role="status">@T[notice]</p>}
+@RenderBody()
+

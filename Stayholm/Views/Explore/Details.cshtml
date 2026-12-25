@@ -1,0 +1,25 @@
+@model HouseDetailModel
+@{ViewData["Title"]=LocalizedText.Get(Model.House.Title,Model.House.LocalizedTitles);var h=Model.House;}
+<partial name="_Travel"/><section class="phase-panel">@{var heading=ViewData["Title"]?.ToString()??"";var badge=heading.StartsWith("Demo · ")?"Demo":heading.StartsWith("デモ · ")?"デモ":"";}
+<div class="eyebrow">@Model.CategoryName · @h.District · @h.City @if(badge!=""){<small class="proof">@badge</small>}</div><h1>@(heading[(badge==""?0:badge.Length+3)..])</h1>
+<div class="house-gallery">@foreach(var image in StayPhoto.Order(h.ImageUrls).DefaultIfEmpty("/images/house-placeholder.svg")??new[]{"/images/house-placeholder.svg"}){<img src="@StayPhoto.Url(image,1200)" alt="@LocalizedText.Get(h.Title,h.LocalizedTitles)" width="640" height="420" loading="lazy" />}</div>
+<div class="detailbody"><div><p class="preserve-lines">@LocalizedText.Get(h.Description,h.LocalizedDescriptions)</p>
+@{var portal=await PortalSettings.GetAsync();}
+@if(!string.IsNullOrEmpty(portal.ReservationNotice)){<p>@portal.ReservationNotice</p>}
+@if(portal.DefaultCheckIn!=null||portal.DefaultCheckOut!=null){<p>@T["DefaultCheckIn"]: @portal.DefaultCheckIn · @T["DefaultCheckOut"]: @portal.DefaultCheckOut (JST)</p>}
+@if(User.Identity?.IsAuthenticated==true){<div class="filter-row"><form asp-controller="Member" asp-action="Favorite" method="post"><input name="houseId" value="@h.HouseId" type="hidden" /><input name="returnUrl" value="@Context.Request.Path" type="hidden" /><button name="add" value="true">@T["AddFavorite"]</button></form><form asp-controller="Member" asp-action="Compare" method="post"><input name="houseId" value="@h.HouseId" type="hidden" /><button name="add" value="true">@T["AddComparison"]</button></form></div>}
+<p>@h.GuestCapacity @T["Guests"] · @h.BedroomCount @T["BedroomCount"] · @h.BathroomCount @T["BathroomCount"]</p>
+<ul>@foreach(var amenity in h.Amenities??[]){<li>@amenity</li>}</ul><div class="dates" data-id="@h.HouseId"><button type="button" aria-label="@T["Previous"]">←</button><strong></strong><button type="button" aria-label="@T["Next"]">→</button><div></div><small>@T["CheckAvailability"] · JST</small></div><div class="kyomap" data-wards="@h.District"></div>
+</div><form id="book" asp-action="Hold" method="post" class="booking-form"><h2>@T["Book"]</h2><p><span data-yen="@((long)h.PricePerNight)">@LocalizedText.Yen(h.PricePerNight)</span> / @T["Night"]</p>
+<input name="HouseId" value="@h.HouseId" type="hidden" />
+<label for="CheckInDate">@T["CheckInDate"]</label><input id="CheckInDate" name="CheckInDate" type="date" min="@BookingRules.TokyoToday.ToString("yyyy-MM-dd")" required />
+<label for="CheckOutDate">@T["CheckOutDate"]</label><input id="CheckOutDate" name="CheckOutDate" type="date" min="@BookingRules.TokyoToday.AddDays(1).ToString("yyyy-MM-dd")" required />
+<label for="GuestCount">@T["Guests"]</label><input id="GuestCount" name="GuestCount" type="number" min="1" max="@h.GuestCapacity" value="1" required />
+<button class="btn btn--primary">@T["CheckAvailability"]</button><p>@T["SimulationNotice"]</p></form>
+</div><a class="booknow" href="#book">@T["Book"] · <span data-yen="@((long)h.PricePerNight)">@LocalizedText.Yen(h.PricePerNight)</span></a><h2>@T["ApprovedReviews"]</h2>
+@if(Model.Reviews.Count>0){<p>@T["AverageRating"]: @Model.Reviews.Average(x=>x.Rating).ToString("N1") / 5</p>}
+@foreach(var review in Model.Reviews){<article class="review"><h3>@review.UserName · @review.Rating/5</h3>@if(review.IsVerifiedStay){<small>@T["VerifiedStay"]</small>}<p>@review.Comment</p>@if(!string.IsNullOrWhiteSpace(review.AdminReply)){<blockquote>@T["AdminReply"]: @review.AdminReply</blockquote>}</article>}
+@if(Model.Reviews.Count==0){<p>@T["NoReviews"]</p>}
+</section>
+
+

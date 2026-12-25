@@ -1,0 +1,7 @@
+@model List<Stayholm.Dtos.AppUserDtos.ResultAppUserDto>
+@{Layout="~/Views/AdminLayout/Index.cshtml";ViewData["Title"]=T["Users"];}
+<main class="admin__main"><section class="phase-panel"><h1>@T["Users"]</h1><a asp-action="CreateAppUser" class="btn btn--primary">@T["CreateUser"]</a>
+<div class="table-wrap"><table class="table"><thead><tr><th>@T["Name"]</th><th>@T["Email"]</th><th>@T["Role"]</th><th>@T["Status"]</th><th>@T["Actions"]</th></tr></thead><tbody>
+@foreach(var u in Model){<tr><td>@u.Name @u.Surname</td><td>@u.Email</td><td>@T[u.Role??"Customer"]</td><td>@T[u.IsActive?"Active":"Inactive"]</td><td><a asp-action="UpdateAppUser" asp-route-id="@u.AppUserId">@T["Edit"]</a> <a asp-action="Details" asp-route-id="@u.AppUserId">@T["Details"]</a></td></tr>}
+</tbody></table></div></section></main>
+

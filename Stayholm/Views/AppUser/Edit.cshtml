@@ -1,0 +1,10 @@
+@model UserEditModel
+@{Layout="~/Views/AdminLayout/Index.cshtml";ViewData["Title"]=T["Users"];}
+<main class="admin__main"><section class="phase-panel"><h1>@T["Users"]</h1><form asp-action="Save" method="post"><div asp-validation-summary="All" role="alert"></div><input asp-for="AppUserId" type="hidden" />
+<label asp-for="Name">@T["Name"]</label><input asp-for="Name" required maxlength="80" />
+<label asp-for="Surname">@T["Surname"]</label><input asp-for="Surname" required maxlength="80" />
+<label asp-for="Email">@T["Email"]</label><input asp-for="Email" required maxlength="254" />
+<label asp-for="Password">@T["Password"]</label><input asp-for="Password" autocomplete="new-password" minlength="12" maxlength="128" /><p>@T["PasswordHelp"]</p>
+<label asp-for="Role">@T["Role"]</label><select asp-for="Role"><option value="Customer">@T["Customer"]</option><option value="Admin">@T["Admin"]</option></select>
+<label><input asp-for="IsActive" /> @T["IsActive"]</label><button class="btn btn--primary">@T["Save"]</button></form></section></main>
+

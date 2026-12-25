@@ -1,0 +1,6 @@
+@{var lang=System.Globalization.CultureInfo.CurrentUICulture.TwoLetterISOLanguageName;
+var label=lang switch{"tr"=>"Bölge haritası","ja"=>"エリアマップ",_=>"District map"};}
+<button type="button" data-open="wards">@label ↗</button>
+<dialog id="wards"><button data-close aria-label="@T["Close"]">×</button><h2>@label</h2>
+<div class="atlas"><svg role="group" aria-label="@label"></svg><nav></nav></div>
+<small>© <a href="https://geoshape.ex.nii.ac.jp/city/">Geoshape · CODH/NII 歴史的行政区域データセットβ版</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · simplified</small></dialog>

@@ -1,0 +1,5 @@
+@model Stayholm.Dtos.EngagementDtos.ContactDto
+@{ViewData["Title"]=T["Contact"];}
+<section class="phase-panel"><h1>@T["Contact"]</h1>@foreach(var setting in (List<Stayholm.Dtos.CatalogDtos.CatalogDto>)ViewBag.Settings){<p>@T[setting.Key!]: @setting.Value</p>}
+<form method="post"><div asp-validation-summary="All"></div><label asp-for="Name">@T["Name"]</label><input asp-for="Name" required maxlength="100" /><label asp-for="Email">@T["Email"]</label><input asp-for="Email" required /><label asp-for="Subject">@T["Subject"]</label><input asp-for="Subject" required maxlength="180" /><label asp-for="Message">@T["Message"]</label><textarea asp-for="Message" minlength="10" maxlength="3000" required></textarea><button>@T["Submit"]</button></form></section>
+

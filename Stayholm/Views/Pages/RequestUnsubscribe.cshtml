@@ -1,0 +1,4 @@
+@model Stayholm.Dtos.MemberDtos.EmailRequestDto
+@{ViewData["Title"]=T["Unsubscribe"];}
+<section class="phase-panel"><h1>@T["Unsubscribe"]</h1><form method="post"><div asp-validation-summary="All"></div><label asp-for="Email">@T["Email"]</label><input asp-for="Email" required /><p>@T["EmailTransportPending"]</p><button>@T["RequestLink"]</button></form></section>
+

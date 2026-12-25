@@ -1,0 +1,8 @@
+@model Stayholm.Dtos.AppUserDtos.GetByIdAppUserDto
+@{Layout="~/Views/AdminLayout/Index.cshtml";ViewData["Title"]=T["Users"];}
+<main class="admin__main"><section class="phase-panel"><h1>@Model.Name @Model.Surname</h1><p>@Model.Email · @T[Model.Role??"Customer"] · @T[Model.IsEmailConfirmed?"EmailConfirmed":"EmailUnconfirmed"]</p>
+<h2>@T["Reservations"]</h2>
+@foreach(var r in (List<Stayholm.Dtos.ReservationDtos.ResultReservationDto>)ViewBag.Reservations){<p><a asp-controller="Reservation" asp-action="Details" asp-route-id="@r.ReservationId">@r.ReservationCode</a> — @r.HouseTitle — @T[r.Status]</p>}
+<h2>@T["Reviews"]</h2>@foreach(var r in (List<Stayholm.Dtos.ReviewDtos.ResultReviewDto>)ViewBag.Reviews){<p>@r.HouseTitle · @r.Rating/5 — @r.Comment</p>}
+</section></main>
+

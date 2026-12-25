@@ -1,0 +1,20 @@
+@model Stayholm.Dtos.EngagementDtos.EngagementAdminDto
+@{Layout="~/Views/AdminLayout/Index.cshtml";var label=Model.Module switch{"contact"=>"ContactMessages","newsletter"=>"NewsletterManagement","activity"=>"ActivityLogs","notifications"=>"Notifications",_=>"EmailOutbox"};ViewData["Title"]=T[label];}
+<main class="admin__main"><section class="phase-panel"><h1>@T[label]</h1><form method="get" class="filter-row"><input name="module" value="@Model.Module" type="hidden" /><label>@T["Search"]<input name="query" value="@ViewBag.Query" /></label><button>@T["Filter"]</button></form>
+@if(Model.Module=="contact"){
+@foreach(var c in Model.Contacts){<article class="review"><h2>@c.Subject</h2><p>@c.Name · @c.Email · @c.CreatedUtc.ToString("g") · @T[c.Status]</p><p class="preserve-lines">@c.Message</p>@if(c.Reply!=null){<blockquote>@c.Reply</blockquote>}
+<form asp-action="ContactStatus" method="post"><input name="id" value="@c.Id" type="hidden" /><input name="version" value="@c.Version" type="hidden" /><label>@T["Status"]<select name="status">@foreach(var s in new[]{"Unread","Reviewed","Archived"}){<option value="@s">@T[s]</option>}</select></label><button>@T["Save"]</button></form>
+<form asp-action="Reply" method="post"><input name="id" value="@c.Id" type="hidden" /><input name="version" value="@c.Version" type="hidden" /><label for="reply-@c.Id">@T["Reply"]</label><textarea name="reply" id="reply-@c.Id" maxlength="3000" required>@c.Reply</textarea><p>@T["EmailTransportPending"]</p><button>@T["QueueReply"]</button></form></article>}
+}
+else if(Model.Module=="newsletter"){<div class="table-wrap"><table class="table"><thead><tr><th>@T["Email"]</th><th>@T["Status"]</th><th>@T["Actions"]</th></tr></thead><tbody>
+@foreach(var s in Model.Subscribers){<tr><td>@s.Email</td><td>@T[s.Status]</td><td>@if(s.Status!="Unsubscribed"){<form asp-action="Unsubscribe" method="post"><input name="id" value="@s.Id" type="hidden" /><button>@T["Unsubscribe"]</button></form>}</td></tr>}</tbody></table></div>}
+else if(Model.Module=="activity"){<div class="table-wrap"><table class="table"><thead><tr><th>@T["Activity"]</th><th>@T["User"]</th><th>@T["Date"]</th></tr></thead><tbody>
+@foreach(var a in Model.Activities){<tr><td>@T[a.Action]</td><td>@Model.Actors.GetValueOrDefault(a.ActorId,"—")</td><td>@a.AtUtc.ToString("g")</td></tr>}</tbody></table></div>}
+else if(Model.Module=="notifications"){
+<p>@T["InAppOnlyNotice"]</p><form asp-action="Notify" method="post"><input name="OperationId" value="@Guid.NewGuid().ToString("N")" type="hidden" /><label for="recipient">@T["User"]</label><select name="AppUserId" id="recipient" required>@foreach(var user in Model.Recipients){<option value="@user.Id">@user.Name</option>}</select><label for="message">@T["Message"]</label><textarea name="Message" id="message" maxlength="1000" required></textarea><fieldset><legend>@T["Translations"]</legend>@foreach(var language in new[]{"tr-TR","en-US","ja-JP"}){<label for="message-@language">@language</label><textarea name="Messages[@language]" id="message-@language" maxlength="1000"></textarea>}</fieldset><button>@T["PublishNotification"]</button></form>
+@foreach(var n in Model.Notifications){<article class="review"><p>@Model.Actors.GetValueOrDefault(n.AppUserId,"—") · @(n.Message!=null?LocalizedText.Get(n.Message,n.Messages):T[n.MessageKey].Value) @if(n.StatusKey!=""){<span>@T[n.StatusKey]</span>}</p><p>@n.CreatedUtc.ToString("g")</p></article>}
+}
+else{<p>@T["EmailTransportPending"]</p><div class="table-wrap"><table class="table"><thead><tr><th>@T["Purpose"]</th><th>@T["Status"]</th><th>@T["Date"]</th></tr></thead><tbody>
+@foreach(var mail in Model.Outbox){<tr><td>@T[mail.Purpose]</td><td>@T[mail.ExpiresUtc<DateTime.UtcNow?"Expired":mail.Status]</td><td>@mail.CreatedUtc.ToString("g")</td></tr>}</tbody></table></div>}
+<nav>@if(Model.Page>1){<a asp-route-module="@Model.Module" asp-route-page="@(Model.Page-1)" asp-route-query="@ViewBag.Query">@T["Previous"]</a>}@if(Model.HasNext){<a asp-route-module="@Model.Module" asp-route-page="@(Model.Page+1)" asp-route-query="@ViewBag.Query">@T["Next"]</a>}</nav></section></main>
+

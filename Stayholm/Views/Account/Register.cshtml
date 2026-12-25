@@ -1,0 +1,10 @@
+@model Stayholm.Dtos.MemberDtos.RegisterDto
+@{ViewData["Title"]=T["Register"];}
+<section class="phase-panel narrow"><h1>@T["Register"]</h1><form method="post"><div asp-validation-summary="All" role="alert"></div>
+<label asp-for="Name">@T["Name"]</label><input asp-for="Name" required maxlength="80" autocomplete="given-name" />
+<label asp-for="Surname">@T["Surname"]</label><input asp-for="Surname" required maxlength="80" autocomplete="family-name" />
+<label asp-for="Email">@T["Email"]</label><input asp-for="Email" required autocomplete="email" />
+<label asp-for="Password">@T["Password"]</label><input asp-for="Password" required minlength="12" maxlength="128" autocomplete="new-password" />
+<label asp-for="ConfirmPassword">@T["ConfirmPassword"]</label><input asp-for="ConfirmPassword" required autocomplete="new-password" />
+<p>@T["RegistrationEmailNotice"]</p><button class="btn btn--primary">@T["Register"]</button></form></section>
+

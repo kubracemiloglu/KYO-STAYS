@@ -1,0 +1,15 @@
+@model List<Stayholm.Dtos.CategoryDtos.ResultCategoryDto>
+@{Layout="~/Views/AdminLayout/Index.cshtml";ViewData["Title"]=T["Categories"];var counts=(Dictionary<string,int>)ViewBag.HouseCounts;}
+<main class="admin__main"><section class="phase-panel"><h1>@T["Categories"] <small>@Model.Count</small></h1>
+<div class="metric-grid"><article>@T["Total"]: @Model.Count</article><article>@T["Active"]: @Model.Count(x=>x.IsActive)</article><article>@T["Inactive"]: @Model.Count(x=>!x.IsActive)</article></div>
+<a asp-action="CreateCategory" class="btn btn--primary">@T["CreateCategory"]</a>
+<div class="filter-row"><label>@T["Search"]<input id="tableSearch" type="search" /></label><label>@T["Status"]<select id="statusFilter"><option value="">@T["All"]</option><option value="Active">@T["Active"]</option><option value="Inactive">@T["Inactive"]</option></select></label>
+<label>@T["Sort"]<select id="sortRows"><option value="asc">A → Z</option><option value="desc">Z → A</option></select></label>
+<button type="button" data-view="table">@T["TableView"]</button><button type="button" data-view="cards">@T["CardView"]</button><button type="button" id="exportRows">@T["ExportCsv"]</button></div>
+<div class="table-wrap" id="tableView"><table class="table" id="dataTable"><thead><tr><th>@T["CategoryName"]</th><th>@T["CategoryIcon"]</th><th>@T["Houses"]</th><th>@T["Status"]</th><th>@T["Actions"]</th></tr></thead><tbody>
+@foreach(var c in Model.OrderBy(x=>x.SortOrder)){<tr data-row data-name="@c.CategoryName" data-status="@(c.IsActive?"Active":"Inactive")"><td>@if(!string.IsNullOrWhiteSpace(c.ImageUrl)){<img src="@SafeImage.Display(c.ImageUrl)" alt="" width="48" height="32" loading="lazy" />} @LocalizedText.Get(c.CategoryName,c.LocalizedNames)</td><td>@c.CategoryIcon</td><td>@counts.GetValueOrDefault(c.CategoryId)</td><td>@T[c.IsActive?"Active":"Inactive"]</td><td><a asp-action="UpdateCategory" asp-route-id="@c.CategoryId">@T["Edit"]</a><form method="post" asp-action="DeleteCategory" class="inline"><input name="id" value="@c.CategoryId" type="hidden" /><button>@T["Delete"]</button></form></td></tr>}
+</tbody></table></div>
+<div class="category-cards" id="cardsView" hidden>@foreach(var c in Model){<article class="category-card" data-card data-name="@c.CategoryName" data-status="@(c.IsActive?"Active":"Inactive")"><h2>@LocalizedText.Get(c.CategoryName,c.LocalizedNames)</h2><p>@T[c.IsActive?"Active":"Inactive"] · @counts.GetValueOrDefault(c.CategoryId) @T["Houses"]</p><a asp-action="UpdateCategory" asp-route-id="@c.CategoryId">@T["Edit"]</a></article>}</div>
+@if(Model.Count==0){<p>@T["NoResults"]</p>}
+</section></main><script src="~/js/phase1-table.js" asp-append-version="true"></script>
+

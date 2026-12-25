@@ -1,0 +1,7 @@
+@model Stayholm.Dtos.MemberDtos.PreferencesDto
+@{Layout="_MemberLayout";ViewData["Title"]=T["Preferences"];}
+<section class="phase-panel"><h1>@T["Preferences"]</h1><form method="post"><div asp-validation-summary="All"></div>
+<label asp-for="Culture">@T["Language"]</label><select asp-for="Culture"><option value="tr-TR">Türkçe</option><option value="en-US">English</option><option value="ja-JP">日本語</option></select>
+<label asp-for="DisplayCurrency">@T["DisplayCurrency"]</label><select asp-for="DisplayCurrency"><option>JPY</option><option>USD</option><option>TRY</option></select><p>@T["CurrencyPreferenceNotice"]</p>
+<label><input asp-for="EmailNotifications" /> @T["EmailNotifications"]</label><label><input asp-for="MarketingConsent" /> @T["MarketingConsent"]</label><p>@T["EmailTransportPending"]</p><button>@T["Save"]</button></form></section>
+

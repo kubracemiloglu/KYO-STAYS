@@ -1,0 +1,5 @@
+@{var lang=System.Globalization.CultureInfo.CurrentUICulture.TwoLetterISOLanguageName;
+ViewData["Title"]=lang switch{"tr"=>"KYO STAYS hakkında","ja"=>"KYO STAYSについて",_=>"About KYO STAYS"};}
+<section class="phase-panel"><div class="eyebrow">京都 · KYO STAYS</div><h1>@ViewData["Title"]</h1>
+<p>@(lang switch{"tr"=>"Kyoto’nun konaklama kültürünü keşfetmek için hazırlanan bu eğitim projesinde ilanlar ve rezervasyonlar temsilidir. Gerçek ödeme alınmaz. Formlarda gerçek kişisel bilgi kullanmayın.","ja"=>"京都の宿文化を紹介する学習用サイトです。宿と予約は架空で、実際の決済はありません。個人情報は入力しないでください。",_=>"A learning project exploring Kyoto’s hospitality. Stays and bookings are illustrative. No payments are collected. Please do not enter personal information."})</p>
+<a href="/Pages/Contact">@T["Contact"] →</a></section>

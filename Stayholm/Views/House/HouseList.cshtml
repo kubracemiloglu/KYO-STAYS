@@ -1,0 +1,12 @@
+@model List<Stayholm.Dtos.HouseDtos.ResultHouseDto>
+@{Layout="~/Views/AdminLayout/Index.cshtml";ViewData["Title"]=T["Houses"];}
+<main class="admin__main"><section class="phase-panel"><h1>@T["Houses"] <small>@Model.Count</small></h1>
+<a asp-action="CreateHouse" class="btn btn--primary">@T["CreateHouse"]</a>
+<div class="table-wrap"><table class="table"><thead><tr><th>@T["Title"]</th><th>@T["District"]</th><th>@T["PricePerNight"]</th><th>@T["GuestCapacity"]</th><th>@T["Status"]</th><th>@T["Actions"]</th></tr></thead><tbody>
+@foreach(var row in Model){<tr><td><img loading="lazy" class="thumb" width="68" height="52" alt="" src="@StayPhoto.Url(StayPhoto.Order(row.ImageUrls).FirstOrDefault())">@LocalizedText.Get(row.Title,row.LocalizedTitles)</td><td>@row.District</td><td>@LocalizedText.Yen(row.PricePerNight)</td><td>@row.GuestCapacity</td><td><span class="state">@T[row.IsActive?row.PublicationStatus:"Inactive"]</span></td>
+<td><a asp-action="UpdateHouse" asp-route-id="@row.HouseId">@T["Edit"]</a>
+<a asp-controller="Explore" asp-action="Details" asp-route-id="@row.HouseId">@T["Preview"]</a>
+<form asp-action="DeleteHouse" method="post" class="inline"><input type="hidden" name="id" value="@row.HouseId" /><button>@T["Delete"]</button></form></td></tr>}
+</tbody></table></div></section></main>
+
+

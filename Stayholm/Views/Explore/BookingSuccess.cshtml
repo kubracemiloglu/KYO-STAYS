@@ -1,0 +1,4 @@
+@model MYAcademy_AirbnbProject.Entities.Reservation
+@{ViewData["Title"]=T["BookingCreated"];}
+<section class="phase-panel"><h1>@T["BookingCreated"]</h1><p>@Model.ReservationCode</p><p>@T["Status"]: @T[Model.Status]</p><p>@T["TotalPrice"]: @LocalizedText.Yen(Model.TotalPrice)</p><p>@T["SimulationNotice"]</p><a asp-action="Index">@T["Explore"]</a></section>
+

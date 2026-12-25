@@ -1,0 +1,16 @@
+@model DashboardModel
+@{Layout="~/Views/AdminLayout/Index.cshtml";ViewData["Title"]=T["Dashboard"];}
+<main class="admin__main"><section class="phase-panel analytics"><h1>@T["Dashboard"]</h1>
+<form method="get" class="filter-row"><label>@T["From"]<input name="from" type="date" value="@Model.From.ToString("yyyy-MM-dd")" /></label><label>@T["To"]<input name="to" type="date" value="@Model.To.AddDays(-1).ToString("yyyy-MM-dd")" /></label><button>@T["Filter"]</button></form>
+<div class="metric-grid">
+@foreach(var metric in new[]{(T["Houses"].Value,Model.Houses.ToString()),(T["Users"].Value,Model.Users.ToString()),(T["Reservations"].Value,Model.Reservations.ToString()),(T["Pending"].Value,Model.Pending.ToString()),(T["ReservationAmount"].Value,LocalizedText.Yen(Model.ReservationAmount)),(T["AverageRating"].Value,Model.AverageRating.ToString("N1")),(T["Occupancy"].Value,Model.Occupancy.ToString("N1")+"%")}){<article><h2>@metric.Item1</h2><strong>@metric.Item2</strong></article>}
+</div><p>@T["SimulationNotice"]</p>
+<div class="charts"><article><h2>@T["MonthlyReservations"]</h2><div><canvas id="months" data-values="@Json.Serialize(Model.Monthly).ToString()" data-label="@T["Reservations"]"></canvas></div></article><article><h2>@T["StatusDistribution"]</h2><div><canvas id="states" data-values="@Json.Serialize(Model.StatusCounts.Select(x=>new {label=T[x.Key].Value,count=x.Value})).ToString()"></canvas></div></article></div><script src="/brand/chart.umd.js"></script><h2>@T["MonthlyReservations"]</h2><div class="table-wrap"><table class="table"><thead><tr><th>@T["Month"]</th><th>@T["Reservations"]</th><th>@T["ReservationAmount"]</th></tr></thead><tbody>
+@foreach(var m in Model.Monthly){<tr><td>@m.Month</td><td><meter min="0" max="@(Math.Max(1,Model.Monthly.Max(x=>x.Count)))" value="@m.Count">@m.Count</meter> @m.Count</td><td><meter min="0" max="@(Math.Max(1,Model.Monthly.Max(x=>x.Amount)))" value="@m.Amount">@m.Amount</meter> @LocalizedText.Yen(m.Amount)</td></tr>}</tbody></table></div>
+<h2>@T["StatusDistribution"]</h2>@foreach(var s in Model.StatusCounts){<p>@T[s.Key]: @s.Value</p>}
+<div class="two-columns"><section><h2>@T["PopularHouses"]</h2>@foreach(var h in Model.PopularHouses){<p>@h.Name · @h.Count</p>}</section><section><h2>@T["PopularDistricts"]</h2>@foreach(var h in Model.PopularDistricts){<p>@h.Name · @h.Count</p>}</section></div>
+<h2>@T["RecentReservations"]</h2>@foreach(var r in Model.Recent){<p>@r.UserName · @r.HouseTitle · @T[r.Status]</p>}
+<h2>@T["RecentActivities"]</h2>@foreach(var a in Model.Activities){<p>@T[a.Action] · @a.AtUtc.ToString("g")</p>}
+</section></main>
+
+

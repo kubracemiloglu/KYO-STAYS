@@ -1,0 +1,32 @@
+@{
+ var portal=await PortalSettings.GetAsync();
+ var page=ViewContext.RouteData.Values["controller"]+"-"+ViewContext.RouteData.Values["action"];
+ var signed=User.Identity?.IsAuthenticated==true;
+ string L(string tr,string en,string ja)=>System.Globalization.CultureInfo.CurrentUICulture.TwoLetterISOLanguageName switch{"tr"=>tr,"ja"=>ja,_=>en};
+}
+<!doctype html><html lang="@System.Globalization.CultureInfo.CurrentUICulture.Name"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>@ViewData["Title"] · @portal.SiteTitle</title><meta name="description" content="@T["SiteDescription"]">
+<link rel="icon" href="/brand/mon.svg"><link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css"><link rel="stylesheet" href="~/css/phase1.css"><link rel="stylesheet" href="~/css/sakura.css" asp-append-version="true"><link rel="stylesheet" href="/leaflet/leaflet.css"><link rel="stylesheet" href="~/css/hana.css" asp-append-version="true"><link rel="stylesheet" href="~/css/motion.css" asp-append-version="true"><link rel="stylesheet" href="~/css/atelier.css" asp-append-version="true"></head>
+<body class="guest @(page)" data-area="@ViewContext.RouteData.Values["controller"]" data-module="@Context.Request.Query["module"]">
+<a href="#main" class="skip-link">@T["SkipToContent"]</a>
+<header class="mast">
+<a class="word" href="/"><img src="/brand/mon.svg" width="40" alt="">KYO STAYS</a>
+<nav id="menu"><a href="/Explore">@T["Explore"]</a><details class="guide"><summary>@T["DiscoverKyoto"]</summary><div><a href="/Pages?module=guides">@T["TravelGuides"]</a><a href="/Pages?module=districts">@T["KyotoDistricts"]</a><a href="/Pages?module=attractions">@T["Attractions"]</a><a href="/Pages?module=faq">@T["FAQ"]</a><a href="/Pages/Contact">@T["Contact"]</a></div></details><a href="/Hana">HANA AI</a>
+@if(User.IsInRole("Admin")){<a href="/Dashboard">@T["Dashboard"]</a>}
+@if(signed){<form method="post" asp-controller="Account" asp-action="Logout"><button>@T["Logout"]</button></form>}
+</nav>
+<div class="tools"><partial name="_CultureSelector"/><a class="enter" href="@(signed?"/Member":"/Account/Login")"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 21a8 8 0 0116 0"/></svg>@(signed?T["MyAccount"]:T["Login"])</a><button id="toggle" aria-controls="menu" aria-expanded="false" aria-label="@T["ToggleMenu"]"><span></span><span></span></button></div></header>
+<main id="main">@RenderBody()</main>
+<footer class="foot"><span class="seal" lang="ja" aria-hidden="true">京の宿</span><div><a class="word" href="/"><img src="/brand/mon.svg" width="36" alt="">KYO STAYS</a><i>Where Every Stay Blooms.</i></div>
+<nav><a href="/Explore">@T["Explore"]</a><a href="/Pages?module=guides">@T["DiscoverKyoto"]</a><a href="/Pages?module=attractions">@T["Attractions"]</a><a href="/Pages?module=content">@T["SiteContent"]</a></nav>
+<nav><a href="/Home/Privacy">@L("Hakkımızda","About us","私たちについて")</a><a href="/Pages?module=faq">@T["FAQ"]</a><a href="/Pages/Contact">@T["Contact"]</a><a href="/Pages/Newsletter">@T["Newsletter"]</a>
+@if(!signed){<a href="/Account/Register">@T["Register"]</a>}
+<a href="/Hana">HANA AI</a></nav>
+<small>@T["EducationProject"] · @L("İlanlar, kullanıcılar, yorumlar ve rezervasyonlar demodur. Fotoğraflar temsilidir.","Demo stays, guests, reviews and bookings. Illustrative photos.","宿・利用者・口コミ・予約はデモです。写真はイメージです。")</small></footer>
+@if(page!="Hana-Index"&& !page.StartsWith("Account-")){<button class="bud" data-open="hana" aria-label="HANA AI"><img width="32" src="/brand/mon.svg" alt=""> HANA</button>
+<dialog id="hana"><div class="bar"><a href="/Hana">HANA AI ↗</a><button data-close aria-label="@T["Close"]">×</button></div><partial name="_Hana"/></dialog>}
+<script src="/leaflet/leaflet.js"></script><script defer src="~/js/hana.js" asp-append-version="true"></script>
+<script src="~/js/phase1-images.js"></script><script src="~/js/sakura.js" asp-append-version="true"></script>@await RenderSectionAsync("Scripts",required:false)<script src="~/js/motion.js" asp-append-version="true"></script></body></html>
+
+
